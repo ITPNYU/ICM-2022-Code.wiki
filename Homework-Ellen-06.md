@@ -1,4 +1,4 @@
-| ICM Code | Section 06 Info |
+| Section 06 Info |  |
 | :--- | ----------- |
 | Meeting Time   | Tues 9:30am - 12:00pm ET |
 | Location   | Room 412 |
