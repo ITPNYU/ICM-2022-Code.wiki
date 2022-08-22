@@ -1,0 +1,90 @@
+| ICM Code | Section 06 Info |
+| :--- | ----------- |
+| Meeting Time   | Tues 9:30am - 12:00pm ET |
+| Location   | Room 412 |
+| Contact | [ellen.nickles@nyu.edu](mailto:ellen.nickles@nyu.edu)<br>On weekdays I aim to respond within 24 hours |
+| Office Hours  | TBD or contact me<br>[Sign up here](https://calendar.google.com/calendar/selfsched?sstoken=UUJBXzVpUFp3azhlfGRlZmF1bHR8MDk4NDA1OWMzNzEyMThhZjVkMTgzYWI3YmUxMWNmY2M) for in person or Zoom meetings |
+| Support | [Resident office hours](https://itp.nyu.edu/help/office-hours/)<br>[The Coding Lab](https://codinglab.itp.io/) for drop-in help<br>[How to ask code-related questions: examples](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions) | 
+| Additional Materials  | [Submit creative assignments](https://forms.gle/A8XWjVXGjZheys2j7)<br>[Assignment responses](https://docs.google.com/spreadsheets/d/1qAG-Aqf_vR6gruUajFKudqcAl_tEG5UMtaAvrr1bPTI/edit?resourcekey#gid=28739145)<br>[Our Miro board](https://tinyurl.com/icm22-miro)<br>[Course syllabus](https://github.com/ITPNYU/ICM-2022-Code)<br>p5.js [Reference](https://p5js.org/reference/) / [Web Editor](https://editor.p5js.org/)<br>The Coding Train's [Intro to p5.js](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)<br>Allison Parrish’s [Creative Coding Notes](https://creative-coding.decontextualize.com/)<br>xin xin's [Intro to p5.js](https://www.youtube.com/playlist?list=PLT233rQkMw761t_nQ_6GkejNT1g3Ew4PU)<br>Qtv's [Creative Coding tutorials in Chinese](https://www.youtube.com/channel/UCzMs9qg50AW2LEpLDzHT5NA/videos) ([also on bilibili](https://space.bilibili.com/442343394))<br>[HappyCoding.io](https://happycoding.io/)
+
+## Contents
+- [About Our Course]()
+- [Week 1 • Sept 6 • Introduction and Drawing in p5.js]()
+- Week 2 • Sept 13 • Animation with Variables
+- Week 3 • Sept 20 • Interaction with Conditionals
+- Week 4 • Sept 27 • Repetition with Loops
+- Week 5 • Oct 4 • Organization with Functions
+- Week 6 • Oct 18 • More Repetition with Classes
+- Week 7 • Oct 25 • The DOM: HTML and CSS / Present Final Assignment
+
+## About Our Course
+### Description and Goals
+Here is the [description for ICM](https://itp.nyu.edu/registration/CourseInfo.php?course_id=30) from the ITP Schedule. Upon completion of the first half of the ICM course, Code, we will be able to:
+- describe possibilities of computational thinking and coding for creative applications;
+- recognize p5.js (p5) as a Javascript framework for drawing graphics and working with media on the HTML Canvas element of a web page;
+- identify fundamental coding concepts, such as variables, conditionals, iteration (loops), arrays, functions, and objects;
+- identify approaches to debug errors in our code, including how to interpret error messages and print messages to the Console of the p5.js web editor;
+- practice and apply these coding concepts and debugging approaches in our creative work using p5.js.
+
+### Format
+ICM Code is a seven-week course that meets once a week in person at the scheduled time. (After Code, ICM Media meets for another seven weeks at the same time and place.) We will have assignments to do before each Code class, and these assignments will build towards a final exercise to share at the end of the seven weeks.
+
+This course embraces an active-learning approach with the belief that programming is best understood by doing. In keeping with this approach, class time will be structured as a workshop and seminar instead of a lecture, relying heavily on group discussion and participation. Weekly tutorials before class sessions will introduce fundamental coding concepts. During class, supplemental code examples will be presented and discussed before hands-on work together. Time will also be allotted to share our weekly assignments. Examples and assignments will iteratively build upon lessons learned in preceding classes.  
+
+I encourage you to reach out to me outside of class to ask questions, share ideas/feedback, and discuss topics in detail.
+
+### Weekly Assignment Guidelines
+All assignments will be posted on this page, and all are required. Unless otherwise stated, assignments are **due the night before class** so that I have a chance to review your questions before we meet. All assignments are expected to be submitted by the stated deadline. If you anticipate any challenges meeting the deadline, please reach out to me so that we can consider your options together.
+
+#### Reading and Video Tutorials
+Before class, read and/or watch the assigned tutorials about fundamental coding concepts and creative programming techniques to practice together when we meet in class.
+
+#### Weekly Worksheet 
+There are worksheets* (linked below) to practice the concepts introduced in this course. You are expected to add links to your p5 sketches directly in these documents.
+
+#### Weekly Creative Assignment and Documentation**
+Each week there is an open-ended exercise to apply the concepts that we practice. You are expected to document your process, include a link to your p5 sketch, and answer these questions:
+- What did you do?
+- What worked?
+- What didn’t work, and what steps did you take to try to solve the issue?
+- Did any code-related questions come up for you?
+- Be sure to [cite](https://github.com/ITPNYU/ICM-2022-Code#statement-of-academic-integrity) (link to) any sources that you used, including and especially any code.
+
+Submit these assignments using [our homework form](https://forms.gle/A8XWjVXGjZheys2j7)*. 
+
+Here is the spreadsheet with [everyone's responses](https://docs.google.com/spreadsheets/d/1qAG-Aqf_vR6gruUajFKudqcAl_tEG5UMtaAvrr1bPTI/edit?resourcekey#gid=28739145)*.
+
+A big part of learning at ITP is learning from each other. Share your work and in return you'll see everyone else's!
+
+*Log in to your NYU account to access the document.
+
+**If you are struggling with the weekly assignments, put your energy into writing about what didn't work and how you tried to solve it. It is totally okay to vent your frustrations. Document your work to reference later and to help you synthesize what you did and tried to do.
+
+## Week 1 • Sept 6 • Introduction and Drawing in p5.js
+### In class:
+- Welcome! and introductions
+- Course overview
+- What is p5?
+- p5 web editor
+- p5 functions
+- Tips for learning to code
+- Syllabus / schedule
+- What can we do with creative coding?
+
+### Examples:
+- [Week 1 Syllabus Resources](https://github.com/ITPNYU/ICM-2022-Code/blob/master/weeks/01_intro.md)
+- HTML, CSS, JavaScript / p5.js [Website Demos](https://ellennickles.github.io/demos/) | [Code](https://github.com/ellennickles/demos)
+- [p5 getting started](https://editor.p5js.org/enickles/sketches/lxIHfgalS)
+
+### Assignment due the night before our next class:
+- DO
+    - Create a [p5 web editor](https://editor.p5js.org/) account.
+    - Have a place online to document your creative assignments. This could be a website/blog, Notion page, or even a Google document. If you’re not sure what to use, please reach out to me for help.
+- READ • [Learning to Learn (to program)](https://teachinglondoncomputing.org/learning-to-learn-to-program/) by Paul Curzon
+- WATCH (BEFORE EXERCISES) • [Coding Train videos 1.1-1.6](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) ~1hr 20min
+- PRACTICE • [Week 1 Worksheet](https://docs.google.com/document/d/1qm_WD-KKRPT6HJvEWPssKc1kWWo7HhOdqqQEVXbbfbk/edit) 
+- CREATE • SELF-PORTRAIT
+    - Think about what a self-portrait means to you. Is it a depiction of what you look like? A bridge between your private and public regard? Or a collection of your lived experiences?
+    - Consult the [p5 Reference](https://p5js.org/reference/). Add comments to your code to describe the different parts.
+    - Submit your documentation on [our homework form](https://forms.gle/A8XWjVXGjZheys2j7).
+- WATCH (AFTER EXERCISES) • [Coding Train Videos 2.1-2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about variables, `random()`, and `map()` ~1hr
