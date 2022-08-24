@@ -1,16 +1,25 @@
+
+## book - Code as Creative Medium
+  * [Code as Creative Medium](https://www.amazon.com/gp/product/0262542048)
+<!-- https://github.com/CodeAsCreativeMedium/exercises -->
+
+## book - Getting Started with p5.js
+  * [Getting Started with p5.js: Making Interactive Graphics in JavaScript and Processing](http://amzn.to/2ckixCW)
+
+
 ### Processing / p5.js
 * [Processing Exhibition](http://processing.org/exhibition/)
 * [p5.js Gallery](https://p5js.org/showcase/)
 * [p5art.tumblr.com](http://p5art.tumblr.com/)
 
-### Generative 
+### Generative
 * Martin Fuchs and Peter Bichsel, [Written Images](http://writtenimages.net/)
 * [Marius Watz](http://mariuswatz.com/category/works/)
 * [Camille Utterback](http://camilleutterback.com/) (ITP alum)
 * [Toxi](http://toxi.co.uk/)
 * [Casey Reas](http://reas.com)
 * [Matthias Dörfelt](http://www.mokafolio.de/) - see [Weird Faces](http://www.mokafolio.de/works/Weird-Faces) and [Regurgitating](http://www.mokafolio.de/works/Regurgitating)
-* [Deep Dream](http://psychic-vr-lab.com/deepdream/)
+* [Deep Dream](http://psychic-vr-lab.com/deepdream/) <!-- service will be shutting down at Aug 31th, 2021 -->
 * [hamoid/aBe Pazos](http://hamoid.com/)
 * [Deep art](https://deepart.io/)
 * [Reza Ali](http://www.syedrezaali.com/)
@@ -47,7 +56,7 @@
 * [Recalling 1993](http://www.adweek.com/adfreak/droga5s-recalling-1993-project-turns-nyc-pay-phones-geo-located-time-capsules-148159)
 * [FIELD](https://vimeo.com/76176152), Lightscape.ie
 * [teamLab](http://www.team-lab.net/all) - [Ever Blossoming Life](http://www.team-lab.net/en/latest/exhibition/nagoyagallery2015.html), and [Ultra Subjective Space](http://ultrasubjectivespace.com/)
-* [Archive Dreaming](http://www.creativeapplications.net/vvvv/archive-dreaming/) 
+* [Archive Dreaming](http://www.creativeapplications.net/vvvv/archive-dreaming/)
 * [Zimoun](https://vimeo.com/85034898)
 * [Janet Cardiff & George Bures Miller](https://www.cardiffmiller.com/artworks/inst/opera.html#)
 
@@ -155,4 +164,9 @@
 
 ### Other
 * [Telescope Dome Control](http://astro.neutral.org/arduino/how-to-write-arduino-telescope-goto-mount-controller.shtml) - Arduino Motor Control, Computation of Astral Coordinates
-* [This app knows how you feel — from the look on your face] (https://youtu.be/o3VwYIazybI)
+* [This app knows how you feel — from the look on your face](https://youtu.be/o3VwYIazybI)
+* [social turkers: crowdsourced dating](http://socialturkers.com/), Lauren Lee McCarthy
+
+### History
+
+* [genesis of the term "Computational Media" by Michael Mills](https://www.imillsie.com/nyu-itp)
