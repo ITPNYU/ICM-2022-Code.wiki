@@ -23,6 +23,12 @@
 * [hamoid/aBe Pazos](http://hamoid.com/)
 * [Deep art](https://deepart.io/)
 * [Reza Ali](http://www.syedrezaali.com/)
+* [Daily Art](https://sasj.nl/portfolio/daily/) / Saskia Freeke 2015
+* [Quarantena generativa](https://www.annacarreras.com/quarantena-generativa/) / Anna Carreras 2021
+* [Selected Works - Generative Digital](https://tylerxhobbs.com/selected-works/generative-digital/1) / Tyler Hobbs 2014-
+* [Shimmer](https://feralfile.com/artworks/shimmer-2nu?fromExhibition=social-codes-pcl) / Dave Whyte, 2021
+* [Arrels](https://feralfile.com/artworks/arrels-y0v?fromExhibition=social-codes-pcl) / Anna Carreras 2021
+* [uneasy dream](https://feralfile.com/artworks/uneasy-dream-asj?fromExhibition=social-codes-pcl) / [Manolo Gamboa Naon](http://manoloide.com/) 2021
 
 ### Visualization
 * [Nicholas Felton](http://feltron.com/)
@@ -67,7 +73,8 @@
  * [Neri Oxman](http://www.creativeapplications.net/objects/wanderers-digitally-grown-3d-printed-wearables-that-could-embed-living-matter/)
  * [Augmented Reality Sandbox](http://idav.ucdavis.edu/~okreylos/ResDev/SARndbox/)
  * [Madeline Gannon](http://www.madlab.cc/tactum/)
-
+ * [Iridescence](https://behnazfarahi.com/Iridescence/) / Behnaz Farahi, 2019
+ * [You Are Magic ](https://aliciaeggert.com/pages/magic.html)/ Alicia Eggert, 2018
 
 ### Motion Graphics
 * [Robert Hodgin](http://flight404.com/)
@@ -84,10 +91,19 @@
 * [Miguel Chevalier](http://www.fubiz.net/2014/11/13/interactive-carpets-in-italian-castle/)
 * [Patrick Hübner](https://www.patrik-huebner.com/portfolio-item/wooden-drum-audio-reactive-live-projection/)
 * [NOTA BENE Visual](http://www.notabenevisual.com/#/works/in-order-to-control/)
-
+* [Delicate Boundaries](http://csugrue.com/delicateboundaries/) / Christine Sugrue, 2006
+* [Augmented Games](https://momentfactory.com/work/shows/experiential-marketing/augmented-games) / Moment Factory, 2020
 
 ### Performance
 * [Superposition](http://www.creativeapplications.net/events/superposition-5-84-quintillion-facets-of-the-digital-sublime/), Ryoji Ikeda
+* [discrete figures](https://research.rhizomatiks.com/s/works/discrete_figures/en/) / EVENTPLAY, Rhizomatiks, Kyle McDonald, 2018
+* [24h HOST](https://lauren-mccarthy.com/24h-HOST) / Lauren Lee McCarthy
+* [DeepTalking](http://xxx.tiri.xxx/work/deeptalking/) / Tiri Kananuruk, 2018
+* [Apparition](https://www.youtube.com/watch?v=lhWYyayhVv4) / Klaus Obermaier with Ars Electronica Futurelab 2004
+* [Median](http://hiroakiumeda.com/project.html#median) / Hiroaki Umeda 2018
+* [CHRYSALIS](https://www.youtube.com/watch?v=o9EYtQ4SxAw) / Kekko Fornarelli, Leandro Summo 
+* [Primary Assembly](http://www.primary-assembly.com/)) / Jason Snell, 2017 - Present
+* [Body, Movement, Language: AI Sketches with Bill T. Jones](https://www.billtjonesai.com/) / Bill T. Jones and Google Creative Lab, 2019
 
 ### Intervention
 * [F.A.T. Lab](http://fffff.at/about/)
@@ -96,9 +112,19 @@
 * [Newstweak](http://www.newstweak.org), Julian Oliver
 * [Future of Storytelling](http://futureofstorytelling.org/), Xuhui Xu
 * [Hologram Desktop](http://www.tomsguide.com/us/Microsoft-Holodesk-Hologram-3D-Interaction,news-12963.html)
+* [Zoom Escaper](https://lav.io/projects/zoom-escaper/) (use Chrome) / Sam Lavigne, 2021
 
 ### Sound / Instruments
+* [Listen to Wikipedia](http://listen.hatnote.com/) / Michael Oltman
 * [Blokdust](https://www.blokdust.com)
+* [Sound Affects](https://vimeo.com/33884207) / Jack Kalish 2021
+* [Sigid Play](https://itp.nyu.edu/lowres/thesisarchive2021/?christina-lan) / Christina Lan 2021
+* [Jazz.computer](http://jazz.computer/) / Yotam Mann and Sarah Rothberg 
+* [Symphonies of the Planets](https://symphonies-of-the-planets.parkjoohyun.com/) / Joohyun Park, 2020
+* [Sidewalk Orchestra](https://www.youtube.com/watch?v=Sz0IXDZDiWc) / Christobal Valenzuela 2018
+* [Patatap](https://patatap.com/) & [Typatone](https://www.typatone.com/) / Jono Brandel and Lullatone 2021
+* [Plink](http://dinahmoelabs.com/_plink/) / DinahMoe
+* [Pareidola](https://www.uberviz.io/viz/pareidolia/) / ÜBERVIZ
 
 ### Text / Typography
 * [Sosolimited](http://sosolimited.com/reconstitution/)
@@ -106,10 +132,13 @@
 * [The Oblique Strategies](http://www.rtqe.net/ObliqueStrategies/OSintro.html)
 * [Y0UNG-HAE CHANG HEAVY INDUSTRIES](http://www.yhchang.com/)
 * [Font Walk](http://www.fontwalk.de/03/)
+* [the html review](https://thehtml.review/) / journal issue 01, spring 2022
 
 ### Computer Vision
 * [Augmented Hand Series](http://www.flong.com/projects/augmented-hand-series/), Golan Levin, Kyle McDonald, Chris Sugrue
 * [Face Substitution](https://vimeo.com/29348533), Kyle McDonald, Arturo Castro
+* [The Coded Gaze: Unmasking Algorithmic Bias](https://www.youtube.com/watch?v=162VzSzzoPs&t=1s) / Joy Buolamwini, 2015 (computer vision)
+* [Triple-Chaser](https://forensic-architecture.org/investigation/triple-chaser/) / Forensic Architecture, 2018
 
 ### Hypertext / early net.art
 * Some inspiration on [Rhizome](http://rhizome.org/artbase/collections/2/) and [Dia](http://www.diaart.org/artist_web_projects).
