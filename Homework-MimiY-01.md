@@ -3,7 +3,7 @@
 
 * SET UP:
    - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
-   - Log into [a p5.js web editor account](http://alpha.editor.p5js.org) with your github account.
+   - Log into [a p5.js web editor account](http://editor.p5js.org) with your github account.
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1I38BurCCAjSEAHZuDxEkm0Z4znyDi_yhi0JKey5JSDg/edit?usp=sharing). Our weekly worksheet become the basis for the next class. You must be logged in with your NYU account to access the worksheet.
