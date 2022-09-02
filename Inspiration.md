@@ -29,6 +29,7 @@
 * [Shimmer](https://feralfile.com/artworks/shimmer-2nu?fromExhibition=social-codes-pcl) / Dave Whyte, 2021
 * [Arrels](https://feralfile.com/artworks/arrels-y0v?fromExhibition=social-codes-pcl) / Anna Carreras 2021
 * [uneasy dream](https://feralfile.com/artworks/uneasy-dream-asj?fromExhibition=social-codes-pcl) / [Manolo Gamboa Naon](http://manoloide.com/) 2021
+* [Grids galore! ](https://github.com/b2renger/p5js_patterns) Experiments with p5js on pattern, generative and grid design - Feb 13, 2020
 
 ### Visualization
 * [Nicholas Felton](http://feltron.com/)
