@@ -21,6 +21,7 @@
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
    - In what situations do you initialize a variable as you are declaring it, i.e., let circleX = 0; function setup() {?
    - How to see my curser's real-time coordinates on my canvas?
+   - Cesar -- Why the function fill() needs to go before a shape function (circle, ellipse, rect) instead of going after (draw a shape, then paint it)?
 
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
