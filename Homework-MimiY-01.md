@@ -28,3 +28,4 @@
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
 - Peter Zhang -- [](), [PETE](https://editor.p5js.org/peterzhn/sketches/mcOafftPW)
+- Anna Nikaki -- [https://www.notion.so/annanikakinyu/Week-1-b609db1c959c4ac4862bbb0b0aff61aa], (https://www.notion.so/annanikakinyu/ITP-Blog-Anna-Nikaki-f1e2103a78c34326b445596a80c967d9) -- [ANNA] (https://editor.p5js.org/anikaki/sketches/mWhLvfkJn) 
