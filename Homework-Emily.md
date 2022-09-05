@@ -22,6 +22,7 @@
    - In what situations do you initialize a variable as you are declaring it, i.e., let circleX = 0; function setup() {?
    - How to see my curser's real-time coordinates on my canvas?
    - Cesar -- Why the function fill() needs to go before a shape function (circle, ellipse, rect) instead of going after (draw a shape, then paint it)?
+   - Cesar -- Why square and circle functions don't have the mode function like rect and ellipse? Is there any technical restriction?
 
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
