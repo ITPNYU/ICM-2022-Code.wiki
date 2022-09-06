@@ -20,7 +20,7 @@ Submit these assignments using [our homework form](https://docs.google.com/forms
 
 ## Week 1 • Sept 6 • Introduction and Drawing in p5.js
 
-### [Week 1 Slides]()
+### [Week 1 Slides](https://docs.google.com/presentation/d/16b96xgY5Jj2VJnBKvai1JnU460iLEkh_qpmE3Ti_atw/edit)
 
 ### In class:
 - Welcome! and introductions
