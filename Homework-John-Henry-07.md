@@ -1,4 +1,4 @@
-Homework John Henry 07
+ICM Section 07 • Meeting Tuesday 12:10PM - 2:40PM EST  ET in Room 411
 
 ## Contents
 - [Week 1 • Sept 6 • Introduction and Drawing in p5.js](#week-1--sept-6--introduction-and-drawing-in-p5js)
@@ -9,11 +9,19 @@ Homework John Henry 07
 - Week 6 • Oct 18 • More Repetition with Classes
 - Week 7 • Oct 25 • The DOM: HTML and CSS / Present Final Assignment
 
+## Contacting John Henry
+
+- [Office Hours](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UUdFT1BmNTVfLW5BfGRlZmF1bHR8YmZmMzM3NDFjYjFmMGE4NDI1YTFlNWEzNGQwMGY3NTk)
+
+
 ## Homework Form
 
-Submit these assignments using [our homework form]() 
+Submit these assignments using [our homework form](https://docs.google.com/forms/d/1_6jNX2XQW6MtVPEczykLWF0bvdo72sCCTBTXYFezu6Y/) 
 
 ## Week 1 • Sept 6 • Introduction and Drawing in p5.js
+
+### [Week 1 Slides]()
+
 ### In class:
 - Welcome! and introductions
 - Course overview
@@ -34,12 +42,15 @@ Submit these assignments using [our homework form]()
     - Create a [p5 web editor](https://editor.p5js.org/) account.
     - Have a place online to document your creative assignments. This could be a website/blog, Notion page, or even a Google document. If you’re not sure what to use, please reach out to me for help.
 <!-- - READ • [Learning to Learn (to program)](https://teachinglondoncomputing.org/learning-to-learn-to-program/) by Paul Curzon -->
-- WATCH (BEFORE EXERCISES) • [Coding Train videos 1.1-1.6](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) ~1hr 20min
-- (OPTIONAl) READ * [First steps](http://creative-coding.decontextualize.com/first-steps/)
-- PRACTICE • [Week 1 Worksheet]() 
+- WATCH (BEFORE EXERCISES) • [Coding Train videos 1.1-1.6](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/1-intro/1-intro) ~1hr 20min
+- (OPTIONAL) if you prefer to READ:
+    - [First steps - by Allison Parrish](http://creative-coding.decontextualize.com/first-steps/)
+    - Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728)
+- PRACTICE • [Week 1 Worksheet](https://docs.google.com/document/d/1cMSJR3dtZDhrci-s6lvQQuuGsUL-RWowyowOjrhY5gE/edit) 
 - CREATE • SELF-PORTRAIT
     - Think about what a self-portrait means to you. Is it a depiction of what you look like? A bridge between your private and public regard? Or a collection of your lived experiences?
     - Consult the [p5 Reference](https://p5js.org/reference/). Add comments to your code to describe the different parts.
-    - Submit your documentation on [our homework form]().
-- WATCH (AFTER EXERCISES) • [Coding Train Videos 2.1-2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about variables, `random()`, and `map()` ~1hr
-- WATCH • [Eyeo 2019 - Amon Millner](https://vimeo.com/355843375) 41min
+    - Submit your assignment on [our homework form](https://docs.google.com/forms/d/1_6jNX2XQW6MtVPEczykLWF0bvdo72sCCTBTXYFezu6Y/).
+- WATCH (AFTER EXERCISES) • [Coding Train Videos 2.1-2.5](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/1-mouseX-mouseY) about variables, `random()`, and `map()` ~1hr
+- WATCH • [Eyeo 2019 - Amon Millner](https://vimeo.com/355843375) ~40min
+
