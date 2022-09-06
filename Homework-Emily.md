@@ -24,7 +24,7 @@
    - Cesar -- Why the function fill() needs to go before a shape function (quad, circle, ellipse, rect) instead of going after (draw a shape, then paint it)?
    - Cesar -- Why square and circle functions don't have the mode function like rect and ellipse? Is there any technical restriction?
 ```javascript
-  //Cesar questions:
+  // Cesar questions:
   // I had to put all my code together otherwise the bullet points lose their sequence.
   // 1st question about painting and drawing sequence
   fill(24,24,24);
