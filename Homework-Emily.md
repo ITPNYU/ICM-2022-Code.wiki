@@ -21,12 +21,16 @@
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
    - In what situations do you initialize a variable as you are declaring it, i.e., let circleX = 0; function setup() {?
    - How to see my curser's real-time coordinates on my canvas?
-   - Cesar -- Why the function fill() needs to go before a shape function (circle, ellipse, rect) instead of going after (draw a shape, then paint it)?
+   - Cesar -- Why the function fill() needs to go before a shape function (quad, circle, ellipse, rect) instead of going after (draw a shape, then paint it)?
 ```javascript
   fill(24,24,24);
   quad(120, 230, 380, 230, 450, 440, 60, 400);
 ```
    - Cesar -- Why square and circle functions don't have the mode function like rect and ellipse? Is there any technical restriction?
+```javascript
+  ellipseMode(CENTER);
+  ellipse(250,200,170,270);
+```
 
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
