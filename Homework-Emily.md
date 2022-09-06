@@ -26,4 +26,4 @@
 
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
-   - Cesar Loayza -- [Portrait of my soul](https://doyouthinkimloco.notion.site/Portrait-of-my-soul-8e84645349bd4ba3800811a028580367)
+   - Cesar Loayza -- [Portrait of my soul // or not](https://doyouthinkimloco.notion.site/Portrait-of-my-soul-or-not-d35e14d0f3574ac79c439f88892cc9ad)
