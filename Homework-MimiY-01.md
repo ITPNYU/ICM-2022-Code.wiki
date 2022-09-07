@@ -48,7 +48,7 @@
    * The world is defined through relationships and those relationships shape our perspectives. Use variables to build in some relationships between two or more elements in your sketch and think about how the perception of what’s happening is different depending on which element's perspective you take on. Think about:
       * What’s related to what?
       * How are they related? 
-         * Is it a positive or negative relationship?
+         * Is it a positive or negative relationship? [Example sketch.](https://editor.p5js.org/move.mimi/sketches/4nSDSeZ47)
          * Is it an amplifying or diminishing relationship?
    * You should definitely take a mathematical approach to answering these questions but you can also take a figurative, metaphorical approach. 
    * The elements common to all of your sketches are: position, dimensions, stroke thickness, color values. Can you relate one or more of these elements to:
