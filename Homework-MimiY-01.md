@@ -24,6 +24,7 @@
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
    - In what situations do you initialize a variable as you are declaring it, i.e., let circleX = 0; function setup() {?
    - How to see my curser's real-time coordinates on my canvas?
+   - What are the mechanics of curveVertex()?
 
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
