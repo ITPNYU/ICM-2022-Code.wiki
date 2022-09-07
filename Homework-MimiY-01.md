@@ -37,7 +37,7 @@
 - Mary(ia) Markhvida -- [blog post](https://wp.nyu.edu/mary_mark/category/icm/) -- [MARY](https://editor.p5js.org/mary-mark/sketches/6xJMKtcNk)
 - Bosung Kim -- [blog post](https://bosungdesigns.com/ICM-Week-1), [Bo](https://editor.p5js.org/Bosung/sketches/IedlTKwz5)
 - Zoe Margolis -- [Blog Post](https://zoemargolis.notion.site/Week-1-b331e8bb7c0d42c896360555891219d5), [Zoe](https://editor.p5js.org/zoemargolis/sketches/Ww_ufX6ba)
-- Elif Ergin - Blog Post,
+- Elif Ergin - Blog Post, https://editor.p5js.org/zelifergin/sketches/0JiFk5ONw
 
 *****
 
