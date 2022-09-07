@@ -16,7 +16,9 @@ ICM Section 07 • Meeting Tuesday 12:10PM - 2:40PM EST  ET in Room 411
 
 ## Homework Form
 
-Submit these assignments using [our homework form](https://docs.google.com/forms/d/1_6jNX2XQW6MtVPEczykLWF0bvdo72sCCTBTXYFezu6Y/) 
+Submit weekly assignments using [our homework form](https://docs.google.com/forms/d/1_6jNX2XQW6MtVPEczykLWF0bvdo72sCCTBTXYFezu6Y/) 
+
+All assignments are **due the night before class**
 
 ## Week 1 • Sept 6 • Introduction and Drawing in p5.js
 

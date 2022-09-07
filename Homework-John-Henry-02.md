@@ -1,7 +1,7 @@
 ICM Section 02 • Meeting Wednesday 12:10PM - 2:40PM EST  ET in Room 411
 
 ## Contents
-- [Week 1 • Sept 7 • Introduction and Drawing in p5.js](#week-1--sept-6--introduction-and-drawing-in-p5js)
+- [Week 1 • Sept 7 • Introduction and Drawing in p5.js](#week-1--sept-7--introduction-and-drawing-in-p5js)
 - Week 2 • Sept 14 • Animation with Variables
 - Week 3 • Sept 21 • Interaction with Conditionals
 - Week 4 • Sept 28 • Repetition with Loops
@@ -13,12 +13,13 @@ ICM Section 02 • Meeting Wednesday 12:10PM - 2:40PM EST  ET in Room 411
 
 - [Office Hours](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UUdFT1BmNTVfLW5BfGRlZmF1bHR8YmZmMzM3NDFjYjFmMGE4NDI1YTFlNWEzNGQwMGY3NTk)
 
-
 ## Homework Form
 
-Submit these assignments using [our homework form](https://docs.google.com/forms/d/1KDQVoxeFZhaDCSlmlRQfXMVYMfKMFKL7zEUqCtlzk38/edit) 
+Submit all assignments using [our homework form](https://docs.google.com/forms/d/1KDQVoxeFZhaDCSlmlRQfXMVYMfKMFKL7zEUqCtlzk38/edit) 
 
-## Week 1 • Sept 6 • Introduction and Drawing in p5.js
+All assignments are **due the night before class**
+
+## Week 1 • Sept 7 • Introduction and Drawing in p5.js
 
 ### [Week 1 Slides](https://docs.google.com/presentation/d/11v5weOsCi4SzoQtcieywj5hN-5sIFeO6ui6ApfcRdTE/edit#slide=id.p)
 
