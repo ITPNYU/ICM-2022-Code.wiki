@@ -32,3 +32,42 @@
 - Anna Nikaki -- [[Blog post](https://annanikakinyu.notion.site/Week-1-b609db1c959c4ac4862bbb0b0aff61aa) ],[Blog ](https://www.notion.so/annanikakinyu/ITP-Blog-Anna-Nikaki-f1e2103a78c34326b445596a80c967d9) -- [ANNA](https://editor.p5js.org/anikaki/sketches/mWhLvfkJn) 
 - Nakyung Youn--[[blog post](https://www.notion.so/ICM-W1-412e65b56b594b048bf936ecd9c37e22)], [Nakyung Youn](https://editor.p5js.org/ny2162/sketches/wNB-bVnKK)
 - Mary(ia) Markhvida -- [blog post](https://wp.nyu.edu/mary_mark/category/icm/) -- [MARY](https://editor.p5js.org/mary-mark/sketches/6xJMKtcNk)
+
+
+*****
+
+# Week 2
+
+* RESOURCES FROM CLASS:
+
+* TEST YOURSELF: 
+[Worksheet](https://docs.google.com/document/d/1wOlLIqYzb02Ymf-wQ2TtwArrsSaqepX8RshUhs1zdFI/edit?usp=sharing) Post a url to your answers on the Google Doc.
+
+* DO: 
+   * Create a sketch that includes (all of these):
+      * 1 element controlled by the mouse.
+      * 1 element that changes over time, independent of the mouse.
+      * 1 element that is different every time you run the sketch.
+   * e.g. Try refactoring your Week 1 HW by removing all the hard-coded numbers except for createCanvas(). Have some of the elements follow the mouse. Have some move independently. Have some move at random. 
+   * e.g. Do the above but change color, alpha, and/or strokeWeight instead of position. 
+   * Or make something new!
+
+* WATCH, READ, RUN CODE:
+   * Watch Conditionals [3.1 - 3.4](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) ~1hr | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   * Getting Started with p5: Chapter 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
+   * Go further with Transformations (Optional)
+      * [Video Tutorials 9.1-9.3](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/02_animation.md#tutorials-transformations)
+      * Getting Started with p5: Chapters 6 (Transformations) and 8.10-8.15 (More complex motion)
+
+* ASK
+   - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   - How to use conditionals to see if my mouse is off canvas?
+   - How to change the refresh rate of draw()?
+   - How to fix the quivering circle that follows my cursor...? (question by vesper and here is the [p5js link]( https://editor.p5js.org/vesperguo/sketches/qNLT7Khl2))
+   - Do lines such as noStroke() apply to only the first shape underneath it or all shapes written underneath it?
+   - Is it possible to slow down the circles (using random();)?
+
+
+#### Homework Links
+   * Boaty McBoatface -- [blog post](url to blog), [zoog]
+
