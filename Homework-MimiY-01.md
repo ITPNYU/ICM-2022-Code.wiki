@@ -30,3 +30,4 @@
 - Peter Zhang -- [Blog post](https://wp.nyu.edu/peterzhang_itpblog/category/icm/), [PETE](https://editor.p5js.org/peterzhn/sketches/mcOafftPW)
 - Anna Nikaki -- [[Blog post](https://annanikakinyu.notion.site/Week-1-b609db1c959c4ac4862bbb0b0aff61aa) ],[Blog ](https://www.notion.so/annanikakinyu/ITP-Blog-Anna-Nikaki-f1e2103a78c34326b445596a80c967d9) -- [ANNA](https://editor.p5js.org/anikaki/sketches/mWhLvfkJn) 
 - Nakyung Youn--[[blog post](https://www.notion.so/ICM-W1-412e65b56b594b048bf936ecd9c37e22)], [Nakyung Youn](https://editor.p5js.org/ny2162/sketches/wNB-bVnKK)
+- Mary(ia) Markhvida -- [blog post](https://wp.nyu.edu/mary_mark/category/icm/) -- [MARY](https://editor.p5js.org/mary-mark/sketches/6xJMKtcNk)
