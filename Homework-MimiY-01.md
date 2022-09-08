@@ -41,6 +41,7 @@
 - Elif Ergin - Blog Post, https://editor.p5js.org/zelifergin/sketches/0JiFk5ONw
 - Yuxuan Qi -- [Blog Post](https://www.notion.so/Week-1-9a916225caec4f668a265695f2356440), [Yuxuan](https://editor.p5js.org/yuxuanqi9817/sketches/HsaUuM8Rn)
 - Maria Martinez -- [Blog Post](https://mpm9038.wixsite.com/maria-s-creative-sui/post/artist-turned-coder), [Maria](https://editor.p5js.org/mpm9038/sketches/8KoPZphJI)
+- Alina Gardamshina -- [Alina] (https://editor.p5js.org/AliG3386/sketches/G7PHQuBrl)
 *****
 
 # Week 2
