@@ -28,6 +28,8 @@
    - How can I round up only one corner of a rect() or a different shape?
    - Can I make an ellipse-looking shape with sharp edges?
    - What are some shortcuts for getting a specific color? 
+   - How to set a time duration for the animation using “var” and “let”?
+   - How to animate the background color to make it switch between preset color schemes?
 
 
 ### Add Your Homework
@@ -44,6 +46,7 @@
 - Alina Gardamshina -- [Blog post](https://medium.com/@ag3386/intro-to-comp-media-b776a09358f2)[[Alina](https://editor.p5js.org/AliG3386/sketches/G7PHQuBrl)]
 - Lisa(Hokyeong) Jeong - [Blog Post](https://www.notion.so/W1-Assignment-5c0fc9849766414a96ad212f13a3e227), [Lisa](https://editor.p5js.org/lisa2294/sketches/IVmSjySSK)
 - Becky Hsu -- [Blog Post](https://www.notion.so/Introduction-to-Computational-Media-ddd3a4535cf5428ca9a85da500f3e084), [Becky](https://editor.p5js.org/Becky1030/sketches/eaXdTXoMf)
+- Han ZHANG -- [blog post](https://hanblog.cargo.site/main-page), [Han](https://editor.p5js.org/hz1805/sketches/7DHnETR80) and [Han (all inside the setup()without interaction)](https://editor.p5js.org/hz1805/sketches/nfwh7J9Nn)
 
 *****
 
