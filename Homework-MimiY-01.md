@@ -43,6 +43,7 @@
 - Maria Martinez -- [Blog Post](https://mpm9038.wixsite.com/maria-s-creative-sui/post/artist-turned-coder), [Maria](https://editor.p5js.org/mpm9038/sketches/8KoPZphJI)
 - Alina Gardamshina -- [Blog post](https://medium.com/@ag3386/intro-to-comp-media-b776a09358f2)[[Alina](https://editor.p5js.org/AliG3386/sketches/G7PHQuBrl)]
 - Lisa(Hokyeong) Jeong - [Blog Post](https://www.notion.so/W1-Assignment-5c0fc9849766414a96ad212f13a3e227), [Lisa](https://editor.p5js.org/lisa2294/sketches/IVmSjySSK)
+- Becky Hsu -- [Blog Post](https://www.notion.so/Introduction-to-Computational-Media-ddd3a4535cf5428ca9a85da500f3e084), [Becky](https://editor.p5js.org/Becky1030/sketches/eaXdTXoMf)
 
 *****
 
