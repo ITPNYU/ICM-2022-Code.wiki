@@ -38,7 +38,7 @@
 - Bosung Kim -- [blog post](https://bosungdesigns.com/ICM-Week-1), [Bo](https://editor.p5js.org/Bosung/sketches/IedlTKwz5)
 - Zoe Margolis -- [Blog Post](https://zoemargolis.notion.site/Week-1-b331e8bb7c0d42c896360555891219d5), [Zoe](https://editor.p5js.org/zoemargolis/sketches/Ww_ufX6ba)
 - Elif Ergin - Blog Post, https://editor.p5js.org/zelifergin/sketches/0JiFk5ONw
-
+- Yuxuan Qi -- [Blog Post](https://www.notion.so/Week-1-9a916225caec4f668a265695f2356440), [Yuxuan](https://editor.p5js.org/yuxuanqi9817/sketches/HsaUuM8Rn)
 *****
 
 # Week 2
