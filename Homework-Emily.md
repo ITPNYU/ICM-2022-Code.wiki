@@ -35,9 +35,13 @@
 ```
   - Austen -- Is there a better way to manage color variables? I find it inconvenient to define colors with their rgb coding every time I fill a shape. Is it possible to define all the colors in the first place and call the color variable when I fill the shapes? 
 
+--Dre - In my [code,](https://editor.p5js.org/jacome.andrea/sketches/nCtiSmRRB) I had issues with the point function (located on lines 39-42). Curious why it’s not appearing? 
+
+For functions like line or point where the command is stroke and not fill, do you always have to close that stroke before the next command? I found that without closing it with the noStroke it impacted the rest of my code.
+
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
    - Cesar Loayza -- [Portrait of my soul // or not](https://doyouthinkimloco.notion.site/Portrait-of-my-soul-or-not-d35e14d0f3574ac79c439f88892cc9ad)
    - Lang Qin -- [ITP blog - ICM](https://wp.nyu.edu/langq/category/icm/)
    - Austen Li -- [blog post](https://yl5661.wordpress.com/2022/09/07/my-self-portrait/), [my self portrait](https://editor.p5js.org/austenoooo/sketches/KfJq1ISne)
-   - Dre Jacome - [self portrait] (https://editor.p5js.org/jacome.andrea/sketches/nCtiSmRRB)
+   - Dre Jacome - [self portrait](https://editor.p5js.org/jacome.andrea/sketches/nCtiSmRRB)
