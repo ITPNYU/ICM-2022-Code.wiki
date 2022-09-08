@@ -27,6 +27,7 @@
    - What are the mechanics of curveVertex()?
    - How can I round up only one corner of a rect() or a different shape?
    - Can I make an ellipse-looking shape with sharp edges?
+   - What are some shortcuts for getting a specific color? 
 
 
 ### Add Your Homework
