@@ -1,1 +1,1 @@
-Becky Hsu -- [Blog post](https://www.notion.so/Introduction-to-Computational-Media-ddd3a4535cf5428ca9a85da500f3e084)[[Alina](https://editor.p5js.org/Becky1030/sketches/eaXdTXoMf)]
+Becky Hsu -- [Blog post](https://www.notion.so/Introduction-to-Computational-Media-ddd3a4535cf5428ca9a85da500f3e084)[[Becky](https://editor.p5js.org/Becky1030/sketches/eaXdTXoMf)]
