@@ -47,6 +47,7 @@
 - Lisa(Hokyeong) Jeong - [Blog Post](https://www.notion.so/W1-Assignment-5c0fc9849766414a96ad212f13a3e227), [Lisa](https://editor.p5js.org/lisa2294/sketches/IVmSjySSK)
 - Becky Hsu -- [Blog Post](https://www.notion.so/Introduction-to-Computational-Media-ddd3a4535cf5428ca9a85da500f3e084), [Becky](https://editor.p5js.org/Becky1030/sketches/eaXdTXoMf)
 - Han ZHANG -- [blog post](https://hanblog.cargo.site/main-page), [Han](https://editor.p5js.org/hz1805/sketches/7DHnETR80) and [Han (all inside the setup()without interaction)](https://editor.p5js.org/hz1805/sketches/nfwh7J9Nn)
+- Sophie Lee (Hyunju) -- [Blog Post](https://www.notion.so/Intro-to-Comp-Media-b9af90f324e24bec8db11cbc6044df1d), [Sophie](https://editor.p5js.org/sophiehjlee/sketches/fQ6yUofTz)
 
 *****
 
