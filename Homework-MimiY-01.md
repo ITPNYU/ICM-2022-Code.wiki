@@ -49,7 +49,7 @@
 - Han ZHANG -- [blog post](https://hanblog.cargo.site/main-page), [Han](https://editor.p5js.org/hz1805/sketches/7DHnETR80) and [Han (all inside the setup()without interaction)](https://editor.p5js.org/hz1805/sketches/nfwh7J9Nn)
 - Sophie Lee (Hyunju) -- [Blog Post](https://www.notion.so/Intro-to-Comp-Media-b9af90f324e24bec8db11cbc6044df1d), [Sophie](https://editor.p5js.org/sophiehjlee/sketches/fQ6yUofTz)
 - Sarah Mok -- [Blog Post](https://www.notion.so/ICM-Wk-1-d977f294e9554e05a0f8556b26bd12e4), [Sarah](https://editor.p5js.org/moksje/sketches/43qnUsSEn)
-- Tom Xia -- [blog post] (https://tomxia.notion.site/ICM-fb37c874591b4511971e909e08856f77), [Tom] (https://editor.p5js.org/TomXia/sketches/L5fEC7KTH)
+- Tom Xia -- [blog post](https://tomxia.notion.site/W01_Self-Portrait-747355e707984ef3b9cff9a2eb68948a), [Tom](https://editor.p5js.org/TomXia/sketches/L5fEC7KTH)
 
 *****
 
