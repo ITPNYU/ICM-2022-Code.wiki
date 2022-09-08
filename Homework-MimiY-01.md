@@ -41,7 +41,7 @@
 - Elif Ergin - Blog Post, https://editor.p5js.org/zelifergin/sketches/0JiFk5ONw
 - Yuxuan Qi -- [Blog Post](https://www.notion.so/Week-1-9a916225caec4f668a265695f2356440), [Yuxuan](https://editor.p5js.org/yuxuanqi9817/sketches/HsaUuM8Rn)
 - Maria Martinez -- [Blog Post](https://mpm9038.wixsite.com/maria-s-creative-sui/post/artist-turned-coder), [Maria](https://editor.p5js.org/mpm9038/sketches/8KoPZphJI)
-- Alina Gardamshina -- [[Alina](https://editor.p5js.org/AliG3386/sketches/G7PHQuBrl)]
+- Alina Gardamshina -- [Blog post](https://medium.com/@ag3386/intro-to-comp-media-b776a09358f2)[[Alina](https://editor.p5js.org/AliG3386/sketches/G7PHQuBrl)]
 - Lisa(Hokyeong) Jeong - [Blog Post](https://www.notion.so/W1-Assignment-5c0fc9849766414a96ad212f13a3e227), [Lisa](https://editor.p5js.org/lisa2294/sketches/IVmSjySSK)
 
 *****
