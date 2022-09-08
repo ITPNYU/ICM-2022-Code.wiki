@@ -40,7 +40,7 @@
 - Mary(ia) Markhvida -- [blog post](https://wp.nyu.edu/mary_mark/category/icm/) -- [MARY](https://editor.p5js.org/mary-mark/sketches/6xJMKtcNk)
 - Bosung Kim -- [blog post](https://bosungdesigns.com/ICM-Week-1), [Bo](https://editor.p5js.org/Bosung/sketches/IedlTKwz5)
 - Zoe Margolis -- [Blog Post](https://zoemargolis.notion.site/Week-1-b331e8bb7c0d42c896360555891219d5), [Zoe](https://editor.p5js.org/zoemargolis/sketches/Ww_ufX6ba)
-- Elif Ergin - (blog post) https://zelifergin.cargo.site/Computational-Media ,(Portrait) https://editor.p5js.org/zelifergin/sketches/0JiFk5ONw
+- Elif Ergin - (blog post) https://zelifergin.cargo.site/Computational-Media ,(Portrait) https://editor.p5js.org/zelifergin/sketches/0JiFk5ONw -- I'm sorry I just couldn't insert the links.
 - Yuxuan Qi -- [Blog Post](https://www.notion.so/Week-1-9a916225caec4f668a265695f2356440), [Yuxuan](https://editor.p5js.org/yuxuanqi9817/sketches/HsaUuM8Rn)
 - Maria Martinez -- [Blog Post](https://mpm9038.wixsite.com/maria-s-creative-sui/post/artist-turned-coder), [Maria](https://editor.p5js.org/mpm9038/sketches/8KoPZphJI)
 - Alina Gardamshina -- [Blog post](https://medium.com/@ag3386/intro-to-comp-media-b776a09358f2)[[Alina](https://editor.p5js.org/AliG3386/sketches/G7PHQuBrl)]
