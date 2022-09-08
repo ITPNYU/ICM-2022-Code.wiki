@@ -33,8 +33,10 @@
   ellipseMode(CENTER);
   ellipse(250,200,170,270);
 ```
+  - Austen -- Is there a better way to manage color variables? I find it inconvenient to define colors with their rgb coding every time I fill a shape. Is it possible to define all the colors in the first place and call the color variable when I fill the shapes? 
 
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
    - Cesar Loayza -- [Portrait of my soul // or not](https://doyouthinkimloco.notion.site/Portrait-of-my-soul-or-not-d35e14d0f3574ac79c439f88892cc9ad)
    - Lang Qin -- [ITP blog - ICM](https://wp.nyu.edu/langq/category/icm/)
+   - Austen Li -- [blog post](https://yl5661.wordpress.com/2022/09/07/my-self-portrait/), [my self portrait](https://editor.p5js.org/austenoooo/sketches/KfJq1ISne)
