@@ -30,6 +30,7 @@
    - What are some shortcuts for getting a specific color? 
    - How to set a time duration for the animation using “var” and “let”?
    - How to animate the background color to make it switch between preset color schemes?
+   - How to make an ellipse or any other shapes askew? (not just horizontal or vertical)
 
 
 ### Add Your Homework
