@@ -80,3 +80,4 @@ https://editor.p5js.org/
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
+     Bingrui Fan --[blog post] https://www.notion.so/ICM-Blog-0791cf1494ed43c3a0cd94ede7411c4d, [self portrait] https://editor.p5js.org/ruiruifane/full/3ijEYlbl1
