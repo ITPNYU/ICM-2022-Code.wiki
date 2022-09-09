@@ -41,8 +41,8 @@ https://editor.p5js.org/
 # Week 2
 
 * RESOURCES FROM CLASS:
-   * [Moving to the corners.](https://editor.p5js.org/icm4.0/sketches/dze-1JdeL)
-   * [rect() and line()](https://editor.p5js.org/icm4.0/sketches/o5_TuxeE6)
+   * [Moving to the corners.](https://editor.p5js.org/icm4.0/sketches/NkUwUy-nn)
+   * [rect() and line()](https://editor.p5js.org/icm4.0/sketches/fGrxR9G8i)
 
 * TEST YOURSELF: 
 [Worksheet](https://docs.google.com/document/d/1Ub5WAXfsjWNXgwl3SWJ0OZqNNv8QQjA5Oj-4LYvRX24/edit?usp=sharing) Post a url to your answers on the Google Doc.
