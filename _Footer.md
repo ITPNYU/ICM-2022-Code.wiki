@@ -5,3 +5,7 @@ Sketch [Self Portrait](https://editor.p5js.org/dipikatitus/sketches/t3w7mJsWH)
 Xiaoran Chen - Blog [Week 1](https://www.notion.so/ICM-WEEK-1-HOMEWORK-5950a78e2d3c41e297ef03ef45cd8d57)
 
 Sketch [self Portrait](https://editor.p5js.org/cxran999/sketches/h6CEbM0W1)
+
+Yuke Ding - Blog [Week 1](https://noble-crate-609.notion.site/Week1-Drawing-cb53bb97dcb049e9aa7af058f581cc95)
+
+Sketch [self Portrait](https://editor.p5js.org/DingYuke-haha/sketches/hI_LnKdgp)
