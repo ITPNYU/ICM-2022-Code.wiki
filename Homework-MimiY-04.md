@@ -35,7 +35,7 @@ https://editor.p5js.org/
 - Dongxu Xie [[Documentation ](https://wp.nyu.edu/tischschoolofthearts-dx444_icm_documentation/2022/09/09/dongxus-icm-documentation_001/) ] [S[Portrait ](https://editor.p5js.org/dx444/sketches/FH5kEMCjs) ]
 - Rongshan Liu - Blog [Week 1](https://www.notion.so/ICM-Week1-3cfd5b0d83264475b0b80e20a57c2f69), [Self Portrait]--- --- 
 - Bingrui Fan [[week 1]](https://www.notion.so/ICM-Blog-0791cf1494ed43c3a0cd94ede7411c4d),[Portrait](https://editor.p5js.org/ruiruifane/sketches/3ijEYlbl1)
-- Becky Hsu -- [Blog Post](https://www.notion.so/Introduction-to-Computational-Media-ddd3a4535cf5428ca9a85da500f3e084), [Becky](https://editor.p5js.org/Becky1030/sketches/eaXdTXoMf)
+- Becky Hsu -- [Blog Post](https://www.notion.so/Week-1-c235b00edfdd4dc8b001eb4e4da91193), [Becky](https://editor.p5js.org/Becky1030/sketches/eaXdTXoMf)
 ***
 
 # Week 2
