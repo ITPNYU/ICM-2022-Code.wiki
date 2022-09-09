@@ -39,6 +39,10 @@
 
 For functions like line or point where the command is stroke and not fill, do you always have to close that stroke before the next command? I found that without closing it with the noStroke it impacted the rest of my code.
 
+   - Lang -- Is it possible to rotate the ellipse’s angle in P5.js? There are some places where ellipses are better looking and easier to use than Beizer.
+             Is it possible to fill gradient color?
+             Is there any functions that can be used to simplify the code for graphs with a finite number of repetitions, just changing position and color?
+
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
    - Cesar Loayza -- [Portrait of my soul // or not](https://doyouthinkimloco.notion.site/Portrait-of-my-soul-or-not-d35e14d0f3574ac79c439f88892cc9ad)
