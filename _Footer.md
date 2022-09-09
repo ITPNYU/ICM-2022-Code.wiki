@@ -15,3 +15,7 @@ Levitia Sinurat - Blog [Week 1](https://lvtss.notion.site/ICM-Week-1-Why-ICM-and
 Sketch [Self Portrait](https://editor.p5js.org/lvtss/sketches/-BlYDBSAG) 
 
 Dongxu Xie [[Documentation ](https://wp.nyu.edu/tischschoolofthearts-dx444_icm_documentation/2022/09/09/dongxus-icm-documentation_001/) ] [S[Portrait ](https://editor.p5js.org/dx444/sketches/FH5kEMCjs) ]
+
+Rongshan Liu - Blog [Week 1](https://www.notion.so/ICM-Week1-3cfd5b0d83264475b0b80e20a57c2f69)
+
+Sketch [Self Portrait](https://editor.p5js.org/ElodieLiu/sketches/-GQEqIWiw)
