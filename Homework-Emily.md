@@ -48,4 +48,4 @@ For functions like line or point where the command is stroke and not fill, do yo
    - Cesar Loayza -- [Portrait of my soul // or not](https://doyouthinkimloco.notion.site/Portrait-of-my-soul-or-not-d35e14d0f3574ac79c439f88892cc9ad)
    - Lang Qin -- [ITP blog - ICM](https://wp.nyu.edu/langq/category/icm/)
    - Austen Li -- [blog post](https://yl5661.wordpress.com/2022/09/07/my-self-portrait/), [my self portrait](https://editor.p5js.org/austenoooo/sketches/KfJq1ISne)
-   - Dre Jacome - [self portrait](https://editor.p5js.org/jacome.andrea/sketches/nCtiSmRRB)
+   - Dre Jacome - [self portrait](https://editor.p5js.org/jacome.andrea/sketches/nCtiSmRRB), [blogpost](https://drebaebae.wordpress.com/2022/09/08/portrait-o/)
