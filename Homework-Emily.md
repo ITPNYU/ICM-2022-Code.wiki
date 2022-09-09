@@ -1,6 +1,15 @@
 # Week 2
 
 * RESOURCES FROM CLASS:
+   * Cool Relationship Examples:
+      * [Flocking](https://p5js.org/examples/simulate-flocking.html)
+      * [Smoke Particle](https://p5js.org/examples/simulate-smokeparticles.html)
+      * [Recursive Tree](https://p5js.org/examples/simulate-recursive-tree.html)
+      * [Chain](https://p5js.org/examples/simulate-chain.html)
+   * Functions you might want to use:
+      * [`dist()`](https://p5js.org/reference/#/p5/dist)
+      * [`map()`](https://p5js.org/reference/#/p5/map)
+      * [`random()`](https://p5js.org/reference/#/p5/random)
 
 * TEST YOURSELF: 
 [Worksheet](https://docs.google.com/document/d/18eJqSI_UOEnyQCOw_mXbzmXeuaWIC6aw-O8h3A-5Mes/edit?usp=sharing) Post a url to your answers on the Google Doc.
