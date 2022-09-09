@@ -41,7 +41,7 @@
 # Week 1
 * RESOURCES FROM CLASS:
    - [p5 Reference](https://p5js.org/reference/)
-   - [Order of Operations Example](https://editor.p5js.org/icm4.0/sketches/azqQs05hz)
+   - [Order of Operations Example](https://editor.p5js.org/madebyemily/sketches/Akw8uYMD4)
    - [Slides](https://drive.google.com/file/d/17_T6XXva9o1zbNQmNVYLiW7DJgp3WquY/view?usp=sharing)
 
 * SET UP:
