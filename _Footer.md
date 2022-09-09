@@ -9,3 +9,7 @@ Sketch [self Portrait](https://editor.p5js.org/cxran999/sketches/h6CEbM0W1)
 Yuke Ding - Blog [Week 1](https://noble-crate-609.notion.site/Week1-Drawing-cb53bb97dcb049e9aa7af058f581cc95)
 
 Sketch [self Portrait](https://editor.p5js.org/DingYuke-haha/sketches/hI_LnKdgp)
+
+Levitia Sinurat - Blog [Week 1](https://lvtss.notion.site/ICM-Week-1-Why-ICM-and-other-Reflections-113f6ed8c118401b9a6c504fa7a56966) 
+Sketch [Self Portrait] (https://editor.p5js.org/lvtss/sketches/-BlYDBSAG)
+
