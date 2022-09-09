@@ -98,6 +98,7 @@
 - Sarah Mok -- [Blog Post](https://www.notion.so/ICM-Wk-1-d977f294e9554e05a0f8556b26bd12e4), [Sarah](https://editor.p5js.org/moksje/sketches/43qnUsSEn)
 - Tom Xia -- [blog post](https://tomxia.notion.site/W01_Self-Portrait-747355e707984ef3b9cff9a2eb68948a), [Tom](https://editor.p5js.org/TomXia/sketches/L5fEC7KTH)
 - Hank Hsu -- [blog post](https://hank.super.site/icm-blog/week-1), [Hank](https://editor.p5js.org/hankisthatyou/sketches/7u0ePKWK3)
+- Anvay Kantak -- [Anvay](https://editor.p5js.org/anvay11/sketches/GslZkf2Bp)
 
 *****
 
