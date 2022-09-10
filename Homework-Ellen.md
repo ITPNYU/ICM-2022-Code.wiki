@@ -9,7 +9,7 @@
 
 ## Contents
 - [About Our Course](https://github.com/ITPNYU/ICM-2022-Code/wiki/Homework-Ellen-06#about-our-course)
-- [Week 1 • Sept 6 • Introduction and Drawing in p5.js](https://github.com/ITPNYU/ICM-2022-Code/wiki/Homework-Ellen-06#week-1--sept-6--introduction-and-drawing-in-p5js)
+- [Week 1 • Sept 6 • Introduction and Drawing in p5.js](https://github.com/ITPNYU/ICM-2022-Code/wiki/Homework-Ellen#week-1--sept-6--introduction-and-drawing-in-p5js)
 - Week 2 • Sept 13 • Animation with Variables
 - Week 3 • Sept 20 • Interaction with Conditionals
 - Week 4 • Sept 27 • Repetition with Loops
