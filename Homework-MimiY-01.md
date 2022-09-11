@@ -93,7 +93,7 @@
 - Alina Gardamshina -- [Blog post](https://medium.com/@ag3386/intro-to-comp-media-b776a09358f2)[[Alina](https://editor.p5js.org/AliG3386/sketches/G7PHQuBrl)]
 - Lisa(Hokyeong) Jeong - [Blog Post](https://www.notion.so/W1-Assignment-5c0fc9849766414a96ad212f13a3e227), [Lisa](https://editor.p5js.org/lisa2294/sketches/IVmSjySSK)
 - Han ZHANG -- [blog post](https://hanblog.cargo.site/main-page), [Han](https://editor.p5js.org/hz1805/sketches/7DHnETR80) and [Han (all inside the setup()without interaction)](https://editor.p5js.org/hz1805/sketches/nfwh7J9Nn)
-- Sophie Lee (Hyunju) -- [[Blog post]](https://obsidian-coelurus-1a1.notion.site/Week-1-f522aa2bf2ef4f3f863fe81872cc6cd2), [Sophie](https://editor.p5js.org/sophiehjlee/sketches/fQ6yUofTz)
+- Sophie Lee (Hyunju) -- [Blog post](https://obsidian-coelurus-1a1.notion.site/Intro-to-Comp-Media-b9af90f324e24bec8db11cbc6044df1d), [Sophie](https://editor.p5js.org/sophiehjlee/sketches/fQ6yUofTz)
 - Sarah Mok -- [Blog Post](https://www.notion.so/ICM-Wk-1-d977f294e9554e05a0f8556b26bd12e4), [Sarah](https://editor.p5js.org/moksje/sketches/43qnUsSEn)
 - Tom Xia -- [blog post](https://tomxia.notion.site/W01_Self-Portrait-747355e707984ef3b9cff9a2eb68948a), [Tom](https://editor.p5js.org/TomXia/sketches/L5fEC7KTH)
 - Hank Hsu -- [blog post](https://hank.super.site/icm-blog/week-1), [Hank](https://editor.p5js.org/hankisthatyou/sketches/7u0ePKWK3)
