@@ -39,11 +39,21 @@
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
- 
+   - I like to use conditionals, it allows me to put bounderies/limits to element’s movement but I don’t know if there is a more efficient way of doing it without conditionals but keeping it flexible/variable (not static with fixed numbers).
 
+```javascript 
+  if(mouseY<175){
+     yiris = 175
+     } else if(mouseY>189) {
+     yiris = 189;
+  } else {
+    yiris = mouseY;
+  }
+```
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
+   * César Loayza -- [Emotional transition](https://doyouthinkimloco.notion.site/Emotional-transition-6a746bb5b986412e8284b4165cbddc12)
 
 ***
 
