@@ -39,7 +39,7 @@
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
-   - I like to use conditionals, it allows me to put bounderies/limits to element’s movement but I don’t know if there is a more efficient way of doing it without conditionals but keeping it flexible/variable (not static with fixed numbers).
+   - César Loayza. I like to use conditionals, it allows me to put bounderies/limits to element’s movement but I don’t know if there is a more efficient way of doing it without conditionals but keeping it flexible/variable (not static with fixed numbers). The variable "yiris" will store mouseY value but only between 175 and 189 (limits).
 
 ```javascript 
   if(mouseY<175){
