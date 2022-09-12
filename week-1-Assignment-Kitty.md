@@ -1,0 +1,1 @@
+Here is the link to the drawing and blog post: https://nagikoriizayoi614157203.wordpress.com/2022/09/06/icmweek-1-assignment/
