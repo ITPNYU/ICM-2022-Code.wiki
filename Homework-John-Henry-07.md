@@ -2,7 +2,7 @@ ICM Section 07 • Meeting Tuesday 12:10PM - 2:40PM EST  ET in Room 411
 
 ## Contents
 - [Week 1 • Sept 6 • Introduction and Drawing in p5.js](#week-1--sept-6--introduction-and-drawing-in-p5js)
-- Week 2 • Sept 13 • Animation with Variables
+- [Week 2 • Sept 13 • Animation with Variables](#week-2--sept-13--animation-with-variables)
 - Week 3 • Sept 20 • Interaction with Conditionals
 - Week 4 • Sept 27 • Repetition with Loops
 - Week 5 • Oct 4 • Organization with Functions
@@ -56,3 +56,50 @@ All assignments are **due the night before class**
 - WATCH (AFTER EXERCISES) • [Coding Train Videos 2.1-2.5](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/1-mouseX-mouseY) about variables, `random()`, and `map()` ~1hr
 - WATCH • [Eyeo 2019 - Amon Millner](https://vimeo.com/355843375) ~40min
 
+---
+
+## Week 2 • Sept 13 • Animation with Variables
+
+### [Week 2 Slides](https://docs.google.com/presentation/d/1uRyV7Y1cju_E7b0R_KVkMpGsk1M_HErk9lpZdb41cq8/edit#slide=id.p)
+
+### [Week 2 Syllabus Resources](https://github.com/ITPNYU/ICM-2022-Code/blob/master/weeks/02_animation.md)
+
+### [ICM s7 2022 - Homework Form (Responses)](https://docs.google.com/spreadsheets/d/1kOup4SLWD7v_J7X0nYDsj4P8UEydK7MxlYztY2b43Pw/edit?resourcekey#gid=674775240)
+
+### In class:
+- Share our homework
+- Logging values to the Console
+- Introduction to variables
+- `setup()` vs `draw()`
+- Animating shapes
+- p5's system variables
+
+### Review Example:
+- [1.2 draw_shapes_ui](https://editor.p5js.org/jht1493/sketches/DGQoBYV9x) Coordinates and Color. Why Shapes sometimes green?
+
+### Video Examples:
+- [p5js Code! - 2.1 - mouseX,mouseY](https://editor.p5js.org/codingtrain/sketches/IeblvUQrf)
+- [p5js Code! - 2.2 - make your own variable](https://editor.p5js.org/codingtrain/sketches/xPXNdPy17)
+- [p5.js Code! - 2.4 random() - Random Square Design](https://editor.p5js.org/codingtrain/sketches/Sl8ml_Lz8)
+
+### Remix Examples:
+- [circleX modulo](https://editor.p5js.org/jht1493/sketches/JVoQAP3aM)
+- [circleX follow](https://editor.p5js.org/jht1493/sketches/S6fXsaBIi) Designing an algorithm
+- [circleX buttons](https://editor.p5js.org/jht1493/sketches/L55nCCMds)
+
+### Assignment due the night before our next class:
+
+- PRACTICE • [Week 2 Worksheet](https://docs.google.com/document/d/15P--xFVTGqYmkvuyLlrvUGbwPpY5z66gluz1md8RdVU/edit)
+- CREATE • Assignment #2
+    Create a sketch that includes (all of these):
+    * One element controlled by the mouse.
+    * One element that changes over time, independently of the mouse.
+    * One element that is different every time you run the sketch.
+
+    You can choose to build off of your week 1 design, but I might suggest starting over and working with one or two simple shapes in order to emphasize practicing with variables.  See if you can eliminate all (or as much as you can) hard-coded numbers from the sketch.
+
+    - Submit on [our homework form](https://docs.google.com/forms/d/1_6jNX2XQW6MtVPEczykLWF0bvdo72sCCTBTXYFezu6Y/). 
+
+- WATCH, READ, RUN CODE:
+    - [Coding Train Videos 3.1 - 3.4](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) ~1hr | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   - Getting Started with p5: Chapter 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
