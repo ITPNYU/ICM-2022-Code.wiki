@@ -106,6 +106,7 @@ A big part of learning at ITP is learning from each other. Share your work and i
 - [organze variables into objects](https://editor.p5js.org/enickles/sketches/BgzxKE7IH)
 - [style settings in `draw()`](https://editor.p5js.org/enickles/sketches/1AgFDNfOt)
 - [responsive rect](https://editor.p5js.org/enickles/sketches/L-k7iGM6q)
+- [responsive rect automatic](https://editor.p5js.org/enickles/sketches/IO3BqMvT5) (with `windowWidth()`,`windowHeight()`, and `function windowResized()`)
 - Drawing arcs and curves
     - [p5 Learn: Arcs and Curves](https://p5js.org/learn/curves.html)
     - [How to Draw Arcs in p5.js](https://www.youtube.com/watch?v=IWLpIJMVRtg)
