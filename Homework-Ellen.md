@@ -106,8 +106,9 @@ A big part of learning at ITP is learning from each other. Share your work and i
 - [organze variables into objects](https://editor.p5js.org/enickles/sketches/BgzxKE7IH)
 - [style settings in `draw()`](https://editor.p5js.org/enickles/sketches/1AgFDNfOt)
 - [responsive rect](https://editor.p5js.org/enickles/sketches/L-k7iGM6q)
-- Drawing curves
+- Drawing arcs and curves
     - [p5 Learn: Arcs and Curves](https://p5js.org/learn/curves.html)
+    - [How to Draw Arcs in p5.js](https://www.youtube.com/watch?v=IWLpIJMVRtg)
     - Allison Parrish's [`quadraticVertex()`](https://editor.p5js.org/allison.parrish/sketches/HysPl9FT7) and [`bezier()`](https://editor.p5js.org/allison.parrish/sketches/H1QQ3Nt67) demos 
     - Programming Design Systems [curve animations](https://programmingdesignsystems.com/shape/custom-shapes/index.html#custom-shapes-pANLh0l) (scroll down) 
 - Rotating and drawing custom shapes
