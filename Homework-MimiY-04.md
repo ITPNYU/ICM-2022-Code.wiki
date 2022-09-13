@@ -82,6 +82,8 @@ https://editor.p5js.org/
 - Rongshan Liu - Blog [Week 1](https://www.notion.so/ICM-Week1-3cfd5b0d83264475b0b80e20a57c2f69), [Self Portrait]--- --- 
 - Bingrui Fan [[week 1]](https://www.notion.so/ICM-Blog-0791cf1494ed43c3a0cd94ede7411c4d),[Portrait](https://editor.p5js.org/ruiruifane/sketches/3ijEYlbl1)
 - Becky Hsu -- [Blog Post](https://www.notion.so/Week-1-c235b00edfdd4dc8b001eb4e4da91193), [Becky](https://editor.p5js.org/Becky1030/sketches/eaXdTXoMf)
+- YiChun Lan -- [blog post](https://yichunlan.com/ICM_code_week1), [LAN](http://editor.p5js.org/yichun/sketches/lCOE8l07s)
+
 ***
 
 # Week 2
