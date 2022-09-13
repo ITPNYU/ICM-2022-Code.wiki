@@ -103,7 +103,6 @@ A big part of learning at ITP is learning from each other. Share your work and i
 - [console.log with variables](https://editor.p5js.org/enickles/sketches/8TTyoFGhP)
 - [animated shape](https://editor.p5js.org/enickles/sketches/yAfDqOmXo)
 - [variable scope](https://editor.p5js.org/enickles/sketches/bU1T5LQUa)
-- [organze variables into objects](https://editor.p5js.org/enickles/sketches/BgzxKE7IH)
 - [style settings in `draw()`](https://editor.p5js.org/enickles/sketches/1AgFDNfOt)
 - [responsive rect](https://editor.p5js.org/enickles/sketches/L-k7iGM6q)
 - [responsive rect automatic](https://editor.p5js.org/enickles/sketches/IO3BqMvT5) (with `windowWidth()`,`windowHeight()`, and `function windowResized()`)
