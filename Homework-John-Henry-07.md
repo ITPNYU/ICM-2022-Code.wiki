@@ -70,7 +70,6 @@ All assignments are **due the night before class**
 - Share our homework
 - Logging values to the Console
 - Introduction to variables
-- `setup()` vs `draw()`
 - Animating shapes
 - p5's system variables
 
@@ -83,9 +82,9 @@ All assignments are **due the night before class**
 - [p5.js Code! - 2.4 random() - Random Square Design](https://editor.p5js.org/codingtrain/sketches/Sl8ml_Lz8)
 
 ### Remix Examples:
-- [circleX modulo](https://editor.p5js.org/jht1493/sketches/JVoQAP3aM)
-- [circleX follow](https://editor.p5js.org/jht1493/sketches/S6fXsaBIi) Designing an algorithm
-- [circleX buttons](https://editor.p5js.org/jht1493/sketches/L55nCCMds)
+- [circleX modulo](https://editor.p5js.org/jht1493/sketches/JVoQAP3aM) Expressions
+- [circleX follow](https://editor.p5js.org/jht1493/sketches/S6fXsaBIi) Building an algorithm
+- [circleX buttons](https://editor.p5js.org/jht1493/sketches/L55nCCMds) Variables for animation
 
 ### Assignment due the night before our next class:
 
