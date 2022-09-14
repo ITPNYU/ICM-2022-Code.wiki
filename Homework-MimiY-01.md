@@ -120,4 +120,4 @@
  
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
-
+[Blogpost](https://www.notion.so/annanikakinyu/Week-2-2dfea4dd99904bdc8fb4482f230f4e9b)
