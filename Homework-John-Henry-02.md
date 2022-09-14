@@ -2,7 +2,7 @@ ICM Section 02 • Meeting Wednesday 12:10PM - 2:40PM EST  ET in Room 411
 
 ## Contents
 - [Week 1 • Sept 7 • Introduction and Drawing in p5.js](#week-1--sept-7--introduction-and-drawing-in-p5js)
-- Week 2 • Sept 14 • Animation with Variables
+- [Week 2 • Sept 14 • Animation with Variables](#week-2--sept-14--animation-with-variables)
 - Week 3 • Sept 21 • Interaction with Conditionals
 - Week 4 • Sept 28 • Repetition with Loops
 - Week 5 • Oct 5 • Organization with Functions
