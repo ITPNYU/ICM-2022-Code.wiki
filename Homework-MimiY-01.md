@@ -95,6 +95,7 @@
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
    * Maria Martinez -- [blog post](https://mpm9038.wixsite.com/maria-s-creative-sui/post/day-and-night)
+* Anna Nikaki -- [blogpost] --[project1](https://editor.p5js.org/anikaki/sketches/uKd6LPlF8)
 
 *****
 
@@ -120,4 +121,4 @@
  
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
-[Blogpost](https://www.notion.so/annanikakinyu/Week-2-2dfea4dd99904bdc8fb4482f230f4e9b)
+
