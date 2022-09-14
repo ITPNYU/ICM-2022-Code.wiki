@@ -55,3 +55,50 @@ All assignments are **due the night before class**
 - WATCH (AFTER EXERCISES) • [Coding Train Videos 2.1-2.5](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/1-mouseX-mouseY) about variables, `random()`, and `map()` ~1hr
 - WATCH • [Eyeo 2019 - Amon Millner](https://vimeo.com/355843375) ~40min
 
+
+---
+
+## Week 2 • Sept 14 • Animation with Variables
+
+### [Week 2 Slides](https://docs.google.com/presentation/d/1qmhZE2ISXvssm7Q1FhlGOS5bNl1WXw_zmJzK07dIdvY/edit#slide=id.g15450b93497_0_0)
+
+### [Week 2 Syllabus Resources](https://github.com/ITPNYU/ICM-2022-Code/blob/master/weeks/02_animation.md)
+
+### [ICM s2 2022 - Homework Form (Responses)](https://docs.google.com/spreadsheets/d/1d9DlZM6xWYV5bMRF6P81OBjlPTfL7r0_PKmF0R8KYbQ/edit?resourcekey#gid=1482620931)
+
+### In class:
+- Share our homework
+- Logging values to the Console
+- Introduction to variables
+- Animating shapes
+- p5's system variables
+
+### Review Example:
+- [1.2 draw_shapes_ui](https://editor.p5js.org/jht1493/sketches/DGQoBYV9x) Coordinates and Color. Why Shapes sometimes green?
+
+### Video Examples:
+- [p5js Code! - 2.1 - mouseX,mouseY](https://editor.p5js.org/codingtrain/sketches/IeblvUQrf)
+- [p5js Code! - 2.2 - make your own variable](https://editor.p5js.org/codingtrain/sketches/xPXNdPy17)
+- [p5.js Code! - 2.4 random() - Random Square Design](https://editor.p5js.org/codingtrain/sketches/Sl8ml_Lz8)
+
+### Remix Examples:
+- [circleX modulo](https://editor.p5js.org/jht1493/sketches/JVoQAP3aM) Expressions
+- [circleX follow](https://editor.p5js.org/jht1493/sketches/S6fXsaBIi) Building an algorithm
+- [circleX buttons](https://editor.p5js.org/jht1493/sketches/L55nCCMds) Variables for animation
+
+### Assignment due the night before our next class:
+
+- PRACTICE • [Week 2 Worksheet](https://docs.google.com/document/d/1xjYatXZVa0IPOspLirhqDm0V3Z53p9EJzyWWlY4Kn_Y/edit)
+- CREATE • Assignment #2
+    Create a sketch that includes (all of these):
+    * One element controlled by the mouse.
+    * One element that changes over time, independently of the mouse.
+    * One element that is different every time you run the sketch.
+
+    You can choose to build off of your week 1 design, but I might suggest starting over and working with one or two simple shapes in order to emphasize practicing with variables.  See if you can eliminate all (or as much as you can) hard-coded numbers from the sketch.
+
+    - Submit on [our homework form](https://docs.google.com/forms/d/1KDQVoxeFZhaDCSlmlRQfXMVYMfKMFKL7zEUqCtlzk38/edit). 
+
+- WATCH, READ, RUN CODE:
+    - [Coding Train Videos 3.1 - 3.4](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) ~1hr | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   - Getting Started with p5: Chapter 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
