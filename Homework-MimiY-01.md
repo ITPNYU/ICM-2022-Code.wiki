@@ -94,6 +94,7 @@
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
+   * Maria Martinez -- [blog post](https://mpm9038.wixsite.com/maria-s-creative-sui/post/day-and-night)
 
 *****
 
