@@ -43,7 +43,7 @@
    * Maria Martinez -- [blog post](https://mpm9038.wixsite.com/maria-s-creative-sui/post/day-and-night)
    * Anna Nikaki -- [[blogpost](https://www.notion.so/annanikakinyu/Week-2-2dfea4dd99904bdc8fb4482f230f4e9b)] --[project1](https://editor.p5js.org/anikaki/sketches/uKd6LPlF8)--[project 2](https://editor.p5js.org/anikaki/sketches/mgbtm7rCd)
    * Hank Hsu -- [blog post](https://hank.super.site/icm-blog/the-feeling-of-computation)
-   * Bosung Kim -- [blog post](https://bosungdesigns.com/ICM-week-2), [Bosung](https://editor.p5js.org/Bosung/sketches/N7MKkU-8I)]
+   * Bosung Kim -- [blog post](https://bosungdesigns.com/ICM-week-2), [Bosung](https://editor.p5js.org/Bosung/sketches/N7MKkU-8I)
    * Maryia Markhvida -- [blog post](https://wp.nyu.edu/mary_mark/category/icm/)
    * Sarah Mok -- [[blog post](https://www.notion.so/ICM-Wk2-22b919bbbb6e4362ae313d053f1e2a47)](https://www.notion.so/Everything-is-related-to-everything-else-1d60d9d9f0744d22a689bc1b30326ff8)
    * Nakyung Youn-- [blog post](https://www.notion.so/ICM-W2-79cfbca03c1c4f6d82cc4ae35321ad78)
