@@ -1,3 +1,28 @@
+# Week 3
+
+* RESOURCES FROM CLASS:
+
+* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1zE8_gu6RX6PZxxnhNwNQPChuje1tKbcn1CYPkfSmzY0/edit?usp=sharing)
+
+* DO: Use conditional statements to control the flow of your programs. Create a sketch that asks you to make difficult choices that have either small, medium or large consequences. 
+   - Which choices are easier, harder? Which choices are false choices?
+   - What internal or external factors influence the choice? How do others’ choices affect your choices?
+   - What choices surprise you with unexpected outcomes?
+   - Can you combine choices to create hard-to-predict results? (Hint: Use && and ||) 
+   - *Work in Pairs* Can you divide an idea into two parts and combine those parts?  (e.g. One of you codes the input behaviors (if statement) and the other one codes the output behaviors (what to do if it’s true.) Can you swap sketches and riff off of your partner's work? Provide 1 sketch link per pair, however clearly describe who did what in the code.   
+
+* READ / WATCH
+   * [Videos 4.1-4.2](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals)(~25min) in the learning p5.js series. | [Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   * Chapter 4.5-4.13 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) | [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
+
+* ASK
+   - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+ 
+#### Homework Links: 1 Sketch Per Pair
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
+
+***
+
 # Week 2
 
 * RESOURCES FROM CLASS:
@@ -113,26 +138,5 @@
 
 *****
 
-# Week 3
 
-* RESOURCES FROM CLASS:
-
-* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1zE8_gu6RX6PZxxnhNwNQPChuje1tKbcn1CYPkfSmzY0/edit?usp=sharing)
-
-* DO: Use conditional statements to control the flow of your programs. Create a sketch that asks you to make difficult choices that have either small, medium or large consequences. 
-   - Which choices are easier, harder? Which choices are false choices?
-   - What internal or external factors influence the choice? How do others’ choices affect your choices?
-   - What choices surprise you with unexpected outcomes?
-   - Can you combine choices to create hard-to-predict results? (Hint: Use && and ||) 
-   - *Work in Pairs* Can you divide an idea into two parts and combine those parts?  (e.g. One of you codes the input behaviors (if statement) and the other one codes the output behaviors (what to do if it’s true.) Can you swap sketches and riff off of your partner's work? Provide 1 sketch link per pair, however clearly describe who did what in the code.   
-
-* READ / WATCH
-   * [Videos 4.1-4.2](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals)(~25min) in the learning p5.js series. | [Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
-   * Chapter 4.5-4.13 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) | [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
-
-* ASK
-   - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
- 
-#### Homework Links: 1 Sketch Per Pair
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
 
