@@ -52,6 +52,7 @@
    * Zoe Margolis-- [Blog Post](https://zoemargolis.notion.site/Week-2-38a7e0d6f112448a92a35da221de0c90), [Zoe](https://editor.p5js.org/zoemargolis/sketches/Ww_ufX6ba)
    * Han -- [Documentation Blog](https://hanblog.cargo.site/documentation-02), [General Thoughts](https://hanblog.cargo.site/Blog-02), [Experiment 1](https://editor.p5js.org/hz1805/sketches/Z29XRygfr), [Experiment 2](https://editor.p5js.org/hz1805/sketches/kz900DXxQ)
 * Elif - [Blog](https://zelifergin.cargo.site/Computational-Media-Week-2), [[elif](https://editor.p5js.org/zelifergin/sketches/OzHihefhG)]
+* Tom Xia [[blog post](https://tomxia.notion.site/W02_Self-Portrait-II-8dd78b415fd340b9b91fefafe7961a61)]
 
 ***
 
