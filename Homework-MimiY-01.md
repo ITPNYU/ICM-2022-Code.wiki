@@ -102,6 +102,7 @@
    * Anna Nikaki -- [[blogpost](https://www.notion.so/annanikakinyu/Week-2-2dfea4dd99904bdc8fb4482f230f4e9b)] --[project1](https://editor.p5js.org/anikaki/sketches/uKd6LPlF8)--[project 2](https://editor.p5js.org/anikaki/sketches/mgbtm7rCd)
    * Hank Hsu -- [blog post](https://hank.super.site/icm-blog/the-feeling-of-computation)
    * Bosung Kim -- [blog post](url to blog), [Bosung](https://editor.p5js.org/Bosung/sketches/N7MKkU-8I)]
+   * Maryia Markhvida -- [blog post](https://wp.nyu.edu/mary_mark/category/icm/)
 
 *****
 
