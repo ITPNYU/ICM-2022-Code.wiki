@@ -56,6 +56,7 @@
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
    * César Loayza -- [Emotional transition](https://doyouthinkimloco.notion.site/Emotional-transition-6a746bb5b986412e8284b4165cbddc12)
    * Austen Li -- [Ripples](https://yl5661.wordpress.com/2022/09/15/variables-relationships/)
+   * Zichen Yuan -- [Interactive Portrait](https://yuanzichen.notion.site/My-Interactive-Portrait-59887d224ebe4bc39fe0170b6ea3af51)
 
 ***
 
