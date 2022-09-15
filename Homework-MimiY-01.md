@@ -1,6 +1,10 @@
 # Week 3
 
 * RESOURCES FROM CLASS:
+   * [Move line-rect towards mouse](https://editor.p5js.org/icm4.0/sketches/o5_TuxeE6)
+   * [3 columns](https://editor.p5js.org/icm4.0/sketches/Es_YbpwHBs)
+   * [Light Switch](https://editor.p5js.org/icm4.0/sketches/uFNAjp4NG)
+   * [Bouncing Ball](https://editor.p5js.org/icm4.0/sketches/obSg1MFfq)
 
 * TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1zE8_gu6RX6PZxxnhNwNQPChuje1tKbcn1CYPkfSmzY0/edit?usp=sharing)
 
