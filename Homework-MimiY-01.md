@@ -37,6 +37,7 @@
      constrain() but still didn’t get the ideal color change I want
    - What is the difference between “var” and “let”?
    - What’s the difference between declaring “let something = something” before function setup() and inside function draw()?
+   
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
@@ -50,6 +51,7 @@
    * Yuxuan Qi-- [blog post](https://www.notion.so/yuxuanqi/Week-2-86d59feaecc94ae292b01c5e6dce7554),[Yuxuan](https://editor.p5js.org/yuxuanqi9817/sketches/54V2lat8g)
    * Zoe Margolis-- [Blog Post](https://zoemargolis.notion.site/Week-2-38a7e0d6f112448a92a35da221de0c90), [Zoe](https://editor.p5js.org/zoemargolis/sketches/Ww_ufX6ba)
    * Han -- [Documentation Blog](https://hanblog.cargo.site/documentation-02), [General Thoughts](https://hanblog.cargo.site/Blog-02), [Experiment 1](https://editor.p5js.org/hz1805/sketches/Z29XRygfr), [Experiment 2](https://editor.p5js.org/hz1805/sketches/kz900DXxQ)
+* Elif - [Blog](https://zelifergin.cargo.site/Computational-Media-Week-2), [[elif](https://editor.p5js.org/zelifergin/sketches/OzHihefhG)]
 
 ***
 
