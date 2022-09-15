@@ -50,10 +50,12 @@
     yiris = mouseY;
   }
 ```
+  - Austen Li. How should I delete element in arrays based on certain conditions? For example, if I have the array [1, 2, 3, 4, 5, 6], and I want to delete all the odd numbers. What I thought I could do is using the for loop to loop through the entire array and delete the every odd number. However, when I delete an element during the loop, it will mess up the sequence. Is there another way to do it? 
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
    * César Loayza -- [Emotional transition](https://doyouthinkimloco.notion.site/Emotional-transition-6a746bb5b986412e8284b4165cbddc12)
+   * Austen Li -- [Ripples](https://yl5661.wordpress.com/2022/09/15/variables-relationships/)
 
 ***
 
