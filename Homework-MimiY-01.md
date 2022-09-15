@@ -91,6 +91,10 @@
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    - How do you move a shape from point A to point B
+   - similar question: How to make the animation of colors in a controlled range in order to get the exact color change we want? I tried with 
+     constrain() but still didn’t get the ideal color change I want
+   - What is the difference between “var” and “let”?
+   - What’s the difference between declaring “let something = something” before function setup() and inside function draw()?
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
