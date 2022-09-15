@@ -45,7 +45,7 @@
    * Hank Hsu -- [blog post](https://hank.super.site/icm-blog/the-feeling-of-computation)
    * Bosung Kim -- [blog post](https://bosungdesigns.com/ICM-week-2), [Bosung](https://editor.p5js.org/Bosung/sketches/N7MKkU-8I)
    * Maryia Markhvida -- [blog post](https://wp.nyu.edu/mary_mark/category/icm/)
-   * Sarah Mok -- [[blog post](https://www.notion.so/ICM-Wk2-22b919bbbb6e4362ae313d053f1e2a47)](https://www.notion.so/Everything-is-related-to-everything-else-1d60d9d9f0744d22a689bc1b30326ff8)
+   * Sarah Mok -- [[blog post](https://www.notion.so/Everything-is-related-to-everything-else-1d60d9d9f0744d22a689bc1b30326ff8)]([Sarah](https://editor.p5js.org/moksje/sketches/1bkFZNxAv ))
    * Nakyung Youn-- [blog post](https://www.notion.so/ICM-W2-79cfbca03c1c4f6d82cc4ae35321ad78)
    * Yuxuan Qi-- [blog post](https://www.notion.so/yuxuanqi/Week-2-86d59feaecc94ae292b01c5e6dce7554),[Yuxuan](https://editor.p5js.org/yuxuanqi9817/sketches/54V2lat8g)
 ***
