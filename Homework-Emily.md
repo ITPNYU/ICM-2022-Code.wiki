@@ -104,6 +104,7 @@ For functions like line or point where the command is stroke and not fill, do yo
    - Lang -- Is it possible to rotate the ellipse’s angle in P5.js? There are some places where ellipses are better looking and easier to use than Beizer.
              Is it possible to fill gradient color?
              Is there any functions that can be used to simplify the code for graphs with a finite number of repetitions, just changing position and color?
+- Ranna -- Is there a more efficient way to build a triangle? Getting all the co-ordinates correct and bringing them to your location of choice is seemingly tedious and time consuming.
 
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
