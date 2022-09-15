@@ -103,6 +103,7 @@
    * Hank Hsu -- [blog post](https://hank.super.site/icm-blog/the-feeling-of-computation)
    * Bosung Kim -- [blog post](url to blog), [Bosung](https://editor.p5js.org/Bosung/sketches/N7MKkU-8I)]
    * Maryia Markhvida -- [blog post](https://wp.nyu.edu/mary_mark/category/icm/)
+   * Sarah Mok -- [[blog post](https://www.notion.so/ICM-Wk2-22b919bbbb6e4362ae313d053f1e2a47)](https://www.notion.so/Everything-is-related-to-everything-else-1d60d9d9f0744d22a689bc1b30326ff8)
 
 *****
 
