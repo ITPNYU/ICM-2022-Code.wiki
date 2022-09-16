@@ -2,7 +2,7 @@
 
 * RESOURCES FROM CLASS:
 
-* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1zE8_gu6RX6PZxxnhNwNQPChuje1tKbcn1CYPkfSmzY0/edit?usp=sharing)
+* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1f-2zd_ZC68nZkeEhiwKv4_YiCMlmJcXxECEq4MO7Dog/edit)
 
 * DO: Use conditional statements to control the flow of your programs. Create a sketch that asks you to make difficult choices that have either small, medium or large consequences. 
    - Which choices are easier, harder? Which choices are false choices?
