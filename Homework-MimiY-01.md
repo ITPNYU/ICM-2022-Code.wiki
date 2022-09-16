@@ -84,7 +84,7 @@
    * Han -- [Documentation Blog](https://hanblog.cargo.site/documentation-02), [General Thoughts](https://hanblog.cargo.site/Blog-02), [Experiment 1](https://editor.p5js.org/hz1805/sketches/Z29XRygfr), [Experiment 2](https://editor.p5js.org/hz1805/sketches/kz900DXxQ)
 * Elif - [Blog](https://zelifergin.cargo.site/Computational-Media-Week-2), [[elif](https://editor.p5js.org/zelifergin/sketches/OzHihefhG)]
 * Tom Xia [[blog post](https://tomxia.notion.site/W02_Self-Portrait-II-8dd78b415fd340b9b91fefafe7961a61)]
-* Anvay Kantak - [Animated Anvay](https://editor.p5js.org/anvay11/sketches/R6sgM9a4i)
+* Anvay Kantak -- [Blog Post, ](https://anvaykantak.wixsite.com/designportfolio/post/introduction-to-computational-media-week-2)[Animated Anvay](https://editor.p5js.org/anvay11/sketches/R6sgM9a4i)
 
 ***
 
