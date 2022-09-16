@@ -46,6 +46,7 @@
 - Rongshan Liu - Blog [Week 2](https://quilt-peripheral-c4d.notion.site/ICM-Week-2-0a22840085de40fe92fc47ab4873ac20), [self Portrait](https://editor.p5js.org/ElodieLiu/sketches/P565SjaYm)
 - Dongxu Xie - Blog [Week 2](https://wp.nyu.edu/tischschoolofthearts-dx444_icm_documentation/2022/09/16/dongxus-icm-documentation_002/),[Self portrait ](https://editor.p5js.org/dx444/sketches/E58isM30Y)
 - Yuke Ding - Blog [Week 2](https://noble-crate-609.notion.site/Week-2-Variable-4134d3a852e14ee58e2e7de707b4efea)
+- Becky Hsu - Blog [Week 2](https://astonishing-galette-e5f.notion.site/Week2-afb0591959634e29ba451aebd94f0f32)
 ***
 
 # Week 1
