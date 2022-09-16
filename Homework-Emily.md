@@ -59,7 +59,7 @@
    * Austen Li -- [Ripples](https://yl5661.wordpress.com/2022/09/15/variables-relationships/)
    * Zichen Yuan -- [Interactive Portrait](https://yuanzichen.notion.site/My-Interactive-Portrait-59887d224ebe4bc39fe0170b6ea3af51)
    * Lang Qin -- [Building Relationships](https://wp.nyu.edu/langq/week2-icm-building-relationships/)
-   * Dre Jácome --[Rolling Eyes](https://drebaebae.wordpress.com/2022/09/15/rolling-my-eyes/)
+   * Dre Jácome --[Rolling Eyes](https://editor.p5js.org/jacome.andrea/sketches/KEGYiYlL_) | [Blog](https://drebaebae.wordpress.com/2022/09/15/rolling-my-eyes/)
 
 
 ***
