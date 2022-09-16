@@ -46,7 +46,7 @@
 - Rongshan Liu - Blog [Week 2](https://quilt-peripheral-c4d.notion.site/ICM-Week-2-0a22840085de40fe92fc47ab4873ac20), [self Portrait](https://editor.p5js.org/ElodieLiu/sketches/P565SjaYm)
 - Dongxu Xie - Blog [Week 2](https://wp.nyu.edu/tischschoolofthearts-dx444_icm_documentation/2022/09/16/dongxus-icm-documentation_002/),[Self portrait ](https://editor.p5js.org/dx444/sketches/E58isM30Y)
 - Yuke Ding - Blog [Week 2](https://noble-crate-609.notion.site/Week-2-Variable-4134d3a852e14ee58e2e7de707b4efea)
-- Becky Hsu - Blog [Week 2](https://astonishing-galette-e5f.notion.site/Week2-afb0591959634e29ba451aebd94f0f32)
+- Becky Hsu - Blog [Week 2](https://astonishing-galette-e5f.notion.site/Week2-afb0591959634e29ba451aebd94f0f32) [Portrait](https://editor.p5js.org/Becky1030/sketches/vlyAKEN-D)
 - Bingrui Fan - Blog [Week 2](https://www.notion.so/ICM-week2-b2a1c7a62d2b4d13ba92afffffbf70b2) [Portrait](https://editor.p5js.org/ruiruifane/sketches/pIjAJ2PME)
 - Levitia Sinurat - Blog [Week 2](https://lvtss.notion.site/ICM-Week-2-e2e64092ef1e49b0be0116d5b34222a6), [self Portrait](https://editor.p5js.org/lvtss/sketches/frwgspamo)
 - Yichun Lan - Blog [Week 2](https://yichunlan.com/ICM_code_week2),[self Portrait](https://editor.p5js.org/yichun/sketches/eX6XkP9cP)
