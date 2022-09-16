@@ -37,6 +37,7 @@
    - How to fix the quivering circle that follows my cursor...? (question by vesper and here is the [p5js link]( https://editor.p5js.org/vesperguo/sketches/qNLT7Khl2))
    - Do lines such as noStroke() apply to only the first shape underneath it or all shapes written underneath it?
    - Is it possible to slow down the circles (using random();)?
+   - The speed at which the circle moves closer to the mouse position is not constant in the worksheet. How to set the same speed?
 
 
 #### Homework Links
