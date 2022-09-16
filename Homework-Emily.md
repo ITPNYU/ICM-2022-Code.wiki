@@ -1,6 +1,13 @@
 # Week 3
 
 * RESOURCES FROM CLASS:
+- [Circle going to the corners](https://editor.p5js.org/madebyemily/sketches/H96ATcLw5)
+- [Circle following mouse](https://editor.p5js.org/madebyemily/sketches/9Ga_zQuQ_)
+- [Modulo + Framerate](https://editor.p5js.org/madebyemily/sketches/zwMjpfF_u)
+- [Using map to draw eyes](https://editor.p5js.org/madebyemily/sketches/vI-fESIYq)
+- [Rotating ellipse with push + pop](https://editor.p5js.org/madebyemily/sketches/OVz22vWF0)
+- [Sine Wave | Simple Explanation](https://www.youtube.com/watch?v=OfuyQV4SN9c&ab_channel=Learnability)
+
 
 * TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1f-2zd_ZC68nZkeEhiwKv4_YiCMlmJcXxECEq4MO7Dog/edit)
 
@@ -9,7 +16,6 @@
    - What internal or external factors influence the choice? How do others’ choices affect your choices?
    - What choices surprise you with unexpected outcomes?
    - Can you combine choices to create hard-to-predict results? (Hint: Use && and ||) 
-   - *Work in Pairs* Can you divide an idea into two parts and combine those parts?  (e.g. One of you codes the input behaviors (if statement) and the other one codes the output behaviors (what to do if it’s true.) Can you swap sketches and riff off of your partner's work? Provide 1 sketch link per pair, however clearly describe who did what in the code.   
 
 * READ / WATCH
    * [Videos 4.1-4.2](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals)(~25min) in the learning p5.js series. | [Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
@@ -18,7 +24,7 @@
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
  
-#### Homework Links: 1 Sketch Per Pair
+#### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
 
 ***
