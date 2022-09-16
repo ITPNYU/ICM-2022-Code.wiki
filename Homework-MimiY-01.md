@@ -66,6 +66,8 @@
      constrain() but still didn’t get the ideal color change I want
    - What is the difference between “var” and “let”?
    - What’s the difference between declaring “let something = something” before function setup() and inside function draw()?
+   - How to keep a certain motion/animation going every time its triggering event occurs (instead of just playing it once initially when the code is 
+     run)? For example, fade an object in and out every time the mouse performs a certain action. 
    
 
 #### Homework Links
