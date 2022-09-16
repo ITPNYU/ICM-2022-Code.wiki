@@ -53,6 +53,7 @@
   - Austen Li. How should I delete element in arrays based on certain conditions? For example, if I have the array [1, 2, 3, 4, 5, 6], and I want to delete all the odd numbers. What I thought I could do is using the for loop to loop through the entire array and delete every odd number. However, when I delete an element during the loop, it will mess up the sequence. Is there another way to do it? 
   - Lang Qin. Is it possible to have part of the animation as background while ensuring that another part of the animation is displayed on top? Just like Layers in Photoshop.
 - Dre. In the coding train video on the random function, the host focuses on color and mentions using alpha which has a more pleasant effect of color. What’s alpha? Could the syntax there be explained more and when it can be used? 
+ - Zichen Yuan. When I try adding random color change to the background in Q5 on worksheet, I had trouble changing the frame rate for different layers of elements. Is it possible to have the background refresh at a different frame rate than the circle? Also, how do I have a variable run from, say 0 to 360 and repeat over and over again?
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
