@@ -44,7 +44,7 @@
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
 - Xiaoran Chen - Blog [Week 2](https://solstice-catfish-44d.notion.site/ICM-WEEK-2-d6a444604622493e9dcb3aaae11d5fa5), [self Portrait](https://editor.p5js.org/cxran999/sketches/nZj2Oy4CG)
 - Rongshan Liu - Blog [Week 2](https://quilt-peripheral-c4d.notion.site/ICM-Week-2-0a22840085de40fe92fc47ab4873ac20), [self Portrait](https://editor.p5js.org/ElodieLiu/sketches/P565SjaYm)
-- Dongxu Xie - Blog [Week 2](https://wp.nyu.edu/tischschoolofthearts-dx444_icm_documentation/2022/09/16/dongxus-icm-documentation_002/),[Self portrait ]([Self portrait ](https://editor.p5js.org/dx444/sketches/E58isM30Y))
+- Dongxu Xie - Blog [Week 2](https://wp.nyu.edu/tischschoolofthearts-dx444_icm_documentation/2022/09/16/dongxus-icm-documentation_002/),[Self portrait ][Self portrait ](https://editor.p5js.org/dx444/sketches/E58isM30Y))
 ***
 
 # Week 1
