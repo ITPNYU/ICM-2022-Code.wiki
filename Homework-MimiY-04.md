@@ -41,6 +41,7 @@
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
+- Xiaoran Chen - Blog [Week 2](https://solstice-catfish-44d.notion.site/ICM-WEEK-2-d6a444604622493e9dcb3aaae11d5fa5), [self Portrait](https://editor.p5js.org/cxran999/sketches/nZj2Oy4CG)
 
 ***
 
