@@ -48,6 +48,7 @@
 - Yuke Ding - Blog [Week 2](https://noble-crate-609.notion.site/Week-2-Variable-4134d3a852e14ee58e2e7de707b4efea)
 - Becky Hsu - Blog [Week 2](https://astonishing-galette-e5f.notion.site/Week2-afb0591959634e29ba451aebd94f0f32)
 - Bingrui Fan - Blog [Week 2](https://www.notion.so/ICM-week2-b2a1c7a62d2b4d13ba92afffffbf70b2)
+- Levitia Sinurat - Blog [Week 2](https://lvtss.notion.site/ICM-Week-2-e2e64092ef1e49b0be0116d5b34222a6), [self Portrait](https://editor.p5js.org/lvtss/sketches/frwgspamo)
 ***
 
 # Week 1
