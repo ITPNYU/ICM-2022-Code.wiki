@@ -85,6 +85,7 @@
 * Elif - [Blog](https://zelifergin.cargo.site/Computational-Media-Week-2), [[elif](https://editor.p5js.org/zelifergin/sketches/OzHihefhG)]
 * Tom Xia [[blog post](https://tomxia.notion.site/W02_Self-Portrait-II-8dd78b415fd340b9b91fefafe7961a61)]
 * Anvay Kantak -- [Blog Post](https://anvaykantak.wixsite.com/designportfolio/post/introduction-to-computational-media-week-2), [Animated Anvay](https://editor.p5js.org/anvay11/sketches/01Ae0yXTn)
+* Sophie(Hyunju)Lee - [Blog post](https://obsidian-coelurus-1a1.notion.site/Week-2-fa14de941a944054a362a7699e003290)
 
 ***
 
