@@ -124,3 +124,31 @@ A big part of learning at ITP is learning from each other. Share your work and i
     - Think about what you can do to make your audience sense or think of the two words without having to spell them out.
     - Submit on [our homework form](https://forms.gle/A8XWjVXGjZheys2j7). 
 - WATCH • [Coding Train Videos 3.1-3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about conditional statements ~1hr
+
+## Week 3 • Sept 20 • Interaction with Conditionals
+### In class:
+- Share our homework
+- Relational expressions and conditional statements
+- Boolean variables
+- Combining expressions
+
+### Examples:
+- [Week 3 Syllabus Resources](https://github.com/ITPNYU/ICM-2022-Code/blob/master/weeks/03_interaction.md)
+- opposites: order vs chaos (links TBA)
+- random number generator
+- opposites: order vs chaos with reset
+- checking multiple conditions, hover columns
+- Boolean variables with if statements
+- toggle switch
+- p5 Reference tutorial: [Interactivity](https://p5js.org/learn/interactivity.html) with the mouse and keyboard
+
+### Assignment due the night before our next class:
+- PRACTICE • [Week 3 Worksheet](https://docs.google.com/document/d/1zu5QIZdgRLupqqPvUv22vOo2p7ADViCB36apQAr8cLY/edit)
+- CREATE • CHOICES
+    - This week introduced how to write conditional statements to control the flow of our programs. Create a sketch that represents a choice/s that impact/s your life or others on a day-to-day or long-term basis.
+    - Which choices are easy? impossible?
+    - What internal or external factors influence decisions? How do others' choices affect you?
+    - What choices surprise you with unexpected outcomes?
+    - What choices don't you have?
+    - Submit on [our homework form](https://forms.gle/A8XWjVXGjZheys2j7). 
+- WATCH • [Coding Train Videos 4.1-4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about loops ~25min
