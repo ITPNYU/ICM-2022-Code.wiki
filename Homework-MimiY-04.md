@@ -6,7 +6,7 @@
    * [Light Switch](https://editor.p5js.org/icm4.0/sketches/Qf7J-SDd2)
    * [Bouncing Ball](https://editor.p5js.org/icm4.0/sketches/7aXufyZ_4)
 
-* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1zE8_gu6RX6PZxxnhNwNQPChuje1tKbcn1CYPkfSmzY0/edit?usp=sharing)
+* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/14qMVAi55g8DdOLmE589RYs9mvCHm5F_rjqiHeUoYZlM/edit?usp=sharing)
 
 * DO: Use conditional statements to control the flow of your programs. Create a sketch that asks you to make difficult choices that have either small, medium or large consequences. 
    - Which choices are easier, harder? Which choices are false choices?
