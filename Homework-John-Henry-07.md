@@ -111,7 +111,7 @@ All assignments are **due the night before class**
 
 ---
 
-## Week 3 • Sept 13 • Interaction with Conditionals
+## Week 3 • Sept 20 • Interaction with Conditionals
 
 ### [Week 3 Slides](https://docs.google.com/presentation/d/1Myae3aQY6z3GshW2jl0TDPsmdZy47dfO52U139HFb2Q/edit#slide=id.p)
 
