@@ -119,6 +119,12 @@ All assignments are **due the night before class**
 
 ### [ICM s7 2022 - Homework Form (Responses)](https://docs.google.com/spreadsheets/d/1kOup4SLWD7v_J7X0nYDsj4P8UEydK7MxlYztY2b43Pw/edit?resourcekey#gid=674775240)
 
+### Object Literals
+
+- [Video Tutorial Objects Literals](https://www.youtube.com/watch?v=-e5h4IGKZRY) | ~9mins
+- [sketch](https://editor.p5js.org/codingtrain/sketches/6J5VPMbW)
+- [Object Literal documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer)
+
 ### Remix Examples:
 
 - [interaction Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/03_interaction.md)
