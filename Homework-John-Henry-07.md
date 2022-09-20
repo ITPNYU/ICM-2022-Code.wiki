@@ -133,12 +133,11 @@ All assignments are **due the night before class**
 
 - PRACTICE • [Week 3 Worksheet](https://docs.google.com/document/d/1QZWDa71wGw7_AD1spC-e-inkRO3xPJpHywTBGji5WbQ/edit)
 - CREATE • Assignment #3
+  Make a rule-based animation that incorporates motion and interaction. You can use the ideas below or invent your own!
 
-Make a rule-based animation that incorporates motion and interaction. You can use the ideas below or invent your own!
-
-- Try making a rollover, button, or slider from scratch that controls the visual design or behavior of other elements in the sketch.
-- And / or try working with keyboard events: keyIsPressed, key, keyCode, keyPressed(), keyReleased(), keyTyped(), and keyIsDown().
-- Be sure to cite the source of any material / code you use.
+  - Try making a rollover, button, or slider from scratch that controls the visual design or behavior of other elements in the sketch.
+  - And / or try working with keyboard events: keyIsPressed, key, keyCode, keyPressed(), keyReleased(), keyTyped(), and keyIsDown().
+  - Be sure to cite the source of any material / code you use.
 
   - Submit on [our homework form](https://docs.google.com/forms/d/1_6jNX2XQW6MtVPEczykLWF0bvdo72sCCTBTXYFezu6Y/).
 
