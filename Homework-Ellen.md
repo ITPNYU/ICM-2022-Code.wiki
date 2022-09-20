@@ -139,7 +139,7 @@ A big part of learning at ITP is learning from each other. Share your work and i
 - [opposites: order vs chaos with reset](https://editor.p5js.org/enickles/sketches/sQV9Sf4pH)
 - [checking multiple conditions, hover columns](https://editor.p5js.org/enickles/sketches/H2sGs7LON)
 - [Boolean variables with if statements](https://editor.p5js.org/enickles/sketches/xt6uGEyvA)
-- [toggle switch](https://editor.p5js.org/enickles/sketches/nuM3C19Na)
+- [toggle switch - part 1](https://editor.p5js.org/enickles/sketches/nuM3C19Na)
 - p5 Reference tutorial: [Interactivity](https://p5js.org/learn/interactivity.html) with the mouse and keyboard
 
 ### Assignment due the night before our next class:
