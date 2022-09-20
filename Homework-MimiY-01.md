@@ -143,6 +143,7 @@
 - Tom Xia -- [blog post](https://tomxia.notion.site/W01_Self-Portrait-747355e707984ef3b9cff9a2eb68948a), [Tom](https://editor.p5js.org/TomXia/sketches/L5fEC7KTH)
 - Hank Hsu -- [blog post](https://hank.super.site/icm-blog/week-1), [Hank](https://editor.p5js.org/hankisthatyou/sketches/7u0ePKWK3)
 - Anvay Kantak -- [blog post](https://anvaykantak.wixsite.com/designportfolio/post/introduction-to-computational-media-week-1), [Anvay](https://editor.p5js.org/anvay11/sketches/GslZkf2Bp)
+- Simran Chodavarapu -- [blog post](https://www.notion.so/Intro-to-Comp-Media-d170b43fce6746a592f609794af8d569)
 
 *****
 
