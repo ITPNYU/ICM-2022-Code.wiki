@@ -138,7 +138,7 @@ Make a rule-based animation that incorporates motion and interaction. You can us
 
 - Try making a rollover, button, or slider from scratch that controls the visual design or behavior of other elements in the sketch.
 - And / or try working with keyboard events: keyIsPressed, key, keyCode, keyPressed(), keyReleased(), keyTyped(), and keyIsDown().
-- Be sure to cite the source of any material / code you use with the exception of examples provided by the instructor or demonstrated for the course.
+- Be sure to cite the source of any material / code you use.
 
   - Submit on [our homework form](https://docs.google.com/forms/d/1_6jNX2XQW6MtVPEczykLWF0bvdo72sCCTBTXYFezu6Y/).
 
