@@ -147,5 +147,5 @@ All assignments are **due the night before class**
   - Submit on [our homework form](https://docs.google.com/forms/d/1_6jNX2XQW6MtVPEczykLWF0bvdo72sCCTBTXYFezu6Y/).
 
 - WATCH, READ, RUN CODE:
-  - [Coding Train Videos 4.1 - 4.2 ](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for/1-conditionals) ~23min | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+  - [Coding Train Videos 4.1 - 4.2 ](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for) ~23min | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
   - Getting Started with p5: Chapter 4.5-4.13 (Variables). | [Get Code](https://github.com/lmccart/gswp5.js-code)
