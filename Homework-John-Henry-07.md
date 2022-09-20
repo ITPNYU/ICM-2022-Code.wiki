@@ -119,6 +119,10 @@ All assignments are **due the night before class**
 
 ### [ICM s7 2022 - Homework Form (Responses)](https://docs.google.com/spreadsheets/d/1kOup4SLWD7v_J7X0nYDsj4P8UEydK7MxlYztY2b43Pw/edit?resourcekey#gid=674775240)
 
+### p5js summary
+
+- [p5js summary](https://bmoren.github.io/p5js-cheat-sheet/)
+
 ### Object Literals
 
 - [Video Tutorial Objects Literals](https://www.youtube.com/watch?v=-e5h4IGKZRY) | ~9mins
