@@ -134,12 +134,12 @@ A big part of learning at ITP is learning from each other. Share your work and i
 
 ### Examples:
 - [Week 3 Syllabus Resources](https://github.com/ITPNYU/ICM-2022-Code/blob/master/weeks/03_interaction.md)
-- opposites: order vs chaos (links TBA)
-- random number generator
-- opposites: order vs chaos with reset
-- checking multiple conditions, hover columns
-- Boolean variables with if statements
-- toggle switch
+- [opposites: order vs chaos](https://editor.p5js.org/enickles/sketches/PyppS0Pof)
+- [random number generator](https://editor.p5js.org/enickles/sketches/oGuVHss0x)
+- [opposites: order vs chaos with reset](https://editor.p5js.org/enickles/sketches/sQV9Sf4pH)
+- [checking multiple conditions, hover columns](https://editor.p5js.org/enickles/sketches/H2sGs7LON)
+- [Boolean variables with if statements](https://editor.p5js.org/enickles/sketches/xt6uGEyvA)
+- [toggle switch](https://editor.p5js.org/enickles/sketches/nuM3C19Na)
 - p5 Reference tutorial: [Interactivity](https://p5js.org/learn/interactivity.html) with the mouse and keyboard
 
 ### Assignment due the night before our next class:
