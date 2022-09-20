@@ -1,9 +1,10 @@
-ICM Section 07 • Meeting Tuesday 12:10PM - 2:40PM EST  ET in Room 411
+ICM Section 07 • Meeting Tuesday 12:10PM - 2:40PM EST in Room 411
 
 ## Contents
+
 - [Week 1 • Sept 6 • Introduction and Drawing in p5.js](#week-1--sept-6--introduction-and-drawing-in-p5js)
 - [Week 2 • Sept 13 • Animation with Variables](#week-2--sept-13--animation-with-variables)
-- Week 3 • Sept 20 • Interaction with Conditionals
+- [Week 3 • Sept 20 • Interaction with Conditional](#week-3--sept-20--interaction-with-conditionals)
 - Week 4 • Sept 27 • Repetition with Loops
 - Week 5 • Oct 4 • Organization with Functions
 - Week 6 • Oct 18 • More Repetition with Classes
@@ -13,10 +14,9 @@ ICM Section 07 • Meeting Tuesday 12:10PM - 2:40PM EST  ET in Room 411
 
 - [Office Hours](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UUdFT1BmNTVfLW5BfGRlZmF1bHR8YmZmMzM3NDFjYjFmMGE4NDI1YTFlNWEzNGQwMGY3NTk)
 
-
 ## Homework Form
 
-Submit weekly assignments using [our homework form](https://docs.google.com/forms/d/1_6jNX2XQW6MtVPEczykLWF0bvdo72sCCTBTXYFezu6Y/) 
+Submit weekly assignments using [our homework form](https://docs.google.com/forms/d/1_6jNX2XQW6MtVPEczykLWF0bvdo72sCCTBTXYFezu6Y/)
 
 All assignments are **due the night before class**
 
@@ -25,6 +25,7 @@ All assignments are **due the night before class**
 ### [Week 1 Slides](https://docs.google.com/presentation/d/16b96xgY5Jj2VJnBKvai1JnU460iLEkh_qpmE3Ti_atw/edit)
 
 ### In class:
+
 - Welcome! and introductions
 - Course overview
 - What is p5?
@@ -35,24 +36,24 @@ All assignments are **due the night before class**
 - What can we do with creative coding?
 
 ### Examples:
+
 - [Week 1 Syllabus Resources](https://github.com/ITPNYU/ICM-2022-Code/blob/master/weeks/01_intro.md)
 - HTML, CSS, JavaScript / p5.js [Website Demos](https://ellennickles.github.io/demos/) | [Code](https://github.com/ellennickles/demos)
 - [p5 getting started](https://editor.p5js.org/enickles/sketches/lxIHfgalS)
 
 ### Assignment due the night before our next class:
-- DO
-    - Create a [p5 web editor](https://editor.p5js.org/) account.
-    - Have a place online to document your creative assignments. This could be a website/blog, Notion page, or even a Google document. If you’re not sure what to use, please reach out to me for help.
+
+- DO - Create a [p5 web editor](https://editor.p5js.org/) account. - Have a place online to document your creative assignments. This could be a website/blog, Notion page, or even a Google document. If you’re not sure what to use, please reach out to me for help.
 <!-- - READ • [Learning to Learn (to program)](https://teachinglondoncomputing.org/learning-to-learn-to-program/) by Paul Curzon -->
 - WATCH (BEFORE EXERCISES) • [Coding Train videos 1.1-1.6](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/1-intro/1-intro) ~1hr 20min
 - (OPTIONAL) if you prefer to READ:
-    - [First steps - by Allison Parrish](http://creative-coding.decontextualize.com/first-steps/)
-    - Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728)
-- PRACTICE • [Week 1 Worksheet](https://docs.google.com/document/d/1cMSJR3dtZDhrci-s6lvQQuuGsUL-RWowyowOjrhY5gE/edit) 
+  - [First steps - by Allison Parrish](http://creative-coding.decontextualize.com/first-steps/)
+  - Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728)
+- PRACTICE • [Week 1 Worksheet](https://docs.google.com/document/d/1cMSJR3dtZDhrci-s6lvQQuuGsUL-RWowyowOjrhY5gE/edit)
 - CREATE • SELF-PORTRAIT
-    - Think about what a self-portrait means to you. Is it a depiction of what you look like? A bridge between your private and public regard? Or a collection of your lived experiences?
-    - Consult the [p5 Reference](https://p5js.org/reference/). Add comments to your code to describe the different parts.
-    - Submit your assignment on [our homework form](https://docs.google.com/forms/d/1_6jNX2XQW6MtVPEczykLWF0bvdo72sCCTBTXYFezu6Y/).
+  - Think about what a self-portrait means to you. Is it a depiction of what you look like? A bridge between your private and public regard? Or a collection of your lived experiences?
+  - Consult the [p5 Reference](https://p5js.org/reference/). Add comments to your code to describe the different parts.
+  - Submit your assignment on [our homework form](https://docs.google.com/forms/d/1_6jNX2XQW6MtVPEczykLWF0bvdo72sCCTBTXYFezu6Y/).
 - WATCH (AFTER EXERCISES) • [Coding Train Videos 2.1-2.5](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/1-mouseX-mouseY) about variables, `random()`, and `map()` ~1hr
 - WATCH • [Eyeo 2019 - Amon Millner](https://vimeo.com/355843375) ~40min
 
@@ -67,6 +68,7 @@ All assignments are **due the night before class**
 ### [ICM s7 2022 - Homework Form (Responses)](https://docs.google.com/spreadsheets/d/1kOup4SLWD7v_J7X0nYDsj4P8UEydK7MxlYztY2b43Pw/edit?resourcekey#gid=674775240)
 
 ### In class:
+
 - Share our homework
 - Logging values to the Console
 - Introduction to variables
@@ -74,14 +76,17 @@ All assignments are **due the night before class**
 - p5's system variables
 
 ### Review Example:
+
 - [1.2 draw_shapes_ui](https://editor.p5js.org/jht1493/sketches/DGQoBYV9x) Coordinates and Color. Why Shapes sometimes green?
 
 ### Video Examples:
+
 - [p5js Code! - 2.1 - mouseX,mouseY](https://editor.p5js.org/codingtrain/sketches/IeblvUQrf)
 - [p5js Code! - 2.2 - make your own variable](https://editor.p5js.org/codingtrain/sketches/xPXNdPy17)
 - [p5.js Code! - 2.4 random() - Random Square Design](https://editor.p5js.org/codingtrain/sketches/Sl8ml_Lz8)
 
 ### Remix Examples:
+
 - [circleX modulo](https://editor.p5js.org/jht1493/sketches/JVoQAP3aM) Expressions
 - [circleX follow](https://editor.p5js.org/jht1493/sketches/S6fXsaBIi) Building an algorithm
 - [circleX buttons](https://editor.p5js.org/jht1493/sketches/L55nCCMds) Variables for animation
@@ -90,15 +95,47 @@ All assignments are **due the night before class**
 
 - PRACTICE • [Week 2 Worksheet](https://docs.google.com/document/d/15P--xFVTGqYmkvuyLlrvUGbwPpY5z66gluz1md8RdVU/edit)
 - CREATE • Assignment #2
-    Create a sketch that includes (all of these):
-    * One element controlled by the mouse.
-    * One element that changes over time, independently of the mouse.
-    * One element that is different every time you run the sketch.
+  Create a sketch that includes (all of these):
 
-    You can choose to build off of your week 1 design, but I might suggest starting over and working with one or two simple shapes in order to emphasize practicing with variables.  See if you can eliminate all (or as much as you can) hard-coded numbers from the sketch.
+  - One element controlled by the mouse.
+  - One element that changes over time, independently of the mouse.
+  - One element that is different every time you run the sketch.
 
-    - Submit on [our homework form](https://docs.google.com/forms/d/1_6jNX2XQW6MtVPEczykLWF0bvdo72sCCTBTXYFezu6Y/). 
+  You can choose to build off of your week 1 design, but I might suggest starting over and working with one or two simple shapes in order to emphasize practicing with variables. See if you can eliminate all (or as much as you can) hard-coded numbers from the sketch.
+
+  - Submit on [our homework form](https://docs.google.com/forms/d/1_6jNX2XQW6MtVPEczykLWF0bvdo72sCCTBTXYFezu6Y/).
 
 - WATCH, READ, RUN CODE:
-    - [Coding Train Videos 3.1 - 3.4](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) ~1hr | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
-   - Getting Started with p5: Chapter 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
+  - [Coding Train Videos 3.1 - 3.4](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) ~1hr | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+  - Getting Started with p5: Chapter 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
+
+---
+
+## Week 3 • Sept 13 • Interaction with Conditionals
+
+### [Week 3 Slides](https://docs.google.com/presentation/d/1Myae3aQY6z3GshW2jl0TDPsmdZy47dfO52U139HFb2Q/edit#slide=id.p)
+
+### [Week 3 Syllabus Resources](https://github.com/ITPNYU/ICM-2022-Code/blob/master/weeks/03_interaction.md)
+
+### [ICM s7 2022 - Homework Form (Responses)](https://docs.google.com/spreadsheets/d/1kOup4SLWD7v_J7X0nYDsj4P8UEydK7MxlYztY2b43Pw/edit?resourcekey#gid=674775240)
+
+### Remix Examples:
+
+- [interaction Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/03_interaction.md)
+
+### Assignment due the night before our next class:
+
+- PRACTICE • [Week 3 Worksheet](https://docs.google.com/document/d/1QZWDa71wGw7_AD1spC-e-inkRO3xPJpHywTBGji5WbQ/edit)
+- CREATE • Assignment #3
+
+Make a rule-based animation that incorporates motion and interaction. You can use the ideas below or invent your own!
+
+- Try making a rollover, button, or slider from scratch that controls the visual design or behavior of other elements in the sketch.
+- And / or try working with keyboard events: keyIsPressed, key, keyCode, keyPressed(), keyReleased(), keyTyped(), and keyIsDown().
+- Be sure to cite the source of any material / code you use with the exception of examples provided by the instructor or demonstrated for the course.
+
+  - Submit on [our homework form](https://docs.google.com/forms/d/1_6jNX2XQW6MtVPEczykLWF0bvdo72sCCTBTXYFezu6Y/).
+
+- WATCH, READ, RUN CODE:
+  - [Coding Train Videos 4.1 - 4.2 ](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for/1-conditionals) ~23min | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+  - Getting Started with p5: Chapter 4.5-4.13 (Variables). | [Get Code](https://github.com/lmccart/gswp5.js-code)
