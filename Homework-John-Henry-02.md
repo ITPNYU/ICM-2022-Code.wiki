@@ -56,6 +56,8 @@ All assignments are **due the night before class**
   - Submit your assignment on [our homework form](https://docs.google.com/forms/d/1KDQVoxeFZhaDCSlmlRQfXMVYMfKMFKL7zEUqCtlzk38/edit).
 - WATCH (AFTER EXERCISES) • [Coding Train Videos 2.1-2.5](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/1-mouseX-mouseY) about variables, `random()`, and `map()` ~1hr
 - WATCH • [Eyeo 2019 - Amon Millner](https://vimeo.com/355843375) ~40min
+- [Introduction Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/01_intro.md)
+- [Animation: Variables Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/02_animation.md)
 
 ---
 
@@ -108,6 +110,7 @@ All assignments are **due the night before class**
 - WATCH, READ, RUN CODE:
   - [Coding Train Videos 3.1 - 3.4](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) ~1hr | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
   - Getting Started with p5: Chapter 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
+  - [Interaction: Conditionals Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/03_interaction.md)
 
 ---
 
