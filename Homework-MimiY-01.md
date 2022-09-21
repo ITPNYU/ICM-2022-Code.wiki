@@ -25,6 +25,7 @@
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
    * Maria Martinez -- [Color Me Piano](https://mpm9038.wixsite.com/maria-s-creative-sui/post/color-me-piano), [Piano Keys](https://editor.p5js.org/mpm9038/sketches/CejIFc35O)
+   * Anna Nikaki & Hank Hsu -- [Anna's blog post], [Hank's blog post], [Choices Sketch](https://editor.p5js.org/hankisthatyou/sketches/RIZNY_mlK) -- Anna created the buttons and animations triggered by them (output behaviors); Hank set up the booleans and if-else statements (input behaviors).
 ***
 
 # Week 2
