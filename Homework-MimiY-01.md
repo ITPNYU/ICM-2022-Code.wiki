@@ -149,12 +149,6 @@
 
 ## Week 4
 * RESOURCES FROM CLASS:
-   * [Loops](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/04_loops.md)
-   * [Miro](https://miro.com/app/board/o9J_luay4kE=/)
-   * [Toggle Light Switch](https://editor.p5js.org/icm4.0/sketches/WyD-qPN7S)
-   * [Slider Logic in English](https://editor.p5js.org/mimi/sketches/GwIVZ02XW)
-   * [Bouncing Ball](https://editor.p5js.org/mimi/sketches/4a1tJbYk6)
-   * [Loopy Columns](https://editor.p5js.org/mimi/sketches/Wl3hY4SQI)
      
 * TEST YOURSELF: Complete [Worksheet 4](https://docs.google.com/document/d/1y3Ojzy4PVklj9-SYHyIJdQD7RI-HL-mmAHg1QgPUH6U/edit?usp=sharing)
 
