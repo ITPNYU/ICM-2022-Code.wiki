@@ -119,11 +119,12 @@ All assignments are **due the night before class**
 
 ### [ICM s7 2022 - Homework Form (Responses)](https://docs.google.com/spreadsheets/d/1kOup4SLWD7v_J7X0nYDsj4P8UEydK7MxlYztY2b43Pw/edit?resourcekey#gid=674775240)
 
-### p5js resources
+### Additional p5js Resources
 
 - [Expressions, variables and loops](https://creative-coding.decontextualize.com/expressions-variables-and-loops/)
 
 - [p5js summary](https://bmoren.github.io/p5js-cheat-sheet/)
+  Make your own!
 
 - Object Literals
   - [Video Tutorial Objects Literals](https://www.youtube.com/watch?v=-e5h4IGKZRY) | ~9mins
@@ -132,7 +133,7 @@ All assignments are **due the night before class**
 
 ### Remix Examples:
 
-- [interaction Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/03_interaction.md)
+- [Interaction: Conditionals Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/03_interaction.md)
 
 ### Assignment due the night before our next class:
 
@@ -149,3 +150,4 @@ All assignments are **due the night before class**
 - WATCH, READ, RUN CODE:
   - [Coding Train Videos 4.1 - 4.2 ](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for) ~23min | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
   - Getting Started with p5: Chapter 4.5-4.13 (Variables). | [Get Code](https://github.com/lmccart/gswp5.js-code)
+  - [Repetition: Loops Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/04_loops.md)
