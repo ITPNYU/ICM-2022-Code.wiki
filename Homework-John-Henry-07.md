@@ -124,7 +124,8 @@ All assignments are **due the night before class**
 - [Expressions, variables and loops](https://creative-coding.decontextualize.com/expressions-variables-and-loops/)
 
 - [p5js summary](https://bmoren.github.io/p5js-cheat-sheet/)
-  Make your own!
+
+  - Make your own!
 
 - Object Literals
   - [Video Tutorial Objects Literals](https://www.youtube.com/watch?v=-e5h4IGKZRY) | ~9mins
