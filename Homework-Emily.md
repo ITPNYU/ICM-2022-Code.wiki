@@ -23,10 +23,12 @@
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   - Austen Li: in my weather toggle sketch, I have two arrays storing the x and y coordinates of each rain drops and the two arrays just keep expanding when more rain drops are generated. I haven't tried running the program for a very long time but if I did, will it crash because of the overwhelming size of the arrays? What would be a good way to manage and delete the rain drops that have already move out of the canvas? (I tried something by myself but my method obviously slowed the calculation and it started to lag even at the first few seconds)
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
    * César Loayza -- [What is life without choices?](https://doyouthinkimloco.notion.site/What-is-life-without-choices-Week-3-4e2d3add2e5043108858ab05acce9bcc), [W3 - Choices](https://editor.p5js.org/prmtivo/sketches/4eYPOYsM5) -- I hope you can enjoy it as I did when I was coding it :)
+   * Austen Li -- [Weather Toggle Blog Post](https://yl5661.wordpress.com/2022/09/22/weather-toggle/), [Needy Emoji](https://editor.p5js.org/austenoooo/sketches/kjSsjTkO2), [Weather Toggle](https://editor.p5js.org/austenoooo/sketches/qsgt7i5Sb)
 
 ***
 
