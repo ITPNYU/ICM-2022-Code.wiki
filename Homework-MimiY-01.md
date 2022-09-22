@@ -32,7 +32,8 @@
 * Maryia Markhvida and Lisa Jeong -- [Maryia's blog](https://wp.nyu.edu/mary_mark/2022/09/22/week-3/), [code](https://editor.p5js.org/mary-mark/sketches/LTaMDACsV)
 * Elif Ergin [[Where do I begin?]](https://zelifergin.cargo.site/Computational-Media-Week-3),[[Choose Your Mood!]](https://editor.p5js.org/zoemargolis/sketches/b32ty-MwD) by Zoe Margolis & Elif Ergin
 * Nakyung Youn --[1 Sketch Per Pair](https://smart-pastry-e4f.notion.site/ICM-W3-008eeea0c919493bac3cdd707dcb7597)
-**
+
+***
 
 # Week 2
 
