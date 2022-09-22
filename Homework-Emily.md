@@ -26,6 +26,7 @@
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
+   * César Loayza -- [What is life without choices?](https://doyouthinkimloco.notion.site/What-is-life-without-choices-Week-3-4e2d3add2e5043108858ab05acce9bcc), [W3 - Choices](https://editor.p5js.org/prmtivo/sketches/4eYPOYsM5) -- I hope you can enjoy it as I did when I was coding it :)
 
 ***
 
