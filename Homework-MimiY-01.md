@@ -37,7 +37,7 @@
 * Zoe Margolis -- [Zoe's Blog Post](https://zoemargolis.notion.site/Week-3-2f1c1616f3b6492590c4569e5d2c4ef8), [Choose Your Mood! (With Elif)](https://editor.p5js.org/zoemargolis/sketches/b32ty-MwD)
 * Han Zhang(output and input) & [Tom Xia](https://tomxia.notion.site/W03_Group-Exercise-Disco-5b86418db87e481aac698c0e41c28921)(input) -- [Disco](https://editor.p5js.org/hz1805/sketches/C93nkC0XM)
 * Sarah Mok (Input behaviors) & Bosung Kim (Output behaviors) -- [What is your mood today?](https://editor.p5js.org/Bosung/sketches/kWfV3TKiZ) [Bosung Kim](https://bosungdesigns.com/ICM-week-3), [Sarah Mok](https://www.notion.so/Mood-Choices-d4dee713ef224b029989dcac194c94b2)
-* Yuxuan Qi [blog post](https://yuxuanqi.notion.site/Week-3-1664233984b14b35b144a65ef8c7c3a7)
+* Yuxuan Qi [Blog Post](https://yuxuanqi.notion.site/Week-3-1664233984b14b35b144a65ef8c7c3a7)
 ***
 
 # Week 2
