@@ -24,6 +24,7 @@
  - How do we use the function mousePressed(); (Since it's different from mouseIsPressed... We couldn't figure out function mousePressed and went along with mouseClicked();.. What is the difference between mouseClicked and mousePressed?
  - If for() loop is so efficient, why do we still need the while() loop and when should we use it?
  - How do I set the if statement for something that's always moving/rotating?
+ - How can I make a line rotating around its middle point?
 
  
 #### Homework Links: 1 Sketch Per Pair
