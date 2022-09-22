@@ -21,6 +21,7 @@
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+ - How do we use the function mousePressed(); (Since it's different from mouseIsPressed... We couldn't figure out function mousePressed and went along with mouseClicked();.. What is the difference between mouseClicked and mousePressed?
  
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
@@ -29,6 +30,7 @@
    * Sophie(Hyunju) Lee -- [Color Me Piano](https://obsidian-coelurus-1a1.notion.site/Week-3-1ea9199ea8b74fd6a577e26d9ee62d08) -- Sophie Lee & Maria Martinez 
    * Anna Nikaki & Hank Hsu -- [Anna's blog post], [Hank's blog post], [Choices Sketch](https://editor.p5js.org/hankisthatyou/sketches/RIZNY_mlK) -- Anna created the buttons and animations triggered by them (output behaviors); Hank set up the booleans and if-else statements (input behaviors).
 * Maryia Markhvida and Lisa Jeong -- [Maryia's blog](https://wp.nyu.edu/mary_mark/2022/09/22/week-3/), [code](https://editor.p5js.org/mary-mark/sketches/LTaMDACsV)
+* Elif Ergin [[Where do I begin?]](https://zelifergin.cargo.site/Computational-Media-Week-3),[[Choose Your Mood!]](https://editor.p5js.org/zoemargolis/sketches/b32ty-MwD) by Zoe Margolis & Elif Ergin
 ***
 
 # Week 2
