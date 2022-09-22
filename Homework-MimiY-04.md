@@ -78,6 +78,7 @@
 - Bingrui Fan - Blog [Week 2](https://www.notion.so/ICM-week2-b2a1c7a62d2b4d13ba92afffffbf70b2) [Portrait](https://editor.p5js.org/ruiruifane/sketches/pIjAJ2PME)
 - Levitia Sinurat - Blog [Week 2](https://lvtss.notion.site/ICM-Week-2-e2e64092ef1e49b0be0116d5b34222a6), [self Portrait](https://editor.p5js.org/lvtss/sketches/frwgspamo)
 - Yichun Lan - Blog [Week 2](https://yichunlan.com/ICM_code_week2),[self Portrait](https://editor.p5js.org/yichun/sketches/eX6XkP9cP)
+- Alina Gardamshina - Blog [Week 2](https://medium.com/@ag3386/icm-week-2-cf20a4c5e2f7)
 
 ***
 
