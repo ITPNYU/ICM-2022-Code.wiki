@@ -26,7 +26,7 @@
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
    * Maria Martinez -- [Color Me Piano](https://mpm9038.wixsite.com/maria-s-creative-sui/post/color-me-piano), [Piano Keys](https://editor.p5js.org/mpm9038/sketches/CejIFc35O)
-  
+   * Han Zhang --[documentation](https://hanblog.cargo.site/documentation-03), [conditional statements p5](https://editor.p5js.org/hz1805/sketches/C93nkC0XM), [blog](https://hanblog.cargo.site/Blog-03)
    * Sophie(Hyunju) Lee -- [Color Me Piano](https://obsidian-coelurus-1a1.notion.site/Week-3-1ea9199ea8b74fd6a577e26d9ee62d08) -- Sophie Lee & Maria Martinez 
    * Anna Nikaki & Hank Hsu -- [Anna's blog post], [Hank's blog post], [Choices Sketch](https://editor.p5js.org/hankisthatyou/sketches/RIZNY_mlK) -- Anna created the buttons and animations triggered by them (output behaviors); Hank set up the booleans and if-else statements (input behaviors).
 * Maryia Markhvida and Lisa Jeong -- [Maryia's blog](https://wp.nyu.edu/mary_mark/2022/09/22/week-3/), [code](https://editor.p5js.org/mary-mark/sketches/LTaMDACsV)
@@ -155,7 +155,7 @@
 - Hank Hsu -- [blog post](https://hank.super.site/icm-blog/week-1), [Hank](https://editor.p5js.org/hankisthatyou/sketches/7u0ePKWK3)
 - Anvay Kantak -- [blog post](https://anvaykantak.wixsite.com/designportfolio/post/introduction-to-computational-media-week-1), [Anvay](https://editor.p5js.org/anvay11/sketches/GslZkf2Bp)
 - Simran Chodavarapu -- [blog post](https://www.notion.so/Intro-to-Comp-Media-d170b43fce6746a592f609794af8d569)
-- Han Zhang --[documentation](https://hanblog.cargo.site/documentation-03), [conditional statements p5](https://editor.p5js.org/hz1805/sketches/C93nkC0XM), [blog](https://hanblog.cargo.site/Blog-03)
+
 *****
 
 ## Week 4
