@@ -25,6 +25,7 @@
  - If for() loop is so efficient, why do we still need the while() loop and when should we use it?
  - How do I set the if statement for something that's always moving/rotating?
  - How can I make a line rotate around its middle point?
+ - Is it possible to turn a shape like rectangle or circle into a button? Like clicking the shape area would trigger a function.
 
  
 #### Homework Links: 1 Sketch Per Pair
