@@ -34,6 +34,7 @@
 * Nakyung Youn --[1 Sketch Per Pair](https://smart-pastry-e4f.notion.site/ICM-W3-008eeea0c919493bac3cdd707dcb7597)
 * Zoe Margolis -- [Zoe's Blog Post](https://zoemargolis.notion.site/Week-3-2f1c1616f3b6492590c4569e5d2c4ef8), [Choose Your Mood! (With Elif)](https://editor.p5js.org/zoemargolis/sketches/b32ty-MwD)
 * Han Zhang(output) & Tom Xia(input) -- [Disco](https://editor.p5js.org/hz1805/sketches/C93nkC0XM)
+* Sarah Mok () & () -- [What is your mood today?[Bosung Kim](https://bosungdesigns.com/ICM-week-3), Sarah Mok
 
 ***
 
