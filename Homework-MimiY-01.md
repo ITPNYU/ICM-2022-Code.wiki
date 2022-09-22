@@ -33,7 +33,7 @@
 * Elif Ergin [[Where do I begin?]](https://zelifergin.cargo.site/Computational-Media-Week-3),[[Choose Your Mood!]](https://editor.p5js.org/zoemargolis/sketches/b32ty-MwD) by Zoe Margolis & Elif Ergin
 * Nakyung Youn --[1 Sketch Per Pair](https://smart-pastry-e4f.notion.site/ICM-W3-008eeea0c919493bac3cdd707dcb7597)
 * Zoe Margolis -- [Zoe's Blog Post](https://zoemargolis.notion.site/Week-3-2f1c1616f3b6492590c4569e5d2c4ef8), [Choose Your Mood! (With Elif)](https://editor.p5js.org/zoemargolis/sketches/b32ty-MwD)
-* Han Zhang(output) & [Tom Xia](https://tomxia.notion.site/W03_Group-Exercise-Disco-5b86418db87e481aac698c0e41c28921)(input) -- [Disco](https://editor.p5js.org/hz1805/sketches/C93nkC0XM)
+* Han Zhang(output and input) & [Tom Xia](https://tomxia.notion.site/W03_Group-Exercise-Disco-5b86418db87e481aac698c0e41c28921)(input) -- [Disco](https://editor.p5js.org/hz1805/sketches/C93nkC0XM)
 * Sarah Mok (Input behaviors) & Bosung Kim (Output behaviors) -- [What is your mood today?](https://editor.p5js.org/Bosung/sketches/kWfV3TKiZ) [Bosung Kim](https://bosungdesigns.com/ICM-week-3), [Sarah Mok](https://www.notion.so/Mood-Choices-d4dee713ef224b029989dcac194c94b2)
 
 ***
