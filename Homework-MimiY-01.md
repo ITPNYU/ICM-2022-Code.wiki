@@ -41,7 +41,7 @@
 * Han Zhang(output and input) & [Tom Xia](https://tomxia.notion.site/W03_Group-Exercise-Disco-5b86418db87e481aac698c0e41c28921)(input) -- [Disco](https://editor.p5js.org/hz1805/sketches/C93nkC0XM)
 * Sarah Mok (Input behaviors) & Bosung Kim (Output behaviors) -- [What is your mood today?](https://editor.p5js.org/Bosung/sketches/kWfV3TKiZ) [Bosung Kim](https://bosungdesigns.com/ICM-week-3), [Sarah Mok](https://www.notion.so/Mood-Choices-d4dee713ef224b029989dcac194c94b2)
 * Anna Nikaki -- [Blogpost](https://www.notion.so/annanikakinyu/Week-3-5b121949e1c349dea39f16c644263830)
-* Lisa Jeong - [Blogpost] (https://lisajeong-itp.notion.site/W3-Assignment-17049542a7c84f6c97cd0562b5d22659), [Lisa Jeong] (https://editor.p5js.org/lisa2294/sketches/IsXhmy5Gk) a collab with Maria 
+* Lisa Jeong - [Blogpost](https://lisajeong-itp.notion.site/W3-Assignment-17049542a7c84f6c97cd0562b5d22659), [Lisa Jeong](https://editor.p5js.org/lisa2294/sketches/IsXhmy5Gk) a collab with Maria 
 ***
 
 
