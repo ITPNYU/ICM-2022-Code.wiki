@@ -23,6 +23,7 @@
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
  - How do we use the function mousePressed(); (Since it's different from mouseIsPressed... We couldn't figure out function mousePressed and went along with mouseClicked();.. What is the difference between mouseClicked and mousePressed?
  - If for() loop is so efficient, why do we still need the while() loop and when should we use it?
+ - How do I set the if statement for something that's always moving/rotating?
 
  
 #### Homework Links: 1 Sketch Per Pair
