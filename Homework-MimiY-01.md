@@ -155,7 +155,7 @@
 - Hank Hsu -- [blog post](https://hank.super.site/icm-blog/week-1), [Hank](https://editor.p5js.org/hankisthatyou/sketches/7u0ePKWK3)
 - Anvay Kantak -- [blog post](https://anvaykantak.wixsite.com/designportfolio/post/introduction-to-computational-media-week-1), [Anvay](https://editor.p5js.org/anvay11/sketches/GslZkf2Bp)
 - Simran Chodavarapu -- [blog post](https://www.notion.so/Intro-to-Comp-Media-d170b43fce6746a592f609794af8d569)
-
+- Han Zhang --[documentation](https://hanblog.cargo.site/documentation-03), [conditional statements p5](https://editor.p5js.org/hz1805/sketches/C93nkC0XM), [blog](https://hanblog.cargo.site/Blog-03)
 *****
 
 ## Week 4
