@@ -31,6 +31,7 @@
 * Dipika Titus - [Blog ](https://www.notion.so/dipikatitus/Week-3-44bab547542f4ea5befdb9b712abdd2c), [Group Work ](https://editor.p5js.org/dipikatitus/sketches/t8XhHc6Rj)
 * Becky Hsu - [Blog ](https://astonishing-galette-e5f.notion.site/Week-3-111cff40cf4041268b9b3f36058afc3a), [in collab with Lan](https://editor.p5js.org/Becky1030/sketches/tG1KRfVzT)
 * Xiaoran Chen - [Group Work with Bingrui Fan](https://editor.p5js.org/cxran999/sketches/xbEvug9l3)
+* Rongshan Liu - [Blog ](https://quilt-peripheral-c4d.notion.site/ICM-Week3-55dde931d433484fabdc5ea6271cb20c), [Group Work with Dipika](https://editor.p5js.org/dipikatitus/sketches/t8XhHc6Rj)
 ***
 # Week 2
 
