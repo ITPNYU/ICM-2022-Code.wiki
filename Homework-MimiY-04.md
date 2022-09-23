@@ -87,6 +87,7 @@
 - Levitia Sinurat - Blog [Week 2](https://lvtss.notion.site/ICM-Week-2-e2e64092ef1e49b0be0116d5b34222a6), [self Portrait](https://editor.p5js.org/lvtss/sketches/frwgspamo)
 - Yichun Lan - Blog [Week 2](https://yichunlan.com/ICM_code_week2),[self Portrait](https://editor.p5js.org/yichun/sketches/eX6XkP9cP)
 - Alina Gardamshina - Blog [Week 2](https://medium.com/@ag3386/icm-week-2-cf20a4c5e2f7)
+- Simran Chodavarapu - Blog [week 2](https://www.notion.so/Week-3-Conditionals-2917615fb94844d9b855f7e0d60bf9d4)
 
 ***
 
