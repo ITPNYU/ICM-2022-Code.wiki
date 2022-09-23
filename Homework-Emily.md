@@ -54,7 +54,7 @@
    * Austen Li -- [Weather Toggle Blog Post](https://yl5661.wordpress.com/2022/09/22/weather-toggle/), [Needy Emoji](https://editor.p5js.org/austenoooo/sketches/kjSsjTkO2), [Weather Toggle](https://editor.p5js.org/austenoooo/sketches/qsgt7i5Sb)
    * Lang Qin -- [Mosaic](https://wp.nyu.edu/langq/week3-conditional-statements/)
    * Zichen Yuan -- [weird pattern generator](https://editor.p5js.org/zichen-oliver-yuan/full/RnSRVDAxY), [blog](https://www.notion.so/yuanzichen/Week3-Weird-Pattern-Generator-56fd15864324411ca451445e02f39f52)
-
+   * michelle ma -- [color generator] (https://editor.p5js.org/mma1226/sketches/Upgl7u3n8)
 ***
 
 # Week 2
