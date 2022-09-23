@@ -28,7 +28,7 @@
 * Alina Gardamshina and Yuke Ding - [Find a smiley face](https://editor.p5js.org/AliG3386/sketches/8y5C9SdjR)
 * Levitia S. - [Sketch](https://editor.p5js.org/lvtss/sketches/N7_pV3DeF)
 * Anvay Kantak [Week 3 Blog](https://anvaykantak.wixsite.com/designportfolio/post/introduction-to-computational-media-week-3), [Sketch](https://editor.p5js.org/peterzhn/sketches/0E7sbtwOn) 
-* Dipika Titus - [Week 3 Blog] (https://www.notion.so/dipikatitus/Week-3-44bab547542f4ea5befdb9b712abdd2c), [group work] (https://editor.p5js.org/dipikatitus/sketches/t8XhHc6Rj)
+* Dipika Titus - [Blog ], [Group work]
 
 ***
 # Week 2
