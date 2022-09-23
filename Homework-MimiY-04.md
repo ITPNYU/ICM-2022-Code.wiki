@@ -30,7 +30,7 @@
 * Anvay Kantak [Week 3 Blog](https://anvaykantak.wixsite.com/designportfolio/post/introduction-to-computational-media-week-3), [Sketch](https://editor.p5js.org/peterzhn/sketches/0E7sbtwOn) 
 * Dipika Titus - [Blog ](https://www.notion.so/dipikatitus/Week-3-44bab547542f4ea5befdb9b712abdd2c), [Group Work ](https://editor.p5js.org/dipikatitus/sketches/t8XhHc6Rj)
 * Becky Hsu - [Blog ](https://astonishing-galette-e5f.notion.site/Week-3-111cff40cf4041268b9b3f36058afc3a), [in collab with Lan](https://editor.p5js.org/Becky1030/sketches/tG1KRfVzT)
-* Yichun Lan - [Blog ](https://yichunlan.com/ICM_code_week3-1), [VER2!_in collab with Becky](https://editor.p5js.org/yichun/sketches/D4uPxTp36)
+* Yichun Lan - [Blog ](https://yichunlan.com/ICM_code_week3-1), [VER2 in collab with Becky](https://editor.p5js.org/yichun/sketches/D4uPxTp36)
 * Xiaoran Chen - [Group Work with Bingrui Fan](https://editor.p5js.org/cxran999/sketches/i0_GMGaOK)
 * Rongshan Liu - [Blog ](https://quilt-peripheral-c4d.notion.site/ICM-Week3-55dde931d433484fabdc5ea6271cb20c), [Group Work with Dipika](https://editor.p5js.org/dipikatitus/sketches/t8XhHc6Rj)
 ***
