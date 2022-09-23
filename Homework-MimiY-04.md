@@ -25,7 +25,7 @@
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
    * Peter Zhang -- [Week 3 HW](https://wp.nyu.edu/peterzhang_itpblog/week-3-hw/),[four quadrants of geometry](https://editor.p5js.org/peterzhn/sketches/0E7sbtwOn)
-* Alina Gardamshina and Yuke Ding - [Find a smiley face](https://editor.p5js.org/AliG3386/sketches/8y5C9SdjR)
+* Alina Gardamshina and Yuke Ding - [Find a smiley face](https://editor.p5js.org/DingYuke-haha/sketches/OUNAj6J6W)
 * Levitia S. - [Sketch](https://editor.p5js.org/lvtss/sketches/N7_pV3DeF)
 * Anvay Kantak [Week 3 Blog](https://anvaykantak.wixsite.com/designportfolio/post/introduction-to-computational-media-week-3), [Sketch](https://editor.p5js.org/peterzhn/sketches/0E7sbtwOn) 
 * Dipika Titus - [Blog ](https://www.notion.so/dipikatitus/Week-3-44bab547542f4ea5befdb9b712abdd2c), [Group Work ](https://editor.p5js.org/dipikatitus/sketches/t8XhHc6Rj)
