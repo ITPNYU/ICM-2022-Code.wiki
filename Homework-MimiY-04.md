@@ -33,6 +33,7 @@
 * Yichun Lan - [Blog ](https://yichunlan.com/ICM_code_week3-1), [VER2 in collab with Becky](https://editor.p5js.org/yichun/sketches/D4uPxTp36)
 * Xiaoran Chen - [Group Work with Bingrui Fan](https://editor.p5js.org/cxran999/sketches/i0_GMGaOK)
 * Rongshan Liu - [Blog ](https://quilt-peripheral-c4d.notion.site/ICM-Week3-55dde931d433484fabdc5ea6271cb20c), [Group Work with Dipika](https://editor.p5js.org/dipikatitus/sketches/t8XhHc6Rj)
+* Simran Chodavarapu - [Blog ](https://www.notion.so/Week-3-Conditionals-2917615fb94844d9b855f7e0d60bf9d4)
 ***
 # Week 2
 
@@ -87,7 +88,7 @@
 - Levitia Sinurat - Blog [Week 2](https://lvtss.notion.site/ICM-Week-2-e2e64092ef1e49b0be0116d5b34222a6), [self Portrait](https://editor.p5js.org/lvtss/sketches/frwgspamo)
 - Yichun Lan - Blog [Week 2](https://yichunlan.com/ICM_code_week2),[self Portrait](https://editor.p5js.org/yichun/sketches/eX6XkP9cP)
 - Alina Gardamshina - Blog [Week 2](https://medium.com/@ag3386/icm-week-2-cf20a4c5e2f7)
-- Simran Chodavarapu - Blog [week 2](https://www.notion.so/Week-3-Conditionals-2917615fb94844d9b855f7e0d60bf9d4)
+
 
 ***
 
