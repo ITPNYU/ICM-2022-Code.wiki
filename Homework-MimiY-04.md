@@ -27,6 +27,7 @@
    * Peter Zhang -- [Week 3 HW](https://wp.nyu.edu/peterzhang_itpblog/week-3-hw/),[four quadrants of geometry](https://editor.p5js.org/peterzhn/sketches/0E7sbtwOn)
 * Alina Gardamshina and Yuke Ding - [Find a smiley face](https://editor.p5js.org/AliG3386/sketches/8y5C9SdjR)
 * Levitia S. - [Sketch](https://editor.p5js.org/lvtss/sketches/N7_pV3DeF)
+* Anvay Kantak [Week 3 Blog](https://anvaykantak.wixsite.com/designportfolio/post/introduction-to-computational-media-week-3), [Sketch](https://editor.p5js.org/peterzhn/sketches/0E7sbtwOn) 
 
 ***
 # Week 2
