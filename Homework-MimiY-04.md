@@ -29,6 +29,7 @@
 * Levitia S. - [Sketch](https://editor.p5js.org/lvtss/sketches/N7_pV3DeF)
 * Anvay Kantak [Week 3 Blog](https://anvaykantak.wixsite.com/designportfolio/post/introduction-to-computational-media-week-3), [Sketch](https://editor.p5js.org/peterzhn/sketches/0E7sbtwOn) 
 * Dipika Titus - [Blog ](https://www.notion.so/dipikatitus/Week-3-44bab547542f4ea5befdb9b712abdd2c), [Group Work ](https://editor.p5js.org/dipikatitus/sketches/t8XhHc6Rj)
+* Becky Hsu - [Blog ](https://astonishing-galette-e5f.notion.site/Week-3-111cff40cf4041268b9b3f36058afc3a), [in collab with Lan](https://editor.p5js.org/Becky1030/sketches/tG1KRfVzT)
 ***
 # Week 2
 
