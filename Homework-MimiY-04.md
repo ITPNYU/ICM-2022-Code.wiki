@@ -34,6 +34,8 @@
 * Xiaoran Chen - [Group Work with Bingrui Fan](https://editor.p5js.org/cxran999/sketches/i0_GMGaOK)
 * Rongshan Liu - [Blog ](https://quilt-peripheral-c4d.notion.site/ICM-Week3-55dde931d433484fabdc5ea6271cb20c), [Group Work with Dipika](https://editor.p5js.org/dipikatitus/sketches/t8XhHc6Rj)
 * Simran Chodavarapu - [Blog ](https://www.notion.so/Week-3-Conditionals-2917615fb94844d9b855f7e0d60bf9d4)
+* Dongxu Xie [Blog](https://wp.nyu.edu/tischschoolofthearts-dx444_icm_documentation/2022/09/23/dongxus-icm-documentation_003/) [Groupwork](https://editor.p5js.org/dx444/sketches/BPaxTngxS)
+ 
 
 Bingrui [Blog](https://www.notion.so/ICM-week3-423261656c77424fb2b33c7d7f660e48),[group project with Xiaoran](https://editor.p5js.org/cxran999/sketches/i0_GMGaOK)
 ***
