@@ -30,7 +30,7 @@
    * César Loayza -- [What is life without choices?](https://doyouthinkimloco.notion.site/What-is-life-without-choices-Week-3-4e2d3add2e5043108858ab05acce9bcc), [W3 - Choices](https://editor.p5js.org/prmtivo/sketches/4eYPOYsM5) -- I hope you can enjoy it as I did when I was coding it :)
    * Austen Li -- [Weather Toggle Blog Post](https://yl5661.wordpress.com/2022/09/22/weather-toggle/), [Needy Emoji](https://editor.p5js.org/austenoooo/sketches/kjSsjTkO2), [Weather Toggle](https://editor.p5js.org/austenoooo/sketches/qsgt7i5Sb)
    * Lang Qin -- [Mosaic](https://wp.nyu.edu/langq/week3-conditional-statements/)
-   * Zichen Yuan -- [weird pattern generator](https://editor.p5js.org/zichen-oliver-yuan/full/RnSRVDAxY)
+   * Zichen Yuan -- [weird pattern generator](https://editor.p5js.org/zichen-oliver-yuan/full/RnSRVDAxY), [blog](https://www.notion.so/yuanzichen/Week3-Weird-Pattern-Generator-56fd15864324411ca451445e02f39f52)
 
 ***
 
