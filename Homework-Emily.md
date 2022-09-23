@@ -19,7 +19,7 @@
    * Name (optional): Question
  
 #### Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
 
 ***
 # Week 3
@@ -31,7 +31,6 @@
    - [Using map to draw eyes](https://editor.p5js.org/madebyemily/sketches/vI-fESIYq)
    - [Rotating ellipse with push + pop](https://editor.p5js.org/madebyemily/sketches/OVz22vWF0)
    - [Sine Wave | Simple Explanation](https://www.youtube.com/watch?v=OfuyQV4SN9c&ab_channel=Learnability)
-
 
 * TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1f-2zd_ZC68nZkeEhiwKv4_YiCMlmJcXxECEq4MO7Dog/edit)
 
