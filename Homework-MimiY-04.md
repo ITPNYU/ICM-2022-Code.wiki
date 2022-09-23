@@ -24,7 +24,7 @@
  
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
-   * Peter Zhang -- [  ](),[four quadrants of geometry](https://editor.p5js.org/peterzhn/sketches/0E7sbtwOn)
+   * Peter Zhang -- [Week 3 HW](https://wp.nyu.edu/peterzhang_itpblog/week-3-hw/),[four quadrants of geometry](https://editor.p5js.org/peterzhn/sketches/0E7sbtwOn)
 
 ***
 # Week 2
