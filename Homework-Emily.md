@@ -1,12 +1,12 @@
 # Week 3
 
 * RESOURCES FROM CLASS:
-- [Circle going to the corners](https://editor.p5js.org/madebyemily/sketches/H96ATcLw5)
-- [Circle following mouse](https://editor.p5js.org/madebyemily/sketches/9Ga_zQuQ_)
-- [Modulo + Framerate](https://editor.p5js.org/madebyemily/sketches/zwMjpfF_u)
-- [Using map to draw eyes](https://editor.p5js.org/madebyemily/sketches/vI-fESIYq)
-- [Rotating ellipse with push + pop](https://editor.p5js.org/madebyemily/sketches/OVz22vWF0)
-- [Sine Wave | Simple Explanation](https://www.youtube.com/watch?v=OfuyQV4SN9c&ab_channel=Learnability)
+   - [Circle going to the corners](https://editor.p5js.org/madebyemily/sketches/H96ATcLw5)
+   - [Circle following mouse](https://editor.p5js.org/madebyemily/sketches/9Ga_zQuQ_)
+   - [Modulo + Framerate](https://editor.p5js.org/madebyemily/sketches/zwMjpfF_u)
+   - [Using map to draw eyes](https://editor.p5js.org/madebyemily/sketches/vI-fESIYq)
+   - [Rotating ellipse with push + pop](https://editor.p5js.org/madebyemily/sketches/OVz22vWF0)
+   - [Sine Wave | Simple Explanation](https://www.youtube.com/watch?v=OfuyQV4SN9c&ab_channel=Learnability)
 
 
 * TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1f-2zd_ZC68nZkeEhiwKv4_YiCMlmJcXxECEq4MO7Dog/edit)
