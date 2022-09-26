@@ -174,4 +174,7 @@ A big part of learning at ITP is learning from each other. Share your work and i
     - Observe, both outside (your surroundings) and inside (your history of thoughts and feelings), make a sketch about a specific pattern you find. 
     - Get creative. Think about how you can tell the unique story of the pattern using code.
     - Submit on [our homework form](https://forms.gle/A8XWjVXGjZheys2j7). 
-- WATCH • [Coding Train Videos 5.1-5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about functions and [Videos 7.1-7.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about arrays ~55 min
+- WATCH 
+   - [Coding Train Videos 5.1-5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about functions and [Videos 7.1-7.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about arrays ~55 min
+   - [A Brief Introduction to Debugging Parts 1-4](https://vimeo.com/channels/debugging) (p5 is not mentioned, but these tips are universal for all programming languages!) ~15min
+- READ • p5 Tutorial: [A Field Guide to Debugging](https://p5js.org/learn/debugging.html)
