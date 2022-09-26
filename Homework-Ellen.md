@@ -152,3 +152,26 @@ A big part of learning at ITP is learning from each other. Share your work and i
     - What choices don't you have?
     - Submit on [our homework form](https://forms.gle/A8XWjVXGjZheys2j7). 
 - WATCH • [Coding Train Videos 4.1-4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about loops ~25min
+
+## Week 4 • Sept 27 • Repetition with Loops
+### In class:
+- Share our homework
+- Review conditional statements
+- Introduction to loops
+- Creative coding examples
+- Anonymous check-in survey
+
+### Examples:
+- [Week 4 Syllabus Resources](https://github.com/ITPNYU/ICM-2022-Code/blob/master/weeks/04_loops.md)
+- p5 examples TBA
+- [Nested For Loop Visualization Designed and Coded by Roy Yang](https://editor.p5js.org/Mustard-Roy/full/QHkGnGqtx)
+- [Test Pattern by Ryoji Ikeda](https://www.ryojiikeda.com/project/testpattern/) ([video](https://www.youtube.com/watch?v=jCR7KJQtwGE)) | [Generative Digital by Tyler Hobbs](https://tylerxhobbs.com/selected-works/generative-digital/1) | [Daily Art from Saskia Freeke](https://sasj.nl/portfolio/daily/) | [Shimmer by Dave Whyte](https://feralfile.com/artworks/shimmer-2nu?fromExhibition=social-codes-pcl) | [Quarantena generativa {2020} by Anna Carreras](https://www.annacarreras.com/quarantena-generativa/)
+
+### Assignment due the night before our next class:
+- PRACTICE • [Week 4 Worksheet](https://docs.google.com/document/d/1IVVjiusLR6OirsrMF3bIMCkt-eeykkIZyF6uRRi7R7M/edit)
+- CREATE • PATTERNS
+    - We humans have a tendency to look for patterns everywhere. We see patterns in nature and on the urban streets of New York. We rely on patterns we’ve detected in life to make predictions and acquire knowledge. Computation is all about patterns.
+    - Observe, both outside (your surroundings) and inside (your history of thoughts and feelings), make a sketch about a specific pattern you find. 
+    - Get creative. Think about how you can tell the unique story of the pattern using code.
+    - Submit on [our homework form](https://forms.gle/A8XWjVXGjZheys2j7). 
+- WATCH • [Coding Train Videos 5.1-5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about functions and [Videos 7.1-7.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about arrays ~55 min
