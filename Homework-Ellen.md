@@ -163,7 +163,11 @@ A big part of learning at ITP is learning from each other. Share your work and i
 
 ### Examples:
 - [Week 4 Syllabus Resources](https://github.com/ITPNYU/ICM-2022-Code/blob/master/weeks/04_loops.md)
-- p5 examples TBA
+- [toggle switch - part 2](https://editor.p5js.org/enickles/sketches/H8VXrBwkn)
+- [bouncing ball](https://editor.p5js.org/enickles/sketches/T10W9_UHs)
+- [anatomy of a for loop](https://editor.p5js.org/enickles/sketches/A4tZkfZye)
+- [drawing columns with a for loop - counting by columns](https://editor.p5js.org/enickles/sketches/r9jPLWRKe)
+- [drawing columns with a for loop - counting by pixels](https://editor.p5js.org/enickles/sketches/GMUYJiPf5)
 - [Nested For Loop Visualization Designed and Coded by Roy Yang](https://editor.p5js.org/Mustard-Roy/full/QHkGnGqtx)
 - [Test Pattern by Ryoji Ikeda](https://www.ryojiikeda.com/project/testpattern/) ([video](https://www.youtube.com/watch?v=jCR7KJQtwGE)) | [Generative Digital by Tyler Hobbs](https://tylerxhobbs.com/selected-works/generative-digital/1) | [Daily Art from Saskia Freeke](https://sasj.nl/portfolio/daily/) | [Shimmer by Dave Whyte](https://feralfile.com/artworks/shimmer-2nu?fromExhibition=social-codes-pcl) | [Quarantena generativa {2020} by Anna Carreras](https://www.annacarreras.com/quarantena-generativa/)
 
