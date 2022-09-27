@@ -20,6 +20,8 @@ Submit weekly assignments using [our homework form](https://docs.google.com/form
 
 All assignments are **due the night before class**
 
+### [Homework Form (Responses)](https://docs.google.com/spreadsheets/d/1kOup4SLWD7v_J7X0nYDsj4P8UEydK7MxlYztY2b43Pw/edit?resourcekey#gid=674775240)
+
 ## Week 1 • Sept 6 • Introduction and Drawing in p5.js
 
 ### [Week 1 Slides](https://docs.google.com/presentation/d/16b96xgY5Jj2VJnBKvai1JnU460iLEkh_qpmE3Ti_atw/edit)
