@@ -20,12 +20,9 @@
    - [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
 
 * ASK
-      * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
-      * Name (optional): Question
-      * var p = get(0, h, width, h*23);
-        background('#0000ff');
-        set(0, 0, p);
-        How do get() & set() work here? 
+   * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   * Name (optional): Question
+   * var p = get(0, h, width, h*23); background('#0000ff');set(0, 0, p);How do get() & set() work here? 
        
 
  
