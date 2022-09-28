@@ -188,7 +188,7 @@ All assignments are **due the night before class**
   - We humans have a tendency to look for patterns everywhere. We see patterns in nature and on the urban streets of New York. We rely on patterns we’ve detected in life to make predictions and acquire knowledge.
   - Observe, both outside (your surroundings) and inside (your history of thoughts and feelings), make a sketch about a specific pattern you find.
   - Think about how you can tell the unique story of the pattern using code.
-  - Submit on [our homework form](https://docs.google.com/forms/d/1_6jNX2XQW6MtVPEczykLWF0bvdo72sCCTBTXYFezu6Y/).
+  - Submit on [our homework form](https://docs.google.com/forms/d/1KDQVoxeFZhaDCSlmlRQfXMVYMfKMFKL7zEUqCtlzk38).
 - WATCH
   - [Coding Train Videos 5.1-5.3](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/5-functions/1-basics) about functions and [Videos 7.1-7.2](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/1-arrays) about arrays ~55 min
   - [Organization: Functions Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/05_functions.md)
