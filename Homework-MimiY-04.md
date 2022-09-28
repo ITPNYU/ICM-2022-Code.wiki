@@ -167,7 +167,7 @@ https://editor.p5js.org/
 - Bingrui Fan [[week 1]](https://www.notion.so/ICM-Blog-0791cf1494ed43c3a0cd94ede7411c4d),[Portrait](https://editor.p5js.org/ruiruifane/sketches/3ijEYlbl1)
 - Becky Hsu -- [Blog Post](https://www.notion.so/Week-1-c235b00edfdd4dc8b001eb4e4da91193), [Becky](https://editor.p5js.org/Becky1030/sketches/eaXdTXoMf)
 - YiChun Lan -- [blog post](https://yichunlan.com/ICM_code_week1), [LAN](http://editor.p5js.org/yichun/sketches/lCOE8l07s)
-- Simran Chodavarapu -- [blog] (https://www.notion.so/Intro-to-Comp-Media-d170b43fce6746a592f609794af8d569), [portrait] (https://editor.p5js.org/sparkles555/sketches/RKZv-uMEu)
+- Simran Chodavarapu -- [blog](https://www.notion.so/Intro-to-Comp-Media-d170b43fce6746a592f609794af8d569), [portrait](https://editor.p5js.org/sparkles555/sketches/RKZv-uMEu)
 
 ***
 
