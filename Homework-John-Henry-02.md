@@ -20,7 +20,7 @@ Submit all assignments using [our homework form](https://docs.google.com/forms/d
 
 All assignments are **due the night before class**
 
-### [Homework Form (Responses)](https://docs.google.com/spreadsheets/d/1kOup4SLWD7v_J7X0nYDsj4P8UEydK7MxlYztY2b43Pw/edit?resourcekey#gid=674775240)
+### [Homework Form (Responses)](https://docs.google.com/spreadsheets/d/1d9DlZM6xWYV5bMRF6P81OBjlPTfL7r0_PKmF0R8KYbQ)
 
 ## Week 1 • Sept 7 • Introduction and Drawing in p5.js
 
@@ -122,7 +122,7 @@ All assignments are **due the night before class**
 
 ### [Week 3 Syllabus Resources](https://github.com/ITPNYU/ICM-2022-Code/blob/master/weeks/03_interaction.md)
 
-### [ICM s2 2022 - Homework Form (Responses)](https://docs.google.com/spreadsheets/d/1d9DlZM6xWYV5bMRF6P81OBjlPTfL7r0_PKmF0R8KYbQ/edit?resourcekey#gid=1482620931)
+### [ICM s2 2022 - Homework Form (Responses)](https://docs.google.com/spreadsheets/d/1d9DlZM6xWYV5bMRF6P81OBjlPTfL7r0_PKmF0R8KYbQ)
 
 ### Additional p5js Resources
 
