@@ -21,9 +21,7 @@
 
 * ASK
       * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
-
       * Name (optional): Question
-
       * var p = get(0, h, width, h*23);
         background('#0000ff');
         set(0, 0, p);
