@@ -5,7 +5,7 @@ ICM Section 02 • Meeting Wednesday 12:10PM - 2:40PM EST in Room 411
 - [Week 1 • Sept 7 • Introduction and Drawing in p5.js](#week-1--sept-7--introduction-and-drawing-in-p5js)
 - [Week 2 • Sept 14 • Animation with Variables](#week-2--sept-14--animation-with-variables)
 - [Week 3 • Sept 21 • Interaction with Conditionals](#week-3--sept-21--interaction-with-conditionals)
-- Week 4 • Sept 28 • Repetition with Loops
+- [Week 4 • Sept 28 • Repetition with Loops](#week-4--sept-28--repetition-with-loops)
 - Week 5 • Oct 5 • Organization with Functions
 - Week 6 • Oct 12 • More Repetition with Classes
 - Week 7 • Oct 19 • The DOM: HTML and CSS / Present Final Assignment
@@ -19,6 +19,8 @@ ICM Section 02 • Meeting Wednesday 12:10PM - 2:40PM EST in Room 411
 Submit all assignments using [our homework form](https://docs.google.com/forms/d/1KDQVoxeFZhaDCSlmlRQfXMVYMfKMFKL7zEUqCtlzk38/edit)
 
 All assignments are **due the night before class**
+
+### [Homework Form (Responses)](https://docs.google.com/spreadsheets/d/1kOup4SLWD7v_J7X0nYDsj4P8UEydK7MxlYztY2b43Pw/edit?resourcekey#gid=674775240)
 
 ## Week 1 • Sept 7 • Introduction and Drawing in p5.js
 
@@ -155,3 +157,38 @@ All assignments are **due the night before class**
   - [Coding Train Videos 4.1 - 4.2 ](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for) ~23min | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
   - Getting Started with p5: Chapter 4.5-4.13 (Variables). | [Get Code](https://github.com/lmccart/gswp5.js-code)
   - [Repetition: Loops Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/04_loops.md)
+
+---
+
+## Week 4 • Sept 28 • Repetition with Loops
+
+### [Week 4 Slides](https://docs.google.com/presentation/d/1JBTGCaX4qIKi9y7KAyg-j-Kq70w-CXAsRlr0-ZHhIVc/edit#slide=id.g15450b93497_0_0)
+
+### In class:
+
+- Review worksheet
+- Share our homework
+- Review conditional statements
+- Introduction to loops
+- Preview of functions
+
+### Resources :
+
+- [Week 4 Syllabus Resources](https://github.com/ITPNYU/ICM-2022-Code/blob/master/weeks/04_loops.md)
+- [Nested For Loop Visualization Designed and Coded by Roy Yang](https://editor.p5js.org/Mustard-Roy/full/QHkGnGqtx)
+
+### Examples :
+
+- [Test Pattern by Ryoji Ikeda](https://www.ryojiikeda.com/project/testpattern/) ([video](https://www.youtube.com/watch?v=jCR7KJQtwGE)) | [Generative Digital by Tyler Hobbs](https://tylerxhobbs.com/selected-works/generative-digital/1) | [Daily Art from Saskia Freeke](https://sasj.nl/portfolio/daily/) | [Shimmer by Dave Whyte](https://feralfile.com/artworks/shimmer-2nu?fromExhibition=social-codes-pcl) | [Quarantena generativa {2020} by Anna Carreras](https://www.annacarreras.com/quarantena-generativa/)
+
+### Assignment due the night before our next class:
+
+- PRACTICE • [Week 4 Worksheet](https://docs.google.com/document/d/1yZRSUG4RE0Z23SluSZJ2PEZ30JgCSBd-SRneGi19PGg/edit)
+- CREATE • PATTERNS
+  - We humans have a tendency to look for patterns everywhere. We see patterns in nature and on the urban streets of New York. We rely on patterns we’ve detected in life to make predictions and acquire knowledge.
+  - Observe, both outside (your surroundings) and inside (your history of thoughts and feelings), make a sketch about a specific pattern you find.
+  - Think about how you can tell the unique story of the pattern using code.
+  - Submit on [our homework form](https://docs.google.com/forms/d/1_6jNX2XQW6MtVPEczykLWF0bvdo72sCCTBTXYFezu6Y/).
+- WATCH
+  - [Coding Train Videos 5.1-5.3](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/5-functions/1-basics) about functions and [Videos 7.1-7.2](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/1-arrays) about arrays ~55 min
+  - [Organization: Functions Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/05_functions.md)
