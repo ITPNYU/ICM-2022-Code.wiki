@@ -22,11 +22,11 @@
 * ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    * Name (optional): Question
-       
+   * Peter: How do I make mouseClicked choose a different color from a set of 5 colors everytime?       
 
  
 #### Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Peter Zhang -- [Week 4: For loops](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 
 ***
 
