@@ -36,7 +36,7 @@
 * Elif Ergin -- [Blog](https://zelifergin.cargo.site/Computational-Media-Week-4), [Jiggle Jiggle](https://editor.p5js.org/zelifergin/sketches/C-_pYug5w)
 * Maria Martinez - [Blog](https://mpm9038.wixsite.com/maria-s-creative-sui/post/bronzed-mangoes), [Bronzed Mangoes Sketch](https://editor.p5js.org/mpm9038/sketches/0IDN8_HqL)
 * Zoe Margolis - [Blog](https://zoemargolis.notion.site/Week-4-ba5cf001e0ab4028858eb707ca684af5), [Bubbles](https://editor.p5js.org/zoemargolis/sketches/srr4q8PGW)
-
+* Nakyung Youn--[Blog post](https://smart-pastry-e4f.notion.site/ICM-W4-cd3bd52cefc943cea1b9a93c24c27196)
 ***
 
 # Week 3
