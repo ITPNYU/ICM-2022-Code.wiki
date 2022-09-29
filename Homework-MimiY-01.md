@@ -26,7 +26,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 * Maryia Markhvida - [Blog post](https://wp.nyu.edu/mary_mark/2022/09/28/week-4-patterns/), [Sketch 1](https://editor.p5js.org/mary-mark/sketches/KeK2gdr1S), [Sketch 2](https://editor.p5js.org/mary-mark/sketches/IIQ7PrR68)
 * Han Zhang -- [Blog post](https://hanblog.cargo.site/Blog-04), [documentation](https://hanblog.cargo.site/documentation-04), [Sketch](https://editor.p5js.org/hz1805/sketches/q9U3CBi_9)
-* Bosung Kim -- [Blog post] (https://bosungdesigns.com/ICM-week-4), [Sketch] (https://editor.p5js.org/Bosung/sketches/1BLpizL9l)
+* Bosung Kim -- [Blog post](https://bosungdesigns.com/ICM-week-4), [Sketch](https://editor.p5js.org/Bosung/sketches/1BLpizL9l)
 
 ***
 
