@@ -212,6 +212,11 @@
 
 ## Week 5
 * RESOURCES FROM CLASS:
+   * [recursive count()](https://editor.p5js.org/icm4.0/sketches/0PgWklx7a)
+   * [recursive tree](https://p5js.org/examples/simulate-recursive-tree.html)
+   * [drawMyRect()](https://editor.p5js.org/icm4.0/sketches/cTOjtH_Ew)
+   * [bounce()](https://editor.p5js.org/icm4.0/sketches/VIfP9L58w)
+   * [addNumbers()](https://editor.p5js.org/icm4.0/sketches/CEZRqDvGn)
 
 * TEST YOURSELF
    - Complete the [Worksheet](https://docs.google.com/document/d/1h4Xr-jijVjpXGwaEBtMF2M7OWULLKAd9iT_9Knn5dD0/edit?usp=sharing)
