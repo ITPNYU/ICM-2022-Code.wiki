@@ -22,11 +22,11 @@
 * ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    * Name (optional): Question
-   * Peter: How do I make mouseClicked choose a different color from a set of 5 colors everytime?       
+   * Peter: How do I make mouseClicked choose a different color from a set of 5 colors every time I click?       
 
  
 #### Homework Links
-   * Peter Zhang -- [Week 4: For loops](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Peter Zhang -- [Week 4: For loops](https://wp.nyu.edu/peterzhang_itpblog/week-4-for-loops/), [Color grid](https://editor.p5js.org/peterzhn/sketches/GG4PaX2K3) -- any other comments
 
 ***
 
