@@ -77,7 +77,7 @@
 * Sarah Mok-[Blog post](https://www.notion.so/Patterns-For-loop-If-conditionals-53db95d66fde4cd7b84ecefe0a2b4e54), [sketch 1](https://editor.p5js.org/moksje/sketches/zLU0-9Krz), [Sketch 2](https://editor.p5js.org/moksje/sketches/F88lzGi14)
 * Tom Xia [Blog - Dots Pattern](https://tomxia.notion.site/W04_Dot-Grid-Pattern-464f8dd1188e438a919b3d0745831c06) [sketch](https://editor.p5js.org/TomXia/sketches/FW5laVgT8)
 * Hank Hsu -- [Blog post](https://hank.super.site/icm-blog/week-4), [Sketch](https://editor.p5js.org/hankisthatyou/sketches/QLBLLwu0P)
-***
+* Anna Nikaki [Blog post] (https://www.notion.so/annanikakinyu/week-4-dca0c53b0b9f4d558da847ceda2ed210) ,***
 
 # Week 3
 
