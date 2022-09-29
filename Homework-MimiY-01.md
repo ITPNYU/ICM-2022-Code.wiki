@@ -23,6 +23,8 @@
       * Name (optional): Question
 
       * Can you please go over map()?
+      * What did "if (canSlide) x = mouseX;" meant in the Slider example?
+
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
