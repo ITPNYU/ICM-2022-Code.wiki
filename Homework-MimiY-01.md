@@ -38,7 +38,7 @@
 * Zoe Margolis - [Blog](https://zoemargolis.notion.site/Week-4-ba5cf001e0ab4028858eb707ca684af5), [Bubbles](https://editor.p5js.org/zoemargolis/sketches/srr4q8PGW)
 * Nakyung Youn--[Blog post](https://smart-pastry-e4f.notion.site/ICM-W4-cd3bd52cefc943cea1b9a93c24c27196)
 * Yuxuan Qi--[Blog Post](https://www.notion.so/yuxuanqi/Creating-Patterns-b43579fc7bc9434cb07e58eb8d5fe076), [Sketch](https://editor.p5js.org/yuxuanqi9817/sketches/cJ5Jnu7Qj)
-* Sarah Mok-[Blog post](https://www.notion.so/Patterns-For-loop-If-conditionals-53db95d66fde4cd7b84ecefe0a2b4e54), [sketch 1-w/ patterns](https://editor.p5js.org/moksje/sketches/zLU0-9Krz), [Sketch 2- w/ colours](https://editor.p5js.org/moksje/sketches/F88lzGi14)
+* Sarah Mok-[Blog post](https://www.notion.so/Patterns-For-loop-If-conditionals-53db95d66fde4cd7b84ecefe0a2b4e54), [sketch 1](https://editor.p5js.org/moksje/sketches/zLU0-9Krz), [Sketch 2](https://editor.p5js.org/moksje/sketches/F88lzGi14)
 ***
 
 # Week 3
