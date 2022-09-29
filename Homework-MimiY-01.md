@@ -25,6 +25,7 @@
       * Elif- Can you please go over map()?
       * Elif - What did "if (canSlide) x = mouseX;" meant in the Slider example?
       * Elif - How can we randomize colors? Do we have to give an array?
+      * Elif - How can we rotate a line grid/or our checkerboard? + how does overlay() work?
 
  
 #### Homework Links
