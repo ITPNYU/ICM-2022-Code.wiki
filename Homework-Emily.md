@@ -22,6 +22,7 @@
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
    - César Loayza -- [We are not alone](https://doyouthinkimloco.notion.site/We-are-not-alone-Week-4-779095f88abe4295a28d4a099644da01), [Pica pica](https://doyouthinkimloco.notion.site/Pica-pica-Week-4-382207e78b894c55af1c5e9a78de20d6)
    - Lang Qin -- [Blog-Loop](https://wp.nyu.edu/langq/week4-loop-statement/)
+   - Austen Li -- [Blog Post](https://yl5661.wordpress.com/2022/09/29/pulses/?preview=true), [Pulses](https://editor.p5js.org/austenoooo/full/SwhC1ZrsW), [Let's Blow](https://editor.p5js.org/austenoooo/full/fO7p7zUcy)
 
 ***
 # Week 3
