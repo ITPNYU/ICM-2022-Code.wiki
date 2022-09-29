@@ -40,7 +40,7 @@
 * Yuxuan Qi--[Blog Post](https://www.notion.so/yuxuanqi/Creating-Patterns-b43579fc7bc9434cb07e58eb8d5fe076), [Sketch](https://editor.p5js.org/yuxuanqi9817/sketches/cJ5Jnu7Qj)
 * Sarah Mok-[Blog post](https://www.notion.so/Patterns-For-loop-If-conditionals-53db95d66fde4cd7b84ecefe0a2b4e54), [sketch 1](https://editor.p5js.org/moksje/sketches/zLU0-9Krz), [Sketch 2](https://editor.p5js.org/moksje/sketches/F88lzGi14)
 * Tom Xia [Blog - Dots Pattern](https://tomxia.notion.site/W04_Dot-Grid-Pattern-464f8dd1188e438a919b3d0745831c06) [sketch](https://editor.p5js.org/TomXia/sketches/FW5laVgT8)
-* Hank Hsu -- [Blog post], [Sketch](https://editor.p5js.org/hankisthatyou/sketches/QLBLLwu0P)
+* Hank Hsu -- [Blog post](https://hank.super.site/icm-blog/week-4), [Sketch](https://editor.p5js.org/hankisthatyou/sketches/QLBLLwu0P)
 ***
 
 # Week 3
