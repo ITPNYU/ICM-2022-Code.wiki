@@ -31,6 +31,7 @@
    * Peter Zhang -- [Week 4: For loops](https://wp.nyu.edu/peterzhang_itpblog/week-4-for-loops/), [Color grid](https://editor.p5js.org/peterzhn/sketches/GG4PaX2K3) -- any other comments
    * Xiaoran Chen -- [Blog](https://solstice-catfish-44d.notion.site/ICM-Week-4-for-Loop-f29a01e22702453daba082831c651078), [Pattern](https://editor.p5js.org/cxran999/sketches/PdKiY6OCT)
    * Yuke Ding -- [blog](https://noble-crate-609.notion.site/Week-4-Repetition-1b549c3b5fde4d6d8239e4606cf55afb),[pattern](https://editor.p5js.org/DingYuke-haha/sketches/PsVJr65J3)
+   * Rongshan Liu -- [blog](https://quilt-peripheral-c4d.notion.site/ICM-Week4-0ac6606190f2407090560c34ec0bcace), [Pattern1](https://editor.p5js.org/ElodieLiu/sketches/nKl67Rtbr) [Pattern2](https://editor.p5js.org/ElodieLiu/sketches/FEpDA1yqn)
 
 ***
 
