@@ -56,7 +56,7 @@
    - Dre Jacome --[Blogpost](https://drebaebae.wordpress.com/2022/09/29/wiphala/)
    - Zichen Yuan -- [an even weirder pattern generator that runs forever...](https://yuanzichen.notion.site/Week4-An-Even-Weirder-Pattern-Generator-67a1a195797c403588da67e7c7915710)
    - Ranna Adhikari -- [Blogpost](https://roasted-witch-26d.notion.site/ICM-Week-4-Patterns-218f75ca3b674cf7bc227b0429981ece), [Constellation Generator](https://editor.p5js.org/ranna.adhikari58/sketches/jfJnUivnE)
-   - michelle ma -- [organic movement](https://editor.p5js.org/mma1226/sketches/pk3we4snO)
+   - michelle ma -- [organic movement](https://editor.p5js.org/mma1226/sketches/pk3we4snO), [pattern](https://editor.p5js.org/mma1226/sketches/sPYikUqoH)
 
 
 ***
