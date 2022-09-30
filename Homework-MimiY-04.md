@@ -35,7 +35,7 @@
    * Anvay Kantak -- [Blog](https://anvaykantak.wixsite.com/designportfolio/post/introduction-to-computational-media-week-4), [Pattern](https://editor.p5js.org/anvay11/sketches/xHWBL1k4A)
 * Dipika Titus -- [blog](https://www.notion.so/dipikatitus/Week-4-Patterns-8cb7647322814cd8a781a2f8cb5ac011), [Historical Patterns ](https://editor.p5js.org/dipikatitus/sketches/olYqops-p)
 * Levitia Sinurat -- [blog](https://lvtss.notion.site/Week-4-Function-Loops-5a6b102ce5164630ab5cebe4517ec8e7), [Pattern](https://editor.p5js.org/lvtss/sketches/XZVCF_zbX)
-* Dongxu Xie [Blog](https://wp.nyu.edu/tischschoolofthearts-dx444_icm_documentation/2022/09/30/dongxus-icm-documentation_004/) ,[Portrait ](https://wp.nyu.edu/tischschoolofthearts-dx444_icm_documentation/2022/09/30/dongxus-icm-documentation_004/)
+* Dongxu Xie [Blog](https://wp.nyu.edu/tischschoolofthearts-dx444_icm_documentation/2022/09/30/dongxus-icm-documentation_004/) ,[Portrait ](https://editor.p5js.org/dx444/sketches/w-R-X2_yy)
 
 
 ***
