@@ -182,3 +182,28 @@ A big part of learning at ITP is learning from each other. Share your work and i
    - [Coding Train Videos 5.1-5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about functions and [Videos 7.1-7.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about arrays ~55 min
    - [A Brief Introduction to Debugging Parts 1-4](https://vimeo.com/channels/debugging) (p5 is not mentioned, but these tips are universal for all programming languages!) ~15min
 - READ • p5 Tutorial: [A Field Guide to Debugging](https://p5js.org/learn/debugging.html)
+
+## Week 5 • Oct 4 • Organization with Functions
+### In class:
+- Introduction to arrays
+- Share our homework (1/2 class)
+- Define functions to perform tasks
+- Call functions with and without arguments
+- Functions that calculate values for us
+
+### Examples:
+- [Week 5 Syllabus Resources](https://github.com/ITPNYU/ICM-2022-Code/blob/master/weeks/05_functions.md)
+- p5 examples TBA
+
+### Assignment due the night before our next class (in two weeks):
+- PRACTICE • [Week 5 Worksheet](https://docs.google.com/document/d/14LdQUeRfso-rCHDYUUq9-oEnoo-GAJuIh7QGqF1bNTg/edit)
+- CREATE • TIME
+    - This week’s computational theme is organization. In what ways do we conceive of and organize time? Create a sketch to represent “time”. Think about what quality of time you would like to portray. A few ideas to consider:
+        - The passing of time through change, motion, or accumulation of elements
+        - The relativity of time
+        - Time twisted
+        - Capturing time
+        - The stillness of time
+        - …what else?
+  - Submit your documentation on [our homework form](https://forms.gle/A8XWjVXGjZheys2j7).
+- WATCH • [Coding Train Videos 6.2-6.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) and [7.3-7.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about writing classes to create many objects, mouse interacting with those objects, and objects communicating with each other ~1hr 40min
