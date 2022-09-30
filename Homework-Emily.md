@@ -1,5 +1,6 @@
 ## Week 5
 * RESOURCES FROM CLASS:
+   - [When to Loop, When to Recurse](https://betterprogramming.pub/when-to-loop-when-to-recurse-b786ad8977de)
 
 * TEST YOURSELF
    - Complete the [Worksheet](https://docs.google.com/document/d/1ksIS6d_P51sVZVGBFB2vmqZYDQua1BRkMOm3Oqeswls/edit#)
