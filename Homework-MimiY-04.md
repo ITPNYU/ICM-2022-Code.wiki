@@ -33,6 +33,7 @@
    * Yuke Ding -- [blog](https://noble-crate-609.notion.site/Week-4-Repetition-1b549c3b5fde4d6d8239e4606cf55afb),[pattern](https://editor.p5js.org/DingYuke-haha/sketches/PsVJr65J3)
    * Rongshan Liu -- [blog](https://quilt-peripheral-c4d.notion.site/ICM-Week4-0ac6606190f2407090560c34ec0bcace), [Pattern1](https://editor.p5js.org/ElodieLiu/sketches/nKl67Rtbr) [Pattern2](https://editor.p5js.org/ElodieLiu/sketches/FEpDA1yqn)
    * Anvay Kantak -- [Pattern](https://editor.p5js.org/anvay11/sketches/xHWBL1k4A)
+* Dipika Titus -- [blog](https://www.notion.so/dipikatitus/Week-4-Patterns-8cb7647322814cd8a781a2f8cb5ac011), [Historical Patterns ](https://editor.p5js.org/dipikatitus/sketches/olYqops-p)
 
 ***
 
