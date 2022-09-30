@@ -30,7 +30,7 @@
 #### Homework Links
    * Peter Zhang -- [Week 4: For loops](https://wp.nyu.edu/peterzhang_itpblog/week-4-for-loops/), [Color grid](https://editor.p5js.org/peterzhn/sketches/GG4PaX2K3) -- any other comments
    * Xiaoran Chen -- [Blog](https://solstice-catfish-44d.notion.site/ICM-Week-4-for-Loop-f29a01e22702453daba082831c651078), [Pattern](https://editor.p5js.org/cxran999/sketches/PdKiY6OCT)
-   * Yuke Ding -- [pattern](https://editor.p5js.org/DingYuke-haha/sketches/PsVJr65J3)
+   * Yuke Ding -- [blog](https://noble-crate-609.notion.site/Week-4-Repetition-1b549c3b5fde4d6d8239e4606cf55afb)[pattern](https://editor.p5js.org/DingYuke-haha/sketches/PsVJr65J3)
 
 ***
 
