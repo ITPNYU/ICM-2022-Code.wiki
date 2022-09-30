@@ -5,6 +5,7 @@
    - [Copy of Michelle's Sketch](https://editor.p5js.org/madebyemily/sketches/lzy4GFtbR)
    - [Plaid](https://editor.p5js.org/madebyemily/sketches/J5lB_-vVG)
    - [Halftone](https://editor.p5js.org/madebyemily/sketches/LBySocILD)
+   - [Scripting in Illustrator](https://www.youtube.com/watch?v=EGdgrP7azUQ&ab_channel=NTProductions)
 
 * TEST YOURSELF
    - Complete the [Worksheet](https://docs.google.com/document/d/1ksIS6d_P51sVZVGBFB2vmqZYDQua1BRkMOm3Oqeswls/edit#)
