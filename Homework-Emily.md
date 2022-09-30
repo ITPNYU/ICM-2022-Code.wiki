@@ -24,7 +24,7 @@
    - Lang Qin -- [Blog-Loop](https://wp.nyu.edu/langq/week4-loop-statement/)
    - Austen Li -- [Blog Post](https://yl5661.wordpress.com/2022/09/29/pulses/?preview=true), [Pulses](https://editor.p5js.org/austenoooo/full/SwhC1ZrsW), [Let's Blow](https://editor.p5js.org/austenoooo/full/fO7p7zUcy)
    - Dre Jacome --[Blogpost](https://drebaebae.wordpress.com/2022/09/29/wiphala/)
-   - Zichen Yuan -- [an even weirder pattern generator that runs forever] (https://yuanzichen.notion.site/Week4-An-Even-Weirder-Pattern-Generator-67a1a195797c403588da67e7c7915710)
+   - Zichen Yuan -- [an even weirder pattern generator that runs forever...](https://yuanzichen.notion.site/Week4-An-Even-Weirder-Pattern-Generator-67a1a195797c403588da67e7c7915710)
 
 
 ***
