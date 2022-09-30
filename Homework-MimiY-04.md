@@ -39,6 +39,7 @@
 * Bingrui Fan [Blog](https://www.notion.so/week4-pattern-a0bc277e55444b7682945962f780b250),[Pattern](https://editor.p5js.org/ruiruifane/sketches/3Oek0EnEL)
 * Yichun Lan [Blog](https://yichunlan.com/ICM_code_week4),[Pattern](https://editor.p5js.org/yichun/sketches/bVrq5S-U9)
 * Simran Chodavarapu [Pattern](https://editor.p5js.org/sparkles555/sketches/esO3KEbKW)
+* Becky Hsu [Blog](https://astonishing-galette-e5f.notion.site/Week-4-71160d41141545fea4d8f32b959d08fa),[Pattern](https://editor.p5js.org/Becky1030/sketches/58szNJjU-)
 
 
 ***
