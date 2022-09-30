@@ -95,6 +95,7 @@
    * Zichen Yuan -- [weird pattern generator](https://editor.p5js.org/zichen-oliver-yuan/full/RnSRVDAxY), [blog](https://www.notion.so/yuanzichen/Week3-Weird-Pattern-Generator-56fd15864324411ca451445e02f39f52)
    * michelle ma -- [Mood generator](https://editor.p5js.org/mma1226/sketches/Upgl7u3n8), [blue or red](https://editor.p5js.org/mma1226/sketches/2H835qVv2)
    * Ranna Adhikari -- [Choices blog](https://roasted-witch-26d.notion.site/ICM-Week-3-Choices-39e8c5c2d51047acb5ecb763772f53a5), [The shying button](https://editor.p5js.org/ranna.adhikari58/sketches/8N04D3LzH)
+   * Dre Jacome --[Drop the Ball](https://drebaebae.wordpress.com/2022/09/27/drop-the-ball/)
 ***
 
 # Week 2
