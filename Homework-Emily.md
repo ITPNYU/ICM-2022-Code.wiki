@@ -2,6 +2,9 @@
 * RESOURCES FROM CLASS:
    - [Are you sure you know how nested loops work?](https://editor.p5js.org/madebyemily/sketches/vYODpmwTo)
    - [When to Loop, When to Recurse](https://betterprogramming.pub/when-to-loop-when-to-recurse-b786ad8977de)
+   - [Copy of Michelle's Sketch](https://editor.p5js.org/madebyemily/sketches/lzy4GFtbR)
+   - [Plaid](https://editor.p5js.org/madebyemily/sketches/J5lB_-vVG)
+   - [Halftone](https://editor.p5js.org/madebyemily/sketches/LBySocILD)
 
 * TEST YOURSELF
    - Complete the [Worksheet](https://docs.google.com/document/d/1ksIS6d_P51sVZVGBFB2vmqZYDQua1BRkMOm3Oqeswls/edit#)
