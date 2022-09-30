@@ -22,7 +22,9 @@
 * ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    * Name (optional): Question
-   * Peter: How do I make mouseClicked choose a different color from a set of 5 colors every time I click?       
+   * Peter: How do I make mouseClicked choose a different color from a set of 5 colors every time I click?
+   * Xiaoran: How can I record the progress of nest loop into animation?
+       
 
  
 #### Homework Links
