@@ -1,5 +1,6 @@
 ## Week 5
 * RESOURCES FROM CLASS:
+   - [Are you sure you know how nested loops work?](https://editor.p5js.org/madebyemily/sketches/vYODpmwTo)
    - [When to Loop, When to Recurse](https://betterprogramming.pub/when-to-loop-when-to-recurse-b786ad8977de)
 
 * TEST YOURSELF
