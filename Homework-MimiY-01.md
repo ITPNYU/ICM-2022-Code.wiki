@@ -31,6 +31,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
+* Maryia Markhvida -- [Blog post](https://wp.nyu.edu/mary_mark/category/icm/), [sketch](https://editor.p5js.org/mary-mark/sketches/V4DTCr1lv)
 
 ***
 
