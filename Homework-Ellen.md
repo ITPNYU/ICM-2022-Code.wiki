@@ -194,6 +194,7 @@ A big part of learning at ITP is learning from each other. Share your work and i
 ### Examples:
 - [Week 5 Syllabus Resources](https://github.com/ITPNYU/ICM-2022-Code/blob/master/weeks/05_functions.md)
 - p5 examples TBA
+- [Generative Design, Creative Coding on the Web](http://www.generative-gestaltung.de/2/)
 
 ### Assignment due the night before our next class (in two weeks):
 - PRACTICE • [Week 5 Worksheet](https://docs.google.com/document/d/14LdQUeRfso-rCHDYUUq9-oEnoo-GAJuIh7QGqF1bNTg/edit)
