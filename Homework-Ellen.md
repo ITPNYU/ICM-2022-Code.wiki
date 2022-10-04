@@ -193,7 +193,12 @@ A big part of learning at ITP is learning from each other. Share your work and i
 
 ### Examples:
 - [Week 5 Syllabus Resources](https://github.com/ITPNYU/ICM-2022-Code/blob/master/weeks/05_functions.md)
-- p5 examples TBA
+- [random name generator (part 1)](https://editor.p5js.org/enickles/sketches/5BgEZjpKk)
+- [face without functions](https://editor.p5js.org/enickles/sketches/o1qstx5I9)
+- [face with functions v1](https://editor.p5js.org/enickles/sketches/GIb81wNrH)
+- [face with functions v2](https://editor.p5js.org/enickles/sketches/uLuEbdTAa)
+- [p5 functions that return values](https://editor.p5js.org/enickles/sketches/fp50DMhQ9)
+- [generic bounce function](https://editor.p5js.org/enickles/sketches/wP45aEWeG)
 - [Generative Design, Creative Coding on the Web](http://www.generative-gestaltung.de/2/)
 
 ### Assignment due the night before our next class (in two weeks):
