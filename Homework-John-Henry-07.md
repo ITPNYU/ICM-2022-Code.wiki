@@ -208,7 +208,6 @@ All assignments are **due the night before class**
 
 - [Week 5 Syllabus Resources](https://github.com/ITPNYU/ICM-2022-Code/blob/master/weeks/05_functions.md)
 - [Generative Design, Creative Coding on the Web](http://www.generative-gestaltung.de/2/)
-- [Objects and Arrays - Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/06_objects.md#6-recap-explore-and-experiment---objects-and-arrays)
 
 ### Assignment due the night before our next class (in two weeks):
 
@@ -219,3 +218,4 @@ All assignments are **due the night before class**
   - Part 3: Pair up with someone to review your code. The reviewer should try to describe how your code works.
   - Submit on [our homework form](https://docs.google.com/forms/d/1_6jNX2XQW6MtVPEczykLWF0bvdo72sCCTBTXYFezu6Y).
 - WATCH • [Coding Train Videos 6.2-6.3](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/6-objects/2-classes) and [7.3-7.7](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/3-arrays-objects) about writing classes to create many objects, mouse interacting with those objects, and objects communicating with each other ~1hr 40min
+- [Objects and Arrays - Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/06_objects.md#6-recap-explore-and-experiment---objects-and-arrays)
