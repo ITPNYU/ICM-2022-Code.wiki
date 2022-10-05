@@ -212,10 +212,15 @@ All assignments are **due the night before class**
 ### Assignment due the night before our next class (in two weeks):
 
 - PRACTICE • [Week 5 Worksheet](https://docs.google.com/document/d/1gPpL6KEkZG-kghhOJ8a0b1tlespt3xd3joMoOwQ6QFU/edit)
+
 - CREATE • Functions
+
   - Part 1: Functions are the basic unit of labor in your code. Take a sketch you’ve already done and re-organize the code into functional units of labor that you define. You can also conceive of an entirely new world of labor. What kinds of labor does it take to make your sketch run? Add comments and use well named functions and variables to help explain your code.
   - Part 2: Make your sketch canvas size independent. We should be able to adjust the canvas size with reasonable values.
   - Part 3: Pair up with someone to review your code. The reviewer should try to describe how your code works.
+
   - Submit on [our homework form](https://docs.google.com/forms/d/1_6jNX2XQW6MtVPEczykLWF0bvdo72sCCTBTXYFezu6Y).
+
 - WATCH • [Coding Train Videos 6.2-6.3](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/6-objects/2-classes) and [7.3-7.7](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/3-arrays-objects) about writing classes to create many objects, mouse interacting with those objects, and objects communicating with each other ~1hr 40min
+
 - [Objects and Arrays - Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/06_objects.md#6-recap-explore-and-experiment---objects-and-arrays)
