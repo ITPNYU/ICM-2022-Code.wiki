@@ -6,7 +6,7 @@ ICM Section 02 • Meeting Wednesday 12:10PM - 2:40PM EST in Room 411
 - [Week 2 • Sept 14 • Animation with Variables](#week-2--sept-14--animation-with-variables)
 - [Week 3 • Sept 21 • Interaction with Conditionals](#week-3--sept-21--interaction-with-conditionals)
 - [Week 4 • Sept 28 • Repetition with Loops](#week-4--sept-28--repetition-with-loops)
-- Week 5 • Oct 5 • Organization with Functions
+- [Week 5 • Oct 5 • Organization with Functions](#week-5--oct-5--organization-with-functions)
 - Week 6 • Oct 12 • More Repetition with Classes
 - Week 7 • Oct 19 • The DOM: HTML and CSS / Present Final Assignment
 
@@ -192,3 +192,36 @@ All assignments are **due the night before class**
 - WATCH
   - [Coding Train Videos 5.1-5.3](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/5-functions/1-basics) about functions and [Videos 7.1-7.2](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/1-arrays) about arrays ~55 min
   - [Organization: Functions Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/05_functions.md)
+
+---
+
+## Week 5 • Oct 5 • Organization with Functions
+
+### [Week 5 Slides](https://docs.google.com/presentation/d/1u88d9KJAV_1UvmBZqYbBALNdjyAU5Vv-AQaI53j3VJQ/edit#slide=id.g15450b93497_0_0)
+
+### In class:
+
+- For-loop review
+- Introduction to arrays
+- Defining and Using Functions
+
+### Examples:
+
+- [Week 5 Syllabus Resources](https://github.com/ITPNYU/ICM-2022-Code/blob/master/weeks/05_functions.md)
+- [Generative Design, Creative Coding on the Web](http://www.generative-gestaltung.de/2/)
+
+### Assignment due the night before our next class:
+
+- PRACTICE • [Week 5 Worksheet](https://docs.google.com/document/d/14MUtLP36zASgvGkVOLjqaFWiJgzJbPYsKq41SlyN6tg/edit)
+
+- CREATE • Functions
+
+  - Part 1: Functions are the basic unit of labor in your code. Take a sketch you’ve already done and re-organize the code into functional units of labor that you define. You can also conceive of an entirely new world of labor. What kinds of labor does it take to make your sketch run? Add comments and use well named functions and variables to help explain your code.
+  - Part 2: Make your sketch canvas size independent. We should be able to adjust the canvas size with reasonable values.
+  - Part 3: Pair up with someone to review your code. The reviewer should try to describe how your code works.
+
+  - Submit on [our homework form](https://docs.google.com/forms/d/1KDQVoxeFZhaDCSlmlRQfXMVYMfKMFKL7zEUqCtlzk38).
+
+- WATCH • [Coding Train Videos 6.2-6.3](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/6-objects/2-classes) and [7.3-7.7](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/3-arrays-objects) about writing classes to create many objects, mouse interacting with those objects, and objects communicating with each other ~1hr 40min
+
+- [Objects and Arrays - Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/06_objects.md#6-recap-explore-and-experiment---objects-and-arrays)
