@@ -38,7 +38,7 @@
 * Zoe Margolis -- [Blog Post](https://zoemargolis.notion.site/Week-5-2d89a081b55a406f9c0f1da78d6450cc), [Sketch](https://editor.p5js.org/zoemargolis/sketches/FX8FXdBfn)
 * Bosung Kim -- [Blog Post](https://bosungdesigns.com/ICM-week-5), [Sketch](https://editor.p5js.org/Bosung/sketches/06UmgQkZl)
 * (Hyunju)Sophie Lee -- [Sketch](https://editor.p5js.org/sophiehjlee/sketches/A4GMDuC4j)
-
+* Yuxuan Qi -- [Blog Post](https://www.notion.so/yuxuanqi/Creative-24bef8cba8474563969de6d8c6605181),[Sketch](https://editor.p5js.org/yuxuanqi9817/sketches/zJVjvmT10)
 ***
 
 ## Week 4
