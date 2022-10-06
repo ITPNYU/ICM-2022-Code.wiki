@@ -34,6 +34,7 @@
 * Maryia Markhvida -- [Blog post](https://wp.nyu.edu/mary_mark/category/icm/), [sketch](https://editor.p5js.org/mary-mark/sketches/V4DTCr1lv)
 * Maria Martinez -- [sketch](https://editor.p5js.org/mpm9038/sketches/8KoPZphJI)
 * Han Zhang -- [Documentation](https://hanblog.cargo.site/documentation-05), [Blog](https://hanblog.cargo.site/Blog-05), [Sketch](https://editor.p5js.org/hz1805/sketches/JptJATL7O)
+* Lisa Jeong -- [Blog post](https://lisajeong-itp.notion.site/W5-Assignment-617ebbf2fcd845c1a64ef90b8aca6e7f), [Sketch](https://editor.p5js.org/lisa2294/sketches/YT-YMI_99)
 
 ***
 
@@ -81,6 +82,7 @@
 * Tom Xia [Blog - Dots Pattern](https://tomxia.notion.site/W04_Dot-Grid-Pattern-464f8dd1188e438a919b3d0745831c06) [sketch](https://editor.p5js.org/TomXia/sketches/FW5laVgT8)
 * Hank Hsu -- [Blog post](https://hank.super.site/icm-blog/week-4), [Sketch](https://editor.p5js.org/hankisthatyou/sketches/QLBLLwu0P)
 * Anna Nikaki [Blog post] (https://www.notion.so/annanikakinyu/week-4-dca0c53b0b9f4d558da847ceda2ed210) ,***
+* Lisa Jeong -- [Blog post](https://lisajeong-itp.notion.site/W4-Assignment-47f4131717ea452f8ea0b10432369780), [Sketch](https://editor.p5js.org/lisa2294/sketches/ZWz-STdVY)
 
 # Week 3
 
