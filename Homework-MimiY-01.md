@@ -36,6 +36,7 @@
 * Han Zhang -- [Documentation](https://hanblog.cargo.site/documentation-05), [Blog](https://hanblog.cargo.site/Blog-05), [Sketch](https://editor.p5js.org/hz1805/sketches/JptJATL7O)
 * Lisa Jeong -- [Blog post](https://lisajeong-itp.notion.site/W5-Assignment-617ebbf2fcd845c1a64ef90b8aca6e7f), [Sketch](https://editor.p5js.org/lisa2294/sketches/YT-YMI_99)
 * Zoe Margolis -- [Blog Post](https://zoemargolis.notion.site/Week-5-2d89a081b55a406f9c0f1da78d6450cc), [Sketch](https://editor.p5js.org/zoemargolis/sketches/FX8FXdBfn)
+* Bosung Kim -- [Blog Post](https://bosungdesigns.com/ICM-week-5), [Sketch](https://editor.p5js.org/Bosung/sketches/06UmgQkZl)
 
 ***
 
