@@ -33,6 +33,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
 * Maryia Markhvida -- [Blog post](https://wp.nyu.edu/mary_mark/category/icm/), [sketch](https://editor.p5js.org/mary-mark/sketches/V4DTCr1lv)
 * Maria Martinez -- [sketch](https://editor.p5js.org/mpm9038/sketches/8KoPZphJI)
+* Han Zhang -- [Documentation](https://hanblog.cargo.site/documentation-05), [Blog](https://hanblog.cargo.site/Blog-05), [Sketch](https://editor.p5js.org/hz1805/sketches/JptJATL7O)
 
 ***
 
