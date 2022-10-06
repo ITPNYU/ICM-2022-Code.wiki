@@ -40,6 +40,7 @@
 * (Hyunju)Sophie Lee -- [Sketch](https://editor.p5js.org/sophiehjlee/sketches/A4GMDuC4j)
 * Yuxuan Qi -- [Blog Post](https://www.notion.so/yuxuanqi/Creative-24bef8cba8474563969de6d8c6605181),[Sketch](https://editor.p5js.org/yuxuanqi9817/sketches/zJVjvmT10)
 * Sarah Mok-- [Sketch](https://editor.p5js.org/moksje/sketches/oN0XpbFiZ) 
+* Tom Xia -- [sketch](https://editor.p5js.org/TomXia/sketches/Pejs163Tq)
 ***
 
 ## Week 4
