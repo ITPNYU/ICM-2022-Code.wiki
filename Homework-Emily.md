@@ -1,5 +1,7 @@
 # Week 6
 * RESOURCES FROM CLASS
+   * [Reusable bounce](https://editor.p5js.org/madebyemily/sketches/Q7r3Yh5sD)
+
 
 
 * TEST YOURSELF
