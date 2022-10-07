@@ -2,8 +2,10 @@
 * RESOURCES FROM CLASS
    * [Reusable bounce](https://editor.p5js.org/madebyemily/sketches/Q7r3Yh5sD)
    * [1 bouncing ball w/ variables](https://editor.p5js.org/madebyemily/sketches/-k3v3Qd41)
-
-
+   * [2 bouncing balls w/ variables](https://editor.p5js.org/madebyemily/sketches/c-rg8HOB6)
+   * [2 bouncing balls w/ arrays](https://editor.p5js.org/madebyemily/sketches/TdzTG1v7M)
+   * [100 bouncing balls w/ arrays](https://editor.p5js.org/madebyemily/sketches/IkjFQxN_l)
+   * [10 bouncing balls w/ classes](https://editor.p5js.org/madebyemily/sketches/TFo1qmeTV)
 
 * TEST YOURSELF
    * [Worksheet](https://docs.google.com/document/d/130qcyhFfMvZashkrPCbJ0zl4XzX__KX2zCM4Om0_oGM/edit?usp=sharing) - Due in 2 weeks.
