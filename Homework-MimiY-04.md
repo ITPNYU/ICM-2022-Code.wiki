@@ -31,6 +31,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
+   * Yuke Ding -- [reorganize the code](https://editor.p5js.org/DingYuke-haha/sketches/-KO-weYuD)
 
 ***
 ## Week 4
