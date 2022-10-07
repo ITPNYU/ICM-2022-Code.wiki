@@ -33,7 +33,9 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Yuke Ding -- [reorganize the code](https://editor.p5js.org/DingYuke-haha/sketches/-KO-weYuD)
    * Anvay Kantak -- [reorganized sketch](https://editor.p5js.org/anvay11/sketches/01Ae0yXTn)
-   * Rongshan Liu -- [Blog](https://quilt-peripheral-c4d.notion.site/ICM-Week5-10ecdfbfd6c44804bfb6bd90413b8bc1), [Sketch](https://editor.p5js.org/ElodieLiu/sketches/HK54s_5pL)
+   * Rongshan Liu -- [Blog](https://quilt-peripheral-c4d.notion.site/ICM-Week5-10ecdfbfd6c44804bfb6bd90413b8bc1), [Sketch]
+(https://editor.p5js.org/ElodieLiu/sketches/HK54s_5pL)
+* Bingrui Fan [code](//scoop of ice cream - pink   fill(239, 136, 236);   ellipse(180,180,40,50);   //cone is brown   fill(76, 46, 4);   triangle(160,200,200,200,180,260);)
 
 ***
 ## Week 4
