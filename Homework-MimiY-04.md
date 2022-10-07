@@ -35,6 +35,7 @@
    * Anvay Kantak -- [reorganized sketch](https://editor.p5js.org/anvay11/sketches/01Ae0yXTn)
    * Rongshan Liu -- [Blog](https://quilt-peripheral-c4d.notion.site/ICM-Week5-10ecdfbfd6c44804bfb6bd90413b8bc1), [Sketch](https://editor.p5js.org/ElodieLiu/sketches/HK54s_5pL)
    * Bingrui Fan -- [reorganized sketch](https://editor.p5js.org/ruiruifane/sketches/BsFq5zSLV)
+   * Levitia Sinurat -- [reorganized sketch](https://editor.p5js.org/lvtss/sketches/D-tBGQCgP)
 
 ***
 ## Week 4
