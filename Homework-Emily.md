@@ -33,7 +33,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Austen Li -- [Blog Post](https://yl5661.wordpress.com/2022/10/06/hall-of-gradient/), [Hall of Gradient](https://editor.p5js.org/austenoooo/sketches/kLLwAn3zw), [Let's Blow Rewrite](https://editor.p5js.org/austenoooo/sketches/f9-qO6zLJ)
-
+   * César Loayza -- [84th precinct](https://doyouthinkimloco.notion.site/84th-precinct-Week-5-de8dfecbbe634f4d9fe8a75745e42715)
 ***
 ## Week 4
 * RESOURCES FROM CLASS:
