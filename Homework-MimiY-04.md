@@ -39,7 +39,7 @@
    * Dipika Titus - [reorganised sketch](https://editor.p5js.org/dipikatitus/sketches/iVXq6K8jT) [blog](https://www.notion.so/dipikatitus/Week-5-594c628860f64d40bc9941d4ff3887eb)
    * Dongxu Xie -[Blog](https://wp.nyu.edu/tischschoolofthearts-dx444_icm_documentation/2022/10/07/dongxus-icm-documentation_005/)
      [Sketch ](https://editor.p5js.org/dx444/sketches/BPaxTngxS)
-   * Becky Hsu -[Blog](* Dongxu Xie -[Blog](https://wp.nyu.edu/tischschoolofthearts-dx444_icm_documentation/2022/10/07/dongxus-icm-documentation_005/)
+   * Becky Hsu -[Blog](https://wp.nyu.edu/tischschoolofthearts-dx444_icm_documentation/2022/10/07/dongxus-icm-documentation_005/)
      [Sketch ](https://editor.p5js.org/Becky1030/sketches/cTTwtslsh)
     
 
