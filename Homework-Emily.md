@@ -1,6 +1,7 @@
 # Week 6
 * RESOURCES FROM CLASS
    * [Reusable bounce](https://editor.p5js.org/madebyemily/sketches/Q7r3Yh5sD)
+   * [1 bouncing ball w/ variables](https://editor.p5js.org/madebyemily/sketches/-k3v3Qd41)
 
 
 
