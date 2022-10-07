@@ -37,6 +37,8 @@
    * Bingrui Fan -- [reorganized sketch](https://editor.p5js.org/ruiruifane/sketches/BsFq5zSLV)
    * Levitia Sinurat -- [reorganized sketch](https://editor.p5js.org/lvtss/sketches/D-tBGQCgP)
    * Dipika Titus - [reorganised sketch](https://editor.p5js.org/dipikatitus/sketches/iVXq6K8jT) [blog](https://www.notion.so/dipikatitus/Week-5-594c628860f64d40bc9941d4ff3887eb)
+   * Dongxu Xie -[Blog](https://wp.nyu.edu/tischschoolofthearts-dx444_icm_documentation/2022/10/07/dongxus-icm-documentation_005/)
+     [Sketch ](https://editor.p5js.org/dx444/sketches/BPaxTngxS)
 
 ***
 ## Week 4
