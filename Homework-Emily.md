@@ -11,10 +11,11 @@
    * [Worksheet](https://docs.google.com/document/d/130qcyhFfMvZashkrPCbJ0zl4XzX__KX2zCM4Om0_oGM/edit?usp=sharing) - Due in 2 weeks.
 
 * DO: Prepare a technical presentation of one of your sketches.
-   * Next week you will be presenting your own assignments. Duration: 5 minutes. Focus on what's happening in your sketch computationally. Write out what you're going to say and prepare any diagrams that will help you explain what's going on. [See Mimi's demo video](https://drive.google.com/file/d/1AmhHdLk39jlOHPu3ZlvCUivD9soA58tx/view?usp=sharing). It is twice as long as the time you will have, but the important takeaway is: "It is more important to know how your three lines of code work than having many lines of code."
+   * Next week you will be presenting your own assignments. Duration: 5 minutes. Focus on what's happening in your sketch computationally. Write out what you're going to say and prepare any diagrams that will help you explain what's going on. [See Mimi's demo video](https://drive.google.com/file/d/1AmhHdLk39jlOHPu3ZlvCUivD9soA58tx/view?usp=sharing). (It is twice as long as the time you will have!)
       * Give yourself time to properly demo 1 aspect of your sketch. 
       * Explain 1 thing you learned in making your sketch.  Talk about what programming concept(s) you are using (e.g. objects and arrays, nested for loops, toggle logic, portable functions) 
       * Write down what you're going to say ahead of time. Prepare diagrams to help get your point across!
+      * NOTE: It is more important to know how three lines of code work than having many lines of code and not know what they do.
    * OPTIONS FOR WHAT TO DO:
       * Take this opportunity to really clean-up your code. You don’t even need to add any functionality!
          * Add descriptive comments.
