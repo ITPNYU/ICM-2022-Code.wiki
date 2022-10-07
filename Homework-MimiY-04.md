@@ -41,6 +41,7 @@
      [Sketch ](https://editor.p5js.org/dx444/sketches/BPaxTngxS)
    * Becky Hsu -[Blog](https://wp.nyu.edu/tischschoolofthearts-dx444_icm_documentation/2022/10/07/dongxus-icm-documentation_005/)
      [Sketch ](https://editor.p5js.org/Becky1030/sketches/cTTwtslsh)
+   * Yichun Lan - [Sketch ](https://editor.p5js.org/yichun/sketches/iZ8uiDanc)
     
 
 
