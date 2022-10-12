@@ -7,8 +7,8 @@ ICM Section 02 • Meeting Wednesday 12:10PM - 2:40PM EST in Room 411
 - [Week 3 • Sept 21 • Interaction with Conditionals](#week-3--sept-21--interaction-with-conditionals)
 - [Week 4 • Sept 28 • Repetition with Loops](#week-4--sept-28--repetition-with-loops)
 - [Week 5 • Oct 5 • Organization with Functions](#week-5--oct-5--organization-with-functions)
-- Week 6 • Oct 12 • More Repetition with Classes
-- Week 7 • Oct 19 • The DOM: HTML and CSS / Present Final Assignment
+- [Week 6 • Oct 12 • More Repetition with Classes](#week-6--oct-12--more-repetition-with-classes)
+- Week 7 • Oct 19 • The DOM: HTML and CSS
 
 ## Contacting John Henry
 
@@ -225,3 +225,31 @@ All assignments are **due the night before class**
 - WATCH • [Coding Train Videos 6.2-6.3](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/6-objects/2-classes) and [7.3-7.7](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/3-arrays-objects) about writing classes to create many objects, mouse interacting with those objects, and objects communicating with each other ~1hr 40min
 
 - [Objects and Arrays - Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/06_objects.md#6-recap-explore-and-experiment---objects-and-arrays)
+
+---
+
+## Week 6 • Oct 12 • More Repetition with Classes
+
+### [Week 6 Slides](https://docs.google.com/presentation/d/1zXEUh3qEPCWm2GxfNsJI8GLdEXI-I4e8vWVhqCNjM3U/edit#slide=id.g15450b93497_0_0)
+
+### In class:
+
+- Object-Oriented Programming with Classes
+
+### Examples
+
+- [Week 6 Syllabus Resources](https://github.com/ITPNYU/ICM-2022-Code/blob/master/weeks/06_objects.md)
+
+### Assignment due the night before our next class:
+
+- PRACTICE • [Week 6 Worksheet](https://docs.google.com/document/d/1Wdaith9sRzqxMWZ3z7PYOoZJqVCAqM8lgf4vQ9UM6VM/edit)
+
+- CREATE • Arrays and objects allow you to do something new with your programs: keep track
+  of user action over the course of your sketch's execution. Create a sketch that takes advantage of your new skills. The sketch should allow the user to use clicks, key presses, etc. to add new elements to the scene (and potentially to remove them later). Your sketch should use an _array of objects_.
+
+  - You will have two weeks to work on this creative assignment. For next week prepare a plan for what you hope to accomplish and be prepared to show work in progress.
+
+  - Submit on [our homework form](https://docs.google.com/forms/d/1KDQVoxeFZhaDCSlmlRQfXMVYMfKMFKL7zEUqCtlzk38).
+
+- WATCH • [Coding Train Videos 8.1-8.10](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)(~2 hours)
+  - Focus on the basics, videos 8.1 - 8.4 (~40 minute)
