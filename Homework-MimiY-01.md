@@ -47,6 +47,7 @@
    * Hank Hsu -- [Have some flowers for yourself](https://editor.p5js.org/hankisthatyou/sketches/W0aAfMwP0)
    * Elif Ergin -- [[Blog]](https://zelifergin.cargo.site/Computational-Media-Week-6), [[Jiggle Jiggle Presentation]](https://editor.p5js.org/zelifergin/sketches/jEvw7jzTa)
    * Yuxuan Qi -- [Midterm_Shooting Bullets Pattern](https://editor.p5js.org/yuxuanqi9817/sketches/g-4RR1-h2)
+   * Maria Martinez --[Piano Midterm](https://editor.p5js.org/mpm9038/sketches/CejIFc35O)
 ***
 
 ## Week 5
