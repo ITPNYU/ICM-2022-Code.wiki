@@ -46,7 +46,7 @@
    * Bosung Kim --[Midterm_What is your mood](https://editor.p5js.org/Bosung/sketches/7TAyq28c2)
    * Hank Hsu -- [Have some flowers for yourself](https://editor.p5js.org/hankisthatyou/sketches/W0aAfMwP0)
    * Elif Ergin -- [[Blog]](https://zelifergin.cargo.site/Computational-Media-Week-6), [[Jiggle Jiggle Presentation]](https://editor.p5js.org/zelifergin/sketches/jEvw7jzTa)
-   * Yuxuan Qi -- [Blog](https://yuxuanqi.notion.site/Week-6-Midterm-d0ba7d0cebdb4e8598387f81e32c6db1)[Midterm_Shooting Bullets Pattern](https://editor.p5js.org/yuxuanqi9817/sketches/g-4RR1-h2)
+   * Yuxuan Qi -- [Blog](https://yuxuanqi.notion.site/Week-6-Midterm-d0ba7d0cebdb4e8598387f81e32c6db1), [Midterm_Shooting Bullets Pattern](https://editor.p5js.org/yuxuanqi9817/sketches/g-4RR1-h2)
    * Maria Martinez --[Piano Midterm](https://editor.p5js.org/mpm9038/sketches/CejIFc35O)
    * Zoe Margolis -- [Sunset Midterm](https://editor.p5js.org/zoemargolis/sketches/FX8FXdBfn)
    * Nakyung Youn -- [Blog](https://www.notion.so/ICM-W6-33fa054661a24cf0ba2029ad0fbb7a91)
