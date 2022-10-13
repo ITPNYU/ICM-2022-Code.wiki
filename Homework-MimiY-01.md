@@ -36,6 +36,8 @@
 
 * ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   * Does it mean that HTML and CSS go alongside, since one is about the structure, and initial content and the other is all about the style? 
+   * Does modularity happen when we comment out only one function? Or does it count if we comment out more then one since some functions will have some variables that are being used in other functions as well?
  
 * Homework Links
    * Lisa Jeong --[Raindrops_midterm](https://editor.p5js.org/lisa2294/sketches/yp2eE7-29)
@@ -43,6 +45,7 @@
    * Sophie Lee --[MIDTERM_crazyFlower](https://editor.p5js.org/sophiehjlee/sketches/86sVpNiFf)
    * Bosung Kim --[Midterm_What is your mood](https://editor.p5js.org/Bosung/sketches/7TAyq28c2)
    * Hank Hsu -- [Have some flowers for yourself](https://editor.p5js.org/hankisthatyou/sketches/W0aAfMwP0)
+   * Elif Ergin -- [[Blog]](https://zelifergin.cargo.site/Computational-Media-Week-6), [[Jiggle Jiggle Presentation]](https://editor.p5js.org/zelifergin/sketches/jEvw7jzTa)
 
 ***
 
