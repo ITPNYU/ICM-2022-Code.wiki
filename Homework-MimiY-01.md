@@ -52,6 +52,7 @@
    * Nakyung Youn -- [Blog](https://www.notion.so/ICM-W6-33fa054661a24cf0ba2029ad0fbb7a91)
    * Tom Xia -- [particles](https://editor.p5js.org/TomXia/sketches/SP1v6PoCZ)
    * Anna Nikaki -- [Blog](https://annanikakinyu.notion.site/Week6-33659fe90f844561bb64dfb4d901113c) , [Midterm Composition](https://editor.p5js.org/anikaki/sketches/xr2AZZQiz)
+* Maryia Markhvida - [sketch](https://editor.p5js.org/mary-mark/sketches/fGRbUUByj)
 
 ***
 
