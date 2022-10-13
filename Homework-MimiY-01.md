@@ -38,7 +38,8 @@
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
  
 * Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Lisa Jeong -- [Title of Blog Post](Link to Blog Post), [Raindrops_midterm](https://editor.p5js.org/lisa2294/sketches/yp2eE7-29) -- any other comments
+
 
 ***
 
