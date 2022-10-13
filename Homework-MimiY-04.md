@@ -38,7 +38,7 @@
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
  
 * Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Sarah Mok -- [[The Navigator](https://www.notion.so/The-Navigator-af582b0292784982bb55dab530b872cf)], [Sketch](https://editor.p5js.org/moksje/sketches/mvqE1M_ph)
 
 ***
 
