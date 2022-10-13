@@ -1,3 +1,26 @@
+## Week 7
+### RESOURCES FROM CLASS
+   - [The DOM](https://github.com/ITPNYU/ICM-2022-Code/blob/master/weeks/07_dom.md)
+   - [MDN Documentation](https://developer.mozilla.org/en-US/)
+   - [p5 Element reference](https://p5js.org/reference/#/p5.Element)
+   - [button and input with callback function](https://editor.p5js.org/icm4.0/sketches/_7r1VmRS7)
+
+#### TEST YOURSELF
+   * [Complete worksheet](https://docs.google.com/document/d/1OEA4wfko5IXrecVuMgFVR0BKr60YxnYEnVxiez3yzqo/edit?usp=sharing) and also [complete last week's worksheet](https://docs.google.com/document/d/1QcIhn1lzpGmAFhhjooJe9jRak8FEnBBdaR7oRccUUpA/edit?usp=sharing) if you haven't already.
+
+#### ASK
+   * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+#### Questions ([example questions](Example-Questions))
+
+### READ / WATCH
+   - [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 and 11.3
+   - Chapter 7 in Getting Started with P5.js through Ex 7-9 | [Code](https://github.com/lmccart/gswp5.js-code/tree/master/07_Media)
+   - [p5VideoKit for Video Mixing Effects](https://github.com/jht1493/p5VideoKit)
+   - [Full Resources](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/01_pixels.md)
+
+***
+
 # Week 6
 * RESOURCES FROM CLASS
    * [Re-usable, portable, modular bounce()](https://editor.p5js.org/icm4.0/sketches/DfWY_lnn0)
@@ -316,27 +339,4 @@
 - Simran Chodavarapu -- [blog post](https://www.notion.so/Intro-to-Comp-Media-d170b43fce6746a592f609794af8d569)
 
 *****
-
-## Week 7
-### RESOURCES FROM CLASS
-   - [The DOM](https://github.com/ITPNYU/ICM-2022-Code/blob/master/weeks/07_dom.md)
-   - [MDN Documentation](https://developer.mozilla.org/en-US/)
-   - [p5 Element](https://p5js.org/reference/#/p5.Element)
-   - [button and input with callback function](https://editor.p5js.org/icm4.0/sketches/_7r1VmRS7)
-
-#### TEST YOURSELF
-   * [Complete worksheet](https://docs.google.com/document/d/1OEA4wfko5IXrecVuMgFVR0BKr60YxnYEnVxiez3yzqo/edit?usp=sharing) and also [complete last week's worksheet](https://docs.google.com/document/d/1QcIhn1lzpGmAFhhjooJe9jRak8FEnBBdaR7oRccUUpA/edit?usp=sharing) if you haven't already.
-
-#### ASK
-   * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
-
-#### Questions ([example questions](Example-Questions))
-
-### READ / WATCH
-   - [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 and 11.3
-   - Chapter 7 in Getting Started with P5.js through Ex 7-9 | [Code](https://github.com/lmccart/gswp5.js-code/tree/master/07_Media)
-   - [p5VideoKit for Video Mixing Effects](https://github.com/jht1493/p5VideoKit)
-   - [Full Resources](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/01_pixels.md)
-
-
 
