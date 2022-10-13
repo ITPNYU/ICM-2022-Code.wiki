@@ -42,6 +42,7 @@
  
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Cesar Loayza -- [112](https://doyouthinkimloco.notion.site/112-Week-6-midterm-project-fb7adf04858c4766903e0d4ccff960f0)
 
 ***
 
