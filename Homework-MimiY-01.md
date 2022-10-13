@@ -41,7 +41,7 @@
    * Lisa Jeong --[Raindrops_midterm](https://editor.p5js.org/lisa2294/sketches/yp2eE7-29)
    * Han Zhang -- [Blog](https://hanblog.cargo.site/documentation-06), [Midterm_Time](https://editor.p5js.org/hz1805/sketches/NRzzl6hhK)
    * Sophie Lee --[MIDTERM_crazyFlower](https://editor.p5js.org/sophiehjlee/sketches/86sVpNiFf)
-   * Bosung Kim --[What is your mood](https://editor.p5js.org/Bosung/sketches/7TAyq28c2)
+   * Bosung Kim --[Midterm_What is your mood](https://editor.p5js.org/Bosung/sketches/7TAyq28c2)
 
 ***
 
