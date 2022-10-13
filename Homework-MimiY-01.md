@@ -50,6 +50,7 @@
    * Maria Martinez --[Piano Midterm](https://editor.p5js.org/mpm9038/sketches/CejIFc35O)
    * Zoe Margolis -- [Sunset Midterm](https://editor.p5js.org/zoemargolis/sketches/FX8FXdBfn)
    * Nakyung Youn -- [Blog](https://www.notion.so/ICM-W6-33fa054661a24cf0ba2029ad0fbb7a91)
+   * Tom Xia -- [particles](https://editor.p5js.org/TomXia/sketches/SP1v6PoCZ)
 
 ***
 
