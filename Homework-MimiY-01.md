@@ -320,6 +320,7 @@
 ## Week 7
 ### RESOURCES FROM CLASS
    - [The DOM](https://github.com/ITPNYU/ICM-2022-Code/blob/master/weeks/07_dom.md)
+   - [button and input with callback function](https://editor.p5js.org/icm4.0/sketches/_7r1VmRS7)
 
 #### TEST YOURSELF
    * [Complete worksheet](https://docs.google.com/document/d/1OEA4wfko5IXrecVuMgFVR0BKr60YxnYEnVxiez3yzqo/edit?usp=sharing) and also [complete last week's worksheet](https://docs.google.com/document/d/1QcIhn1lzpGmAFhhjooJe9jRak8FEnBBdaR7oRccUUpA/edit?usp=sharing) if you haven't already.
