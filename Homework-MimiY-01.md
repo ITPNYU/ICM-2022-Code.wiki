@@ -40,6 +40,7 @@
 * Homework Links
    * Lisa Jeong --[Raindrops_midterm](https://editor.p5js.org/lisa2294/sketches/yp2eE7-29)
    * Han Zhang -- [Blog](https://hanblog.cargo.site/documentation-06), [Midterm_Time](https://editor.p5js.org/hz1805/sketches/NRzzl6hhK)
+   * Sophie Lee --[MIDTERM](https://editor.p5js.org/sophiehjlee/sketches/86sVpNiFf)
 
 ***
 
