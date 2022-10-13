@@ -49,6 +49,8 @@
    * Yuxuan Qi -- [Midterm_Shooting Bullets Pattern](https://editor.p5js.org/yuxuanqi9817/sketches/g-4RR1-h2)
    * Maria Martinez --[Piano Midterm](https://editor.p5js.org/mpm9038/sketches/CejIFc35O)
    * Zoe Margolis -- [Sunset Midterm](https://editor.p5js.org/zoemargolis/sketches/FX8FXdBfn)
+   * Nakyung Youn -- [Blog](https://www.notion.so/ICM-W6-33fa054661a24cf0ba2029ad0fbb7a91)
+
 ***
 
 ## Week 5
