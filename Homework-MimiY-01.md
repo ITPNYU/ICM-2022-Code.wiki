@@ -53,6 +53,7 @@
    * Tom Xia -- [particles](https://editor.p5js.org/TomXia/sketches/SP1v6PoCZ)
    * Anna Nikaki -- [Blog](https://annanikakinyu.notion.site/Week6-33659fe90f844561bb64dfb4d901113c) , [Midterm Composition](https://editor.p5js.org/anikaki/sketches/xr2AZZQiz)
 * Maryia Markhvida - [sketch](https://editor.p5js.org/mary-mark/sketches/fGRbUUByj)
+  * Sarah Mok -- [[The Navigator](https://www.notion.so/The-Navigator-af582b0292784982bb55dab530b872cf)], [Sketch](https://editor.p5js.org/moksje/sketches/mvqE1M_ph)
 
 ***
 
