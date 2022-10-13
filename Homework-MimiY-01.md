@@ -42,7 +42,7 @@
    * Han Zhang -- [Blog](https://hanblog.cargo.site/documentation-06), [Midterm_Time](https://editor.p5js.org/hz1805/sketches/NRzzl6hhK)
    * Sophie Lee --[MIDTERM_crazyFlower](https://editor.p5js.org/sophiehjlee/sketches/86sVpNiFf)
    * Bosung Kim --[Midterm_What is your mood](https://editor.p5js.org/Bosung/sketches/7TAyq28c2)
-   * Hank Hsu -- [Have some flower for yourself](https://editor.p5js.org/hankisthatyou/sketches/W0aAfMwP0)
+   * Hank Hsu -- [Have some flowers for yourself](https://editor.p5js.org/hankisthatyou/sketches/W0aAfMwP0)
 
 ***
 
