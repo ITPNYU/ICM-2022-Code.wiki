@@ -45,7 +45,7 @@
    * Levitia Sinurat --[Technicolour skies](https://editor.p5js.org/lvtss/sketches/6KRNK5UJW)
    * Xiaoran Chen --[Sketch](https://editor.p5js.org/cxran999/sketches/ODHEJK9ei), [Blog](https://solstice-catfish-44d.notion.site/ICM-Week-6-76c23324b96f4fde8f294a5a207623de)
    * Bingrui Fan [[sketch]](https://editor.p5js.org/ruiruifane/sketches/4VuKg_6hr)
-   * Becky Hsu [[sketch]](https://editor.p5js.org/Becky1030/sketches/cTTwtslsh)
+   * Becky Hsu [[running man]](https://editor.p5js.org/Becky1030/sketches/cTTwtslsh)
 
 ***
 
