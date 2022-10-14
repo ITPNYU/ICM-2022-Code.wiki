@@ -45,6 +45,7 @@
    * Cesar Loayza -- [112](https://doyouthinkimloco.notion.site/112-Week-6-midterm-project-fb7adf04858c4766903e0d4ccff960f0)
    * Austen Li -- [Blog Post](https://yl5661.wordpress.com/2022/10/14/reading-with-light-beam/),[Reading with Light Beam](https://editor.p5js.org/austenoooo/full/b9dr4xdi8)
    * Zichen Yuan -- [Car Wheel Generator](https://editor.p5js.org/zichen-oliver-yuan/sketches/jUxKfJcv_), [Blog](https://yuanzichen.notion.site/Mid-Term-Presentation-78363b428e174f188edb42435fbd5b5f)
+   * Michelle Ma  -- [cute little bubbles](https://editor.p5js.org/mma1226/sketches/bXPU9csKx)
 
 ***
 
