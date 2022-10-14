@@ -43,6 +43,7 @@
    * Rongshan Liu -- [Sketch](https://editor.p5js.org/ElodieLiu/sketches/Pn8sluNgq)
    * Dongxu Xie --[Music player](https://editor.p5js.org/dx444/sketches/uSXeb1Jiy)
    * Levitia Sinurat --[Technicolour skies](https://editor.p5js.org/lvtss/sketches/6KRNK5UJW)
+   * Xiaoran Chen --[Sketch](https://editor.p5js.org/cxran999/sketches/ODHEJK9ei), [Blog](https://solstice-catfish-44d.notion.site/ICM-Week-6-76c23324b96f4fde8f294a5a207623de)
 
 ***
 
