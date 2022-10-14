@@ -47,6 +47,7 @@
    * Bingrui Fan [[sketch]](https://editor.p5js.org/ruiruifane/sketches/4VuKg_6hr)
    * Becky Hsu [[running man]](https://editor.p5js.org/Becky1030/sketches/cTTwtslsh)
    * Dipika Titus [Presentation](https://editor.p5js.org/dipikatitus/sketches/gn6dnCDky)*** [Blog ](notion.so/dipikatitus/Week-6-Presentation-39cd7bd6cdb0443396cdebed50c2e169)
+   * Yuke Ding [Presentation](https://editor.p5js.org/DingYuke-haha/sketches/PX8JPeBJg)[blog](https://noble-crate-609.notion.site/Week-6-Objects-Arrays-81b10a88de914eb3b8b7f4097d701605)
 
 ## Week 5
 * RESOURCES FROM CLASS:
