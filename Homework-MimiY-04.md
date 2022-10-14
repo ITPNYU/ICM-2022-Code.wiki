@@ -50,6 +50,7 @@
 * Simran Chodavarapu [SnowMan](https://editor.p5js.org/sparkles555/sketches/uewZxGlLO)
    * Yuke Ding [Presentation](https://editor.p5js.org/DingYuke-haha/sketches/PX8JPeBJg)[blog](https://noble-crate-609.notion.site/Week-6-Objects-Arrays-81b10a88de914eb3b8b7f4097d701605)
    * Alina - [Sketch](https://editor.p5js.org/AliG3386/sketches/v9F7VF05f)
+   * Yichun Lan - [Sketch](https://editor.p5js.org/yichun/sketches/PE6yLnSfT)
 ## Week 5
 * RESOURCES FROM CLASS:
    * [recursive count()](https://editor.p5js.org/icm4.0/sketches/0PgWklx7a)
