@@ -47,7 +47,7 @@
    * Zichen Yuan -- [Car Wheel Generator](https://editor.p5js.org/zichen-oliver-yuan/sketches/jUxKfJcv_), [Blog](https://yuanzichen.notion.site/Mid-Term-Presentation-78363b428e174f188edb42435fbd5b5f)
    * Michelle Ma  -- [cute little bubbles](https://editor.p5js.org/mma1226/sketches/bXPU9csKx)
    * Lang Qin -- [Blog](https://wp.nyu.edu/langq/week-6-presentation/), [Contradiction](https://editor.p5js.org/LangQIN06/sketches/sgdEWgaop)
-   * Dre J -- [Blog](https://drebaebae.wordpress.com/2022/10/14/spirals/(opens in a new tab)](https://drebaebae.wordpress.com/2022/10/14/spirals/)
+   * Dre J -- [Blog](https://drebaebae.wordpress.com/2022/10/14/spirals)
 ***
 
 ## Week 5
