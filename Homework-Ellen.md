@@ -14,7 +14,7 @@
 - [Week 3 • Sept 20 • Interaction with Conditionals](https://github.com/ITPNYU/ICM-2022-Code/wiki/Homework-Ellen#week-3--sept-20--interaction-with-conditionals)
 - [Week 4 • Sept 27 • Repetition with Loops](https://github.com/ITPNYU/ICM-2022-Code/wiki/Homework-Ellen#week-4--sept-27--repetition-with-loops)
 - [Week 5 • Oct 4 • Organization with Functions](https://github.com/ITPNYU/ICM-2022-Code/wiki/Homework-Ellen#week-5--oct-4--organization-with-functions)
-- Week 6 • Oct 18 • More Repetition with Classes
+- [Week 6 • Oct 18 • More Repetition with Classes]()
 - Week 7 • Oct 25 • The DOM: HTML and CSS / Present Final Assignment
 
 ## About Our Course
@@ -213,3 +213,34 @@ A big part of learning at ITP is learning from each other. Share your work and i
         - …what else?
   - Submit your documentation on [our homework form](https://forms.gle/A8XWjVXGjZheys2j7).
 - WATCH • [Coding Train Videos 6.2-6.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) and [7.3-7.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about writing classes to create many objects, mouse interacting with those objects, and objects communicating with each other ~1hr 40min
+
+## Week 6 • Oct 18 • More Repetition with Classes
+### In class:
+- Survey results
+- Share our homework (1/2 class)
+- Introduction to classes to make objects
+- Objects with arrays and loops
+- Adding objects with mouse press
+- Mouse interaction with objects (and class methods that return values)
+
+### Examples:
+- [Week 6 Syllabus Resources](https://github.com/ITPNYU/ICM-2022-Code/blob/master/weeks/06_objects.md)
+- p5 examples tba
+- [Ever-changing columns](https://editor.p5js.org/enickles/sketches/orfTlLTAl)
+- [Arrels by Anna Carreras](https://feralfile.com/artworks/arrels-y0v?fromExhibition=social-codes-pcl) | [uneasy dream by Manolo Gamboa Naon](https://feralfile.com/artworks/9983bf66-380e-4af3-bee9-237c492f18a0) | [Infinite Entropy by Rafaël Rozendaal](https://feralfile.com/exhibitions/infinite-entropy-xhj) | [Delicate Boundaries by Chris Sugrue](https://csugrue.com/delicateboundaries/)
+
+### Assignment due the night before our next class:
+- PRACTICE • [Week 6 Worksheet](https://docs.google.com/document/d/1bw4waJybLkjvHKeIH-K6nd_4NwYjNAvDlO1JxQ0KeBY/edit)
+- CREATE • SIMULATION
+    - The idea this week is to explore the topic of simulation with computation. Now that we can scale our programs with many more objects to behave independently of one another, in what ways can we model the world around us? To get started, consider how simulations might be used to:
+      - Practice a procedure 
+      - Test a strategy
+      - Visualize a system (natural? biological? social?)
+      - Study a situation to predict or retell an event
+    - Submit your documentation on [our homework form](https://forms.gle/A8XWjVXGjZheys2j7).
+    - Prepare a 4-minute presentation to share with the class to introduce your sketch, choose one interaction to demo (which one is the most interesting to you?), and walk us through the related code. Use your documentation as an outline to help you plan out everything you want to share. This is an opportunity to practice the technical language introduced in this course.
+- READ / INTERACT • Allison Parrish’s tutorial on [Browser Controls](https://creative-coding.decontextualize.com/browser-controls/)
+- WATCH
+    - Method 1 • [Coding Train Video 8.1](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) on creating HTML elements on a webpage with HTML tags ~13min
+    - Method 2 • [Videos 8.2 and 8.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) on creating HTML elements with p5 ~20min
+   - (OPTIONAL) [Videos 8.3 and 8.5-8.10](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) for more on HTML and CSS with p5 ~1hr 45min
