@@ -225,7 +225,10 @@ A big part of learning at ITP is learning from each other. Share your work and i
 
 ### Examples:
 - [Week 6 Syllabus Resources](https://github.com/ITPNYU/ICM-2022-Code/blob/master/weeks/06_objects.md)
-- p5 examples tba
+- [random name generator (part 2)](https://editor.p5js.org/enickles/sketches/V_Bu15lkm)
+- [make objects with a class](https://editor.p5js.org/enickles/sketches/_IC5-5hiz)
+- [add objects with mouse press](https://editor.p5js.org/enickles/sketches/hmaP02ib0)
+- [mouse interaction with objects](https://editor.p5js.org/enickles/sketches/iMYNOTEWv)
 - [Ever-changing columns](https://editor.p5js.org/enickles/sketches/orfTlLTAl)
 - [Arrels by Anna Carreras](https://feralfile.com/artworks/arrels-y0v?fromExhibition=social-codes-pcl) | [uneasy dream by Manolo Gamboa Naon](https://feralfile.com/artworks/9983bf66-380e-4af3-bee9-237c492f18a0) | [Infinite Entropy by Rafaël Rozendaal](https://feralfile.com/exhibitions/infinite-entropy-xhj) | [Delicate Boundaries by Chris Sugrue](https://csugrue.com/delicateboundaries/)
 
