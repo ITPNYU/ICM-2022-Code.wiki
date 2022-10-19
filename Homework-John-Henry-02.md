@@ -263,7 +263,7 @@ All assignments are **due the night before class**
 ### In class:
 
 - The DOM
-- Preview of next 8 weeks - media
+- [Preview of next 8 weeks - media](https://github.com/ITPNYU/ICM-2022-Media)
 
 ### Examples
 
