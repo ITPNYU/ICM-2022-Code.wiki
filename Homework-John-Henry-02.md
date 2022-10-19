@@ -8,7 +8,7 @@ ICM Section 02 • Meeting Wednesday 12:10PM - 2:40PM EST in Room 411
 - [Week 4 • Sept 28 • Repetition with Loops](#week-4--sept-28--repetition-with-loops)
 - [Week 5 • Oct 5 • Organization with Functions](#week-5--oct-5--organization-with-functions)
 - [Week 6 • Oct 12 • More Repetition with Classes](#week-6--oct-12--more-repetition-with-classes)
-- [Week 7 • Oct 19 • The DOM: HTML and CSS](#week-7--oct-19--the-dom--html-and-css)
+- [Week 7 • Oct 19 • The DOM: HTML and CSS](#week-7--oct-19--the-dom)
 
 ## Contacting John Henry
 
@@ -256,7 +256,7 @@ All assignments are **due the night before class**
 
 --
 
-## Week 7 • Oct 19 • The DOM: HTML and CSS
+## Week 7 • Oct 19 • The DOM
 
 ### [Week 7 Slides](https://docs.google.com/presentation/d/1tEXUBEn_4D54cwD2o1CIC4uX7FbQSHPJ30l0YA5wzPw/edit#slide=id.g15450b93497_0_0)
 
@@ -268,7 +268,6 @@ All assignments are **due the night before class**
 ### Examples
 
 - [Week 7 Syllabus Resources](https://github.com/ITPNYU/ICM-2022-Code/blob/master/weeks/07_dom.md)
-
 - [sketches on github](https://github.com/CodingTrain/website-archive/tree/main/Tutorials/P5JS/p5.js/08)
 - [sketches as a collection](https://editor.p5js.org/jht1493/collections/Gr9aCJs6t)
 
