@@ -10,6 +10,7 @@
 
 #### ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   - Can we input parameters into the call-back function? e.g. Draw(i) with i as input
 
 #### Questions ([example questions](Example-Questions))
 
