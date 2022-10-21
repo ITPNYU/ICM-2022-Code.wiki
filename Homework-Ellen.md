@@ -15,7 +15,7 @@
 - [Week 4 • Sept 27 • Repetition with Loops](https://github.com/ITPNYU/ICM-2022-Code/wiki/Homework-Ellen#week-4--sept-27--repetition-with-loops)
 - [Week 5 • Oct 4 • Organization with Functions](https://github.com/ITPNYU/ICM-2022-Code/wiki/Homework-Ellen#week-5--oct-4--organization-with-functions)
 - [Week 6 • Oct 18 • More Repetition with Classes](https://github.com/ITPNYU/ICM-2022-Code/wiki/Homework-Ellen#week-6--oct-18--more-repetition-with-classes)
-- Week 7 • Oct 25 • The DOM: HTML and CSS / Present Final Assignment
+- [Week 7 • Oct 25 • The DOM: HTML and CSS / Present Final Assignment](https://github.com/ITPNYU/ICM-2022-Code/wiki/Homework-Ellen/#week-7--oct-25--the-dom-html-and-css--present-final-assignment)
 
 ## About Our Course
 ### Description and Goals
@@ -247,3 +247,36 @@ A big part of learning at ITP is learning from each other. Share your work and i
     - Method 1 • [Coding Train Video 8.1](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) on creating HTML elements on a webpage with HTML tags ~13min
     - Method 2 • [Videos 8.2 and 8.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) on creating HTML elements with p5 ~20min
    - (OPTIONAL) [Videos 8.3 and 8.5-8.10](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) for more on HTML and CSS with p5 ~1hr 45min
+
+
+## Week 7 • Oct 25 • The DOM: HTML and CSS / Present Final Assignment
+### In class:
+- Intro to the Document Object Model (DOM)
+- Adding HTML elements, tags vs. p5
+- Present ICM Code final assignment 
+
+**Examples:**
+- [Week 7 Syllabus Resources](https://github.com/ITPNYU/ICM-2022-Code/blob/master/weeks/07_dom.md)
+- MDN Web Docs: 
+  - [Introduction to the DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
+  - [HTML Elements Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element) (list of all tags)
+  - [Intro to CSS](https://developer.mozilla.org/en-US/docs/Glossary/CSS)
+- [Best Website Ever v1](https://editor.p5js.org/enickles/sketches/IoDeI3t06) (add HTML elements with tags)
+- [Best Website Ever v2](https://editor.p5js.org/enickles/sketches/z4MQo_dsN) (add HTML elments with JavaScript, p5)
+- [Best Website Ever v3](https://editor.p5js.org/enickles/sketches/nzg940lOa) (styling separated into style.css)
+- DOM elements with p5:
+  - [button to change background color](https://editor.p5js.org/enickles/sketches/VgMlUWWD8)
+  - [buttons to draw circles and clear](https://editor.p5js.org/enickles/sketches/nAlYahkrC)
+  - [slider to change background color](https://editor.p5js.org/enickles/sketches/GVpCg82h7)
+  - [slider to control size of circle](https://editor.p5js.org/enickles/sketches/CKm-zIK9J)
+
+### Assignment due the night before class
+- REVIEW • Test yourself with the [Week 7 Worksheet](https://docs.google.com/document/d/1wHhE-Bcyplvk0ZHjf0CGEgj1H04RmfVsHB-X9DCxnXI/edit)
+- READ / INTERACT • Allison Parrish's [Media: Images](https://creative-coding.decontextualize.com/media/)
+- WATCH 
+  - [Coding Train Video on Uploading Media Files](https://www.youtube.com/watch?v=rO6M5hj0V-o) in the p5.js web editor
+  - [Video 7.8](https://www.youtube.com/watch?v=i2C1hrJMwz0&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) on adding images to objects
+  - [Video 11.3](https://www.youtube.com/watch?v=nMUMZ5YRxHI&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig&index=4) on the pixel array ~40 min
+
+***
+Starting Week 9 (Nov 1) we'll use the [ICM-2022-Media Homework Ellen Wiki](https://github.com/ITPNYU/ICM-2022-Media/wiki/Homework-Ellen)
