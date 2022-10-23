@@ -274,7 +274,7 @@ A big part of learning at ITP is learning from each other. Share your work and i
 - REVIEW • Test yourself with the [Week 7 Worksheet](https://docs.google.com/document/d/1wHhE-Bcyplvk0ZHjf0CGEgj1H04RmfVsHB-X9DCxnXI/edit)
 - READ / INTERACT
   - Allison Parrish's [Media: Images](https://creative-coding.decontextualize.com/media/)
-  - Rune Madsen's[Computational Color](http://printingcode.runemadsen.com/lecture-color/) (don't worry about Rune.js example code)
+  - Rune Madsen's [Computational Color](http://printingcode.runemadsen.com/lecture-color/) (don't worry about Rune.js example code)
 - WATCH 
   - [Coding Train Video on Uploading Media Files](https://www.youtube.com/watch?v=rO6M5hj0V-o) in the p5.js web editor
   - [Video 7.8](https://www.youtube.com/watch?v=i2C1hrJMwz0&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) on adding images to objects
