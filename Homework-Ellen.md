@@ -276,9 +276,9 @@ A big part of learning at ITP is learning from each other. Share your work and i
   - Allison Parrish's [Media: Images](https://creative-coding.decontextualize.com/media/)
   - Rune Madsen's [Computational Color](http://printingcode.runemadsen.com/lecture-color/) (don't worry about Rune.js example code)
 - WATCH 
-  - [Coding Train Video on Uploading Media Files](https://www.youtube.com/watch?v=rO6M5hj0V-o) in the p5.js web editor
-  - [Video 7.8](https://www.youtube.com/watch?v=i2C1hrJMwz0&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) on adding images to objects
-  - [Video 11.3](https://www.youtube.com/watch?v=nMUMZ5YRxHI&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig&index=4) on the pixel array ~40 min
+  - [Coding Train Video on Uploading Media Files](https://www.youtube.com/watch?v=rO6M5hj0V-o) in the p5.js web editor ~7min
+  - [Video 7.8](https://www.youtube.com/watch?v=i2C1hrJMwz0&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) on adding images to objects ~17min
+  - [Video 11.3](https://www.youtube.com/watch?v=nMUMZ5YRxHI&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig&index=4) on the pixel array ~40min
 
 ***
 Starting Week 9 (Nov 1) we'll use the [ICM-2022-Media Homework Ellen Wiki](https://github.com/ITPNYU/ICM-2022-Media/wiki/Homework-Ellen)
