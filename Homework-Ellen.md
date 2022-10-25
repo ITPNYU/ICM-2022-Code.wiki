@@ -261,6 +261,10 @@ A big part of learning at ITP is learning from each other. Share your work and i
   - [Introduction to the DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
   - [HTML Elements Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element) (list of all tags)
   - [Intro to CSS](https://developer.mozilla.org/en-US/docs/Glossary/CSS)
+- Even more:
+  - [Daily Developer Tips from Chris Ferdinandi](https://gomakethings.com/articles/)
+  - [codrops: Weekly Frontend News](https://tympanus.net/codrops/collective/collective-732/) with a [CSS Reference](https://tympanus.net/codrops/css_reference/)
+  - [Frontend Focus](https://frontendfoc.us/issues/559) "A once–weekly roundup of the best front-end news, articles and tutorials. HTML, CSS, WebGL, Canvas, browser tech, and more"
 - [Best Website Ever v1](https://editor.p5js.org/enickles/sketches/IoDeI3t06) (add HTML elements with tags)
 - [Best Website Ever v2](https://editor.p5js.org/enickles/sketches/z4MQo_dsN) (add HTML elments with JavaScript, p5)
 - [Best Website Ever v3](https://editor.p5js.org/enickles/sketches/nzg940lOa) (styling separated into style.css)
