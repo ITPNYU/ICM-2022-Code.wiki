@@ -8,7 +8,7 @@ ICM Section 07 • Meeting Tuesday 12:10PM - 2:40PM EST in Room 411
 - [Week 4 • Sept 27 • Repetition with Loops](#week-4--sept-27--repetition-with-loops)
 - [Week 5 • Oct 4 • Organization with Functions](#week-5--oct-4--organization-with-functions)
 - [Week 6 • Oct 18 • More Repetition with Classes](#week-6--oct-18--more-repetition-with-classes)
-- Week 7 • Oct 25 • The DOM: HTML and CSS / Present Final Assignment
+- [Week 7 • Oct 25 • The DOM: HTML and CSS](#week-7--oct-25--the-dom)
 
 ## Contacting John Henry
 
@@ -249,3 +249,32 @@ All assignments are **due the night before class**
 
 - WATCH • [Coding Train Videos 8.1-8.10](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)(~2 hours)
   - Focus on the basics, videos 8.1 - 8.4 (~40 minute)
+
+---
+
+## Week 7 • Oct 25 • The DOM
+
+### [Week 7 Slides](https://docs.google.com/presentation/d/1chonKESWh9MQ1qph0C2Uw3gTu1Cc9Outz0aQMyonzCo/edit#slide=id.p)
+
+### In class:
+
+- The DOM
+- [Preview of next 8 weeks - media](https://github.com/ITPNYU/ICM-2022-Media)
+
+### Examples
+
+- [Week 7 Syllabus Resources](https://github.com/ITPNYU/ICM-2022-Code/blob/master/weeks/07_dom.md)
+- [sketches on github](https://github.com/CodingTrain/website-archive/tree/main/Tutorials/P5JS/p5.js/08)
+- [sketches as a collection](https://editor.p5js.org/jht1493/collections/Gr9aCJs6t)
+
+### Assignment due the night before our next class:
+
+- PRACTICE • Complete previous worksheets by Oct 27.
+
+- EXPLORE-CREATE • Add DOM elements (eg. sliders, buttons) to an new or existing sketch. The DOM elements should control some key aspect of the sketch. See if you can learn something new about your sketch thru interactive controls.
+
+  - Submit on [our homework form](https://docs.google.com/forms/d/1_6jNX2XQW6MtVPEczykLWF0bvdo72sCCTBTXYFezu6Y).
+
+- WATCH • [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 and 11.3
+  - [Preview of Media Weeks](https://github.com/ITPNYU/ICM-2022-Media)
+  - [Preview of Week 8 - Video Pixels](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/01_pixels.md)
