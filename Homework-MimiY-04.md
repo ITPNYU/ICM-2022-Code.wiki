@@ -31,6 +31,11 @@
 
 * TEST YOURSELF
    * [Worksheet](https://docs.google.com/document/d/1NisDcJnKGH0L3rs3_ATCPeUoEheLI2N_NWGr8bzm9ag/edit?usp=sharing) - Due in 2 weeks.
+   * Answers to ball object questions:
+      * [Click to delete](https://editor.p5js.org/icm4.0/sketches/n9oV2lC7a)
+      * [Collide to change color](https://editor.p5js.org/icm4.0/sketches/4vGrbEnxq)
+      * [Collide to toggle color](https://editor.p5js.org/icm4.0/sketches/JxrsLrjjG)
+      * [Collide to delete](https://editor.p5js.org/icm4.0/sketches/n_RCSIJud)
 
 * DO: Prepare a technical presentation of one of your sketches.
    * Next week you will be presenting your own assignments. Duration: 5 minutes. Focus on what's happening in your sketch computationally. Write out what you're going to say and prepare any diagrams that will help you explain what's going on. [See my demo video](https://drive.google.com/file/d/1AmhHdLk39jlOHPu3ZlvCUivD9soA58tx/view?usp=sharing) (It is much longer than the time you will have!)
