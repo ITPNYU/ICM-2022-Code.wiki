@@ -31,6 +31,9 @@
 
 * TEST YOURSELF
    * [Worksheet](https://docs.google.com/document/d/1NisDcJnKGH0L3rs3_ATCPeUoEheLI2N_NWGr8bzm9ag/edit?usp=sharing) - Due in 2 weeks.
+   * Toggle Column/Grid questions:
+      * [Toggle columns](https://editor.p5js.org/icm4.0/sketches/wXhA0n1fy)
+      * [Toggle grid cells](https://editor.p5js.org/icm4.0/sketches/IepW0Ac9H)
    * Answers to ball object questions:
       * [Click to delete](https://editor.p5js.org/icm4.0/sketches/n9oV2lC7a)
       * [Collide to change color](https://editor.p5js.org/icm4.0/sketches/4vGrbEnxq)
