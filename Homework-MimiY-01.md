@@ -337,7 +337,6 @@
 - Elif Ergin - (blog post) https://zelifergin.cargo.site/Computational-Media ,(Portrait) https://editor.p5js.org/zelifergin/sketches/0JiFk5ONw -- I'm sorry I just couldn't insert the links.
 - Yuxuan Qi -- [Blog Post](https://www.notion.so/Week-1-9a916225caec4f668a265695f2356440), [Yuxuan](https://editor.p5js.org/yuxuanqi9817/sketches/HsaUuM8Rn)
 - Maria Martinez -- [Blog Post](https://mpm9038.wixsite.com/maria-s-creative-sui/post/artist-turned-coder), [Maria](https://editor.p5js.org/mpm9038/sketches/8KoPZphJI)
-- Alina Gardamshina -- [Blog post](https://medium.com/@ag3386)[[Alina](https://editor.p5js.org/AliG3386/sketches/G7PHQuBrl)]
 - Lisa(Hokyeong) Jeong - [Blog Post](https://lisajeong-itp.notion.site/ICM-bbfae2f59f5241ca9be168f167bf137b ), [Lisa](https://editor.p5js.org/lisa2294/sketches/IVmSjySSK)
 - Han ZHANG -- [blog post](https://hanblog.cargo.site/main-page), [Han](https://editor.p5js.org/hz1805/sketches/7DHnETR80) and [Han (all inside the setup()without interaction)](https://editor.p5js.org/hz1805/sketches/nfwh7J9Nn)
 - Sophie Lee (Hyunju) -- [Blog post](https://obsidian-coelurus-1a1.notion.site/Intro-to-Comp-Media-b9af90f324e24bec8db11cbc6044df1d), [Sophie](https://editor.p5js.org/sophiehjlee/sketches/fQ6yUofTz)
