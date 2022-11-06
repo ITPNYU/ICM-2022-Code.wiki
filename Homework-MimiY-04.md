@@ -314,6 +314,7 @@ https://editor.p5js.org/
 - Becky Hsu -- [Blog Post](https://www.notion.so/Week-1-c235b00edfdd4dc8b001eb4e4da91193), [Becky](https://editor.p5js.org/Becky1030/sketches/eaXdTXoMf)
 - YiChun Lan -- [blog post](https://yichunlan.com/ICM_code_week1), [LAN](http://editor.p5js.org/yichun/sketches/lCOE8l07s)
 - Simran Chodavarapu -- [blog](https://www.notion.so/Week-1-Self-Portrait-cb92f1b7735e444992dbed6caf53b829), [portrait](https://editor.p5js.org/sparkles555/sketches/RKZv-uMEu)
+- Alina Gardamshina -- [Blog post](https://medium.com/@ag3386)[[Alina](https://editor.p5js.org/AliG3386/sketches/G7PHQuBrl)]
 
 ***
 
