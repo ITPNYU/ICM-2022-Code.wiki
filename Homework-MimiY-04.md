@@ -130,6 +130,8 @@
    * Yichun Lan - [Sketch ](https://editor.p5js.org/yichun/sketches/iZ8uiDanc)
    * Xiaoran Chen -  [reorganized sketch](https://editor.p5js.org/cxran999/sketches/Me0x2IJcJ)
    * Peter Zhang - [Week 5](https://wp.nyu.edu/peterzhang_itpblog/week-5/)
+   * Simran Chodavarapu - [reorganized portrait](https://editor.p5js.org/sparkles555/sketches/oNk_q3SwR)
+
 
 ***
 ## Week 4
