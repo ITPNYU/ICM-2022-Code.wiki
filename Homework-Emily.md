@@ -155,6 +155,7 @@
    * michelle ma -- [Mood generator](https://editor.p5js.org/mma1226/sketches/Upgl7u3n8), [blue or red](https://editor.p5js.org/mma1226/sketches/2H835qVv2)
    * Ranna Adhikari -- [Choices blog](https://roasted-witch-26d.notion.site/ICM-Week-3-Choices-39e8c5c2d51047acb5ecb763772f53a5), [The shying button](https://editor.p5js.org/ranna.adhikari58/sketches/8N04D3LzH)
    * Dre Jacome --[Drop the Ball](https://drebaebae.wordpress.com/2022/09/27/drop-the-ball/)
+   * Efrat Levy --
 ***
 
 # Week 2
@@ -223,6 +224,7 @@
    * Dre Jácome --[Rolling Eyes](https://editor.p5js.org/jacome.andrea/sketches/KEGYiYlL_) | [Blog](https://drebaebae.wordpress.com/2022/09/15/rolling-my-eyes/)
    * Ranna Adhikari -- [Jiggly Eyes](https://editor.p5js.org/ranna.adhikari58/sketches/fOvx72oPS) [Blog Post](https://roasted-witch-26d.notion.site/ICM-Week-2-Variable-Relationships-b77bfe2812b547a79fca072628fa504a)
    * Michelle ma - [primitive portrait - in progress] (https://editor.p5js.org/mma1226/sketches/Xt7KdL4MV)
+   * Efrat Levy --
 
 
 
@@ -284,3 +286,5 @@ For functions like line or point where the command is stroke and not fill, do yo
    - Austen Li -- [blog post](https://yl5661.wordpress.com/2022/09/07/my-self-portrait/), [my self portrait](https://editor.p5js.org/austenoooo/sketches/KfJq1ISne)
    - Dre Jacome - [self portrait](https://editor.p5js.org/jacome.andrea/sketches/nCtiSmRRB), [blogpost](https://drebaebae.wordpress.com/2022/09/08/portrait-o/)
    - Ranna Adhikari -- [Self Portrait] (https://editor.p5js.org/ranna.adhikari58/sketches/iUL6E4zfL), [Blog Post] (https://roasted-witch-26d.notion.site/ICM-Week-1-Self-Portrait-and-Interests-17e162afca52404caa1233f3c38fee7c)
+   - Efrat Levy --
+
