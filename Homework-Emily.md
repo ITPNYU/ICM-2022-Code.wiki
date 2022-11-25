@@ -286,5 +286,5 @@ For functions like line or point where the command is stroke and not fill, do yo
    - Austen Li -- [blog post](https://yl5661.wordpress.com/2022/09/07/my-self-portrait/), [my self portrait](https://editor.p5js.org/austenoooo/sketches/KfJq1ISne)
    - Dre Jacome - [self portrait](https://editor.p5js.org/jacome.andrea/sketches/nCtiSmRRB), [blogpost](https://drebaebae.wordpress.com/2022/09/08/portrait-o/)
    - Ranna Adhikari -- [Self Portrait] (https://editor.p5js.org/ranna.adhikari58/sketches/iUL6E4zfL), [Blog Post] (https://roasted-witch-26d.notion.site/ICM-Week-1-Self-Portrait-and-Interests-17e162afca52404caa1233f3c38fee7c)
-   - Efrat Levy -- [Self Portrait] (https://editor.p5js.org/el1841/sketches/1IwrmSx6_)
+   - Efrat Levy -- [Self Portrait](https://editor.p5js.org/el1841/sketches/1IwrmSx6_)
 
